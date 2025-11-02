@@ -17,10 +17,10 @@ The library of University of Castilla-La Mancha has requested the creation of a 
 -User categories to identify(each user category has specific funcionalities): students, faculty and research staff, library staff, system admins.
 
 The **Unified Development Process (UDP)** will serve as the development methodology. This approach allows us to structure the work into clear, iterative stages focused on continuous improvement and risk management. We follow the following steps:
-- **Identify the functional requirements (FR).**
-- **Map FR to Use Cases.**
-- **Select the priority of the Use Cases.**
-- **Planning the iterations.**
-- **Estimate overall project cost, detailed schedule and completion timeline.**
+1. **Identify the functional requirements (FR).**
+2. **Map FR to Use Cases.**
+3. **Select the priority of the Use Cases.**
+4. **Planning the iterations.**
+5. **Estimate overall project cost, detailed schedule and completion timeline.**
 
 
