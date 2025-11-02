@@ -1,6 +1,5 @@
 # Meeting [1] - 8th October at 10:00 am
 ## Attendance
-|  |
 |------|
 | ✔️​Álvaro de Torres Barón |
 | ✔️​Alba Llorente Ramírez |
