@@ -35,7 +35,9 @@ Finally, we established the fundamental team roles of leader and secretary, assi
 | ✔️​Moataz Kobry - Hasn't participated in the document and hasn't talked in the whole meeting |
 | ✔️Lucía Sánchez-Chiquito Gómez |
 ## Agenda
-### Topics discussed and how they were resolved
+
+****Topics discussed and how they were resolved
+
 Definition of who will be the experts in Git and Maven.
 
 Main Objective: project planning.
@@ -53,7 +55,9 @@ Map each use case (CdU) to its corresponding iteration.
 - Git expert (research branching strategies and wiki): Alicia
 - Maven experts: Lucía and Hiba (research Maven integration into the project)
 - Resolved: Conflict regarding priority assignment
-### Iteration Planning divided among team members as follows:
+
+****Iteration Planning divided among team members as follows:
+
 - Álvaro → Iterations 1–2 + Use Case Diagram
 - Alba → Iterations 7–10
 - Lucía → Iterations 3–6
