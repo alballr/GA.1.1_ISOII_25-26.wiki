@@ -2,7 +2,7 @@
 ## Introduction
 Here you’ll find detailed information about every aspect of the project — including [meeting history](Meeting-History), the technologies we used, an introduction to the project’s goals, explanations of each development iteration, and final conclusions with an overall reflection of the finished project.
 
-### Members of the team
+### Members of the team 👥​
 | Name | Role | Responsibilities |
 |------|------|------------------|
 | Alba Llorente Ramírez | Leader | Coordination and scheduling |
