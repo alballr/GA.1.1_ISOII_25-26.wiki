@@ -167,3 +167,43 @@ The assignation of priorities will follow this criteria:
 | UC27 | Integrate with other university systems | 3 |
 | UC28 | Generate global statistics and usage reports | 4 |
 | UC29 | Manage system updates | 2 |
+
+## 4. Planning the iterations.
+One use case will be mapped to into one iteration.
+
+| Iteration | Use Case |
+| -- | -- |
+| it1 | UC1 |
+| it2 | UC3 |
+| it3 | UC4 |
+| it4 | UC6 |
+| It5 | UC8 |
+| it6 | UC9 |
+| it7 | UC18 |
+| it8 | UC19 |
+| it9 | UC20 |
+| it10 | UC21 |
+| it11 | UC24 |
+| it12 | UC25 |
+| it13 | UC2 |
+| it14 | UC5 |
+| it15 | UC13 |
+| It16| UC16 |
+| it17 | UC22 |
+| it18 | UC29 |
+| It19 | UC12 |
+| It20 | UC14 |
+| It21 | UC26 |
+| It22 | UC27 |
+| It23 | UC7 |
+| It24 | UC10 |
+| It25 | UC11 |
+| It26 | UC15 |
+| It27 | UC17 |
+| It28 | UC23|
+| it29 | UC28 |
+
+
+<!--EndFragment-->
+</body>
+</html>
