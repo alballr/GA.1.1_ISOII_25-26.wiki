@@ -23,9 +23,17 @@ Finally, we established the fundamental team roles of leader and secretary, assi
 - Finalize role assignments for all team members  
 - Begin outlining the project structure and development plan
 
-# Meeting [2]
+# Meeting [2] - 30th October at 8:30 am
 ## Attendance
-
+| |
+|------|
+| ✔️​Álvaro de Torres Barón |
+| ✔️​Alba Llorente Ramírez |
+| ✔️​Alicia Villaseñor Ormeño - Joined at 9:25 am |
+| ✔️​Hiba El Farissi |
+| ❌​İrem Batıgün - Unable to attend due to a trip. |
+| ✔️​Moataz Kobry - Hasn't participated in the document and hasn't talked in the whole meeting |
+| ✔️Lucía Sánchez-Chiquito Gómez |
 ## Agenda
 
 ## To do
