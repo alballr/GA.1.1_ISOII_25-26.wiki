@@ -2,7 +2,9 @@
 ## Introduction
 Here you’ll find detailed information about every aspect of the project — including [meeting history](Meeting-History), the technologies we used, an introduction to the project’s goals, explanations of each development iteration, and final conclusions with an overall reflection of the finished project.
 
-### Important documents
+### Members of the team
+
+### Important documents and resources
 
 | Description              | Site|
 |---------------------------|--------------|
