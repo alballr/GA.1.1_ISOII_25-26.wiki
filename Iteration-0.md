@@ -96,14 +96,14 @@ All functionalities available to students, plus:
 One functional requirement will me mapped into one use case.
 |Functional Requirement | Use Case | Funcionality |
 |-- | -- | -- |
-|FR1 | UC1 | Search and browse the bibliographic catalog in general. |
-|FR2 | UC2 | Search and browse bibliographic materials relevant to each enrolled course. |
+|FR1 | UC1 | Search and browse the bibliographic catalog in general |
+|FR2 | UC2 | Search and browse bibliographic materials relevant to each enrolled course |
 |FR3 | UC3 | Reserve and renew loans of library materials |
 |FR4 | UC4 | Access electronic resources with appropriate rights management |
 |FR5 | UC5 | Manage loan history |
 |FR6 | UC6 | Request the acquisition of bibliographic materials, both general and course-specific |
-|FR7 | UC7 | Receive notifications regarding loan due dates and reservation availability. |
-|FR8 | UC8 | Request the use of physical spaces such as meeting rooms or study areas. |
+|FR7 | UC7 | Receive notifications regarding loan due dates and reservation availability |
+|FR8 | UC8 | Request the use of physical spaces such as meeting rooms or study areas |
 |FR9 | UC9 | Request the use and loan of specific hardware |
 |FR10 | UC10 | Access study groups organized by course or by topic of interest |
 |FR11 | UC11 | Access general and specialized reading clubs |
@@ -127,3 +127,43 @@ One functional requirement will me mapped into one use case.
 |FR29 | UC29 | Manage system updates |
 
 ### Use Case Diagrams
+
+## 3. Select the priority of the Use Cases.
+The assignation of priorities will follow this criteria:
+**PRIORITIES** 
+- Priority 1: This type or priority will be used when the use case is essential and necessary for the basic functioning of the system.
+- Priority 2: They will be the use cases that are important.
+- Priority 3: It will be the use cases that are not primary but, are relevant.
+- Priority 4: This will be the use cases that are optional, but we will implement for the having a better project.
+| Functionality | Use Case | Priority |
+|-- | -- | -- |
+| UC1 | Search and browse the bibliographic catalog in general | 1 |
+| UC2 | Search and browse bibliographic materials relevant to each enrolled course | 2 |
+| UC3 | Reserve and renew loans of library materials | 1 |
+| UC4 | Access electronic resources with appropriate rights management | 1 |
+| UC5 | Manage loan history | 2 |
+| UC6 | Request the acquisition of bibliographic materials, both general and course-specific | 1 |
+| UC7 | Receive notifications regarding loan due dates and reservation availability | 4 |
+| UC8 | Request the use of physical spaces such as meeting rooms or study areas | 1 |
+| UC9 | Request the use and loan of specific hardware | 1 |
+| UC10 | Access study groups organized by course or by topic of interest | 4 |
+| UC11 | Access general and specialized reading clubs | 4 |
+| UC12 | Manage recommended reading lists for courses | 3 |
+| UC13 | Manage bibliographic resources and subscriptions for research projects | 2 |
+| UC14 | Manage study groups | 3 |
+| UC15 | Access usage statistics for student resources or research group members | 4 |
+| UC16 | Extended access to restricted resources funded by research projects | 2 |
+| UC17 | Request bibliometric studies of R&D activity for specific calls | 4 |
+| UC18 | Create, update, and delete library user accounts | 1 |
+| UC19 | Create, update, and delete bibliographic records | 1 |
+| UC20 | Manage loans and returns | 1 |
+| UC21 | Control reservations and renewals | 1 |
+| UC22 | Maintain inventory and track physical materials | 2 |
+| UC23 | Generate operational reports on the use of hardware and electronic resources | 4 |
+| UC24 | Configure system parameters (doubt) | 1 |
+| UC25 | Manage roles and permissions | 1 |
+| UC26 | Audit activities (doubt) | 3 |
+| UC27 | Integrate with other university systems | 3 |
+| UC28 | Generate global statistics and usage reports | 4 |
+| UC29 | Manage system updates | 2 |
+
