@@ -46,9 +46,7 @@ Map each use case (CdU) to its corresponding iteration.
 - Git expert (research branching strategies and wiki): Alicia
 - Maven experts: Lucía and Hiba (research Maven integration into the project)
 - Resolved: Conflict regarding priority assignment
-
-***
-Iteration Planning divided among team members as follows:
+### Iteration Planning divided among team members as follows:
 - Álvaro → Iterations 1–2 + Use Case Diagram
 - Alba → Iterations 7–10
 - Lucía → Iterations 3–6
