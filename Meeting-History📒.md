@@ -37,12 +37,19 @@ Finally, we established the fundamental team roles of leader and secretary, assi
 ## Agenda
 ### Topics discussed and how they were resolved
 Definition of who will be the experts in Git and Maven.
+
 Main Objective: project planning.
+
 Identify the functional requirements and map them to Use Cases (CdU).
+
 Determine priorities and map them accordingly.
+
 Create the use case table following this specific format: [n RF | n CdU | Functionality | Priority]
+
 Each requirement includes both client-side and server-side aspects.
+
 Map each use case (CdU) to its corresponding iteration.
+
 - Git expert (research branching strategies and wiki): Alicia
 - Maven experts: Lucía and Hiba (research Maven integration into the project)
 - Resolved: Conflict regarding priority assignment
