@@ -1,2 +1,2 @@
 # INDEX
-### Home page 🏠
+1. ### Home page 🏠
