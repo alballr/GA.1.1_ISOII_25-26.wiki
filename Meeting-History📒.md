@@ -36,7 +36,7 @@ Finally, we established the fundamental team roles of leader and secretary, assi
 | ✔️Lucía Sánchez-Chiquito Gómez |
 ## Agenda
 
-****Topics discussed and how they were resolved
+**Topics discussed and how they were resolved**
 
 Definition of who will be the experts in Git and Maven.
 
@@ -56,7 +56,7 @@ Map each use case (CdU) to its corresponding iteration.
 - Maven experts: Lucía and Hiba (research Maven integration into the project)
 - Resolved: Conflict regarding priority assignment
 
-****Iteration Planning divided among team members as follows:
+**Iteration Planning divided among team members as follows:**
 
 - Álvaro → Iterations 1–2 + Use Case Diagram
 - Alba → Iterations 7–10
