@@ -1,6 +1,6 @@
 # **UCLM’s Library Management System📚**
 ## Introduction
-The library of University of Castilla-La Mancha has requested the creation of a complete management system to streamline the administration of its resources, services, and daily activities. The system should promote effective interaction between user types, automate major processes, and offer tools for analysis and monitoring to enhance service quality over time:
+The library of the University of Castilla-La Mancha has requested the creation of a complete management system to streamline the administration of its resources, services, and daily activities. The system should promote effective interaction between user types, automate major processes, and offer tools for analysis and monitoring to enhance service quality over time:
 
 -Administration of library's resources, services and activities.
 
@@ -88,7 +88,7 @@ All functionalities available to students, plus:
 
 - FR27: Integrate with other university systems (e.g., academic system). 
 
-- FR28: Generate global statistics and usage reports.  
+- **FR28:** Generate global statistics and usage reports.  
 
-- FR29: Manage system updates. 
+- **FR29:** Manage system updates. 
 
