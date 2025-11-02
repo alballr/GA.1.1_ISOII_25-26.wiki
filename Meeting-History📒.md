@@ -43,10 +43,9 @@ Determine priorities and map them accordingly.
 Create the use case table following this specific format: [n RF | n CdU | Functionality | Priority]
 Each requirement includes both client-side and server-side aspects.
 Map each use case (CdU) to its corresponding iteration.
-### Decisions made and issues resolved
-Git expert (research branching strategies and wiki): Alicia
-Maven experts: Lucía and Hiba (research Maven integration into the project)
-Resolved: Conflict regarding priority assignment
+- Git expert (research branching strategies and wiki): Alicia
+- Maven experts: Lucía and Hiba (research Maven integration into the project)
+- Resolved: Conflict regarding priority assignment
 Iteration Planning divided among team members as follows:
 - Álvaro → Iterations 1–2 + Use Case Diagram
 - Alba → Iterations 7–10
