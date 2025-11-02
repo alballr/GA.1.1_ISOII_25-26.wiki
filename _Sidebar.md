@@ -2,5 +2,5 @@
 > ### [Home page](Home) 🏠
 > ### [Meeting history](Meeting-History📒) 📒
 ***
-> ## Iterations
+## Iterations
 > ### [Iteration 0](Iteration-0)
