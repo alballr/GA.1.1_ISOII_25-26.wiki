@@ -20,3 +20,6 @@ Here you’ll find detailed information about every aspect of the project — in
 | Hour imputation table     | [link](link) |
 
 ## Technologies used for the development of the project🔨​
+
+## Links for the theoretical work part📎
+​
