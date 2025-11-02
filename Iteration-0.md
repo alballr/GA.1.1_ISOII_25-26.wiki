@@ -135,7 +135,8 @@ The assignation of priorities will follow this criteria:
 - Priority 2: They will be the use cases that are important.
 - Priority 3: It will be the use cases that are not primary but, are relevant.
 - Priority 4: This will be the use cases that are optional, but we will implement for the having a better project.
-| Use Case ID | Functionality | Priority |
+
+| Use Case | Functionality | Priority |
 | -- | -- | -- |
 | UC1 | Search and browse the bibliographic catalog in general | 1 |
 | UC2 | Search and browse bibliographic materials relevant to each enrolled course | 2 |
@@ -160,9 +161,9 @@ The assignation of priorities will follow this criteria:
 | UC21 | Control reservations and renewals | 1 |
 | UC22 | Maintain inventory and track physical materials | 2 |
 | UC23 | Generate operational reports on the use of hardware and electronic resources | 4 |
-| UC24 | Configure system parameters | 1 |
+| UC24 | Configure system parameters(doubt) | 1 |
 | UC25 | Manage roles and permissions | 1 |
-| UC26 | Audit system activities | 3 |
+| UC26 | Audit system activities(doubt) | 3 |
 | UC27 | Integrate with other university systems | 3 |
 | UC28 | Generate global statistics and usage reports | 4 |
 | UC29 | Manage system updates | 2 |
