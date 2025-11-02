@@ -13,8 +13,10 @@ Here you’ll find detailed information about every aspect of the project — in
 | Irem Batigün |  |  |
 | Abdelmouiz Kobry |  |  |
 
-## Important documents and resources
+## Important documents and resources📑
 
 | Description              | Site|
 |---------------------------|--------------|
 | Hour imputation table     | [link](link) |
+
+## Technologies used for the development of the project🔨​
