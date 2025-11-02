@@ -1,12 +1,15 @@
 # Meeting [1] - 8th October at 10:00 am
 ## Attendance
-✔️​Álvaro de Torres Barón
-✔️​Alba Llorente Ramírez
-✔️​Alicia Villaseñor Ormeño
-✔️​Hiba El Farissi (Online)
-✔️​İrem Batıgün
-✔️​Moataz Kobry
-❌Lucía Sánchez-Chiquito Gómez - Unable to attend due to a justified medical leave.
+|  |
+|------|
+| ✔️​Álvaro de Torres Barón |
+| ✔️​Alba Llorente Ramírez |
+| ✔️​Alicia Villaseñor Ormeño |
+| ✔️​Hiba El Farissi (Online) |
+| ✔️​İrem Batıgün |
+| ✔️​Moataz Kobry |
+| ❌Lucía Sánchez-Chiquito Gómez - Unable to attend due to a justified medical leave. |
+
 ## Agenda
 During this meeting, we focused on setting up the GitHub repository and ensuring that everyone in the team could access it correctly from their own computers. We went through the process of linking the repository to Eclipse, configuring the necessary settings, and verifying that each member was able to clone and push changes without issues.
 
