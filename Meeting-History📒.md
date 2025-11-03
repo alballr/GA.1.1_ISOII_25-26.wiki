@@ -51,7 +51,7 @@ Create the use case table following this specific format: [n RF | n CdU | Functi
 Each requirement includes both client-side and server-side aspects.
 
 Map each use case (CdU) to its corresponding iteration.
-
+This was all put together in [iteration 0](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-0)
 - Git expert (research branching strategies and wiki): Alicia
 - Maven experts: Lucía and Hiba (research Maven integration into the project)
 - Resolved: Conflict regarding priority assignment
