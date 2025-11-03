@@ -66,7 +66,7 @@ Map each use case (CdU) to its corresponding iteration.
 - Irem → Iterations 17–22
 - Alicia → Iterations 11–13
 ## To do
-- Prepare the input sheet → Alba
+- Prepare the inputation table → Alba
 - Create the Kanban table → Alba
 - Check whether non-functional requirements should be included → Álvaro
 - Standardize software versions (use the same Java version, 24) → All members
