@@ -1,4 +1,8 @@
-# Meeting [1] - 8th October at 10:00 am
+# Meeting [1] 
+
+## Date
+8th October at 10:00 am
+
 ## Attendance
 | |
 |------|
@@ -11,19 +15,27 @@
 | ❌Lucía Sánchez-Chiquito Gómez - Unable to attend due to a justified medical leave. |
 
 ## Agenda
+### 1. Putting everyone up to speed
 During this meeting, we focused on setting up the GitHub repository and ensuring that everyone in the team could access it correctly from their own computers. We went through the process of linking the repository to Eclipse, configuring the necessary settings, and verifying that each member was able to clone and push changes without issues.
 
 Additionally, we organized a brief crash course on how to use GitHub effectively within Eclipse, covering basic commands such as committing, pulling, and pushing updates, as well as how to handle branches and resolve potential merge conflicts.
 
 This session also served to make sure everyone understood the collaborative workflow we will follow throughout the project. By the end of the meeting, all members had successfully connected the repository to their local environment.
 
+### 2. Choosing the leader an secretary
 Finally, we established the fundamental team roles of leader and secretary, assigning responsibilities to ensure coordination and proper documentation of our future meetings and development progress.
+The **leader** would be *Alba Llorente Ramírez.*
+The **secretary** would be *Álvaro de Torres Barón.*
 
-## To do
+## Next meeting
 - Finalize role assignments for all team members  
 - Begin outlining the project structure and development plan
 
-# Meeting [2] - 30th October at 8:30 am
+# Meeting [2] 
+
+## Date
+30th October at 8:30 am - 30th October at 10:20
+
 ## Attendance
 | |
 |------|
@@ -36,43 +48,52 @@ Finally, we established the fundamental team roles of leader and secretary, assi
 | ✔️Lucía Sánchez-Chiquito Gómez |
 ## Agenda
 
-**Topics discussed and how they were resolved**
+### 1. We chose the git and maven experts
+The **git expert** chosen is *Alicia Villaseñor Ormeño.*<br/> 
+The **maven expert** chosen is *Lucía Sánchez-Chiquito Gómez.*<br/> 
+The second **maven expert** chosen is *Hiba El Farissi.*<br/> 
 
-Definition of who will be the experts in Git and Maven.
+### 2. Start making the planning
 
-Main Objective: project planning.
+We mapped the F.R to U.C.<br/> 
+We stablished and mapped the prioriy<br/> 
+We mapped iterations to U.C.
 
-Identify the functional requirements and map them to Use Cases (CdU).
+### 3. We stablish next meeting talking points
+Here we stablised what we needed to do in order to complete iteration 0 and who needed to do it<br/> 
+Make the imputation table → Alba<br/> 
+Make the kanban → Alba<br/> 
+Look information related to the non-functional requirements → Alvaro<br/> 
+Unify the software versions (Java 24) → Everone<br/> 
+Preparing a model of the github branching → Alicia<br/> 
+Calculating the project cost → Everyone<br/> 
+Decice which part goes to elaboration and which part to construction → Everyone<br/> 
+Make the U.C. diagram → Álvaro
 
-Determine priorities and map them accordingly.
+## Decissions taken and problems solved
+We chose the experts on git, maven.<br/> 
+We solved a conflict related to the assignation of priorities<br/> 
+We divided the planification of iterations, which are<br/> 
+Alvaro has to do 2 itrations (1-2)<br/> 
+Alba has to do 4 itrations (7-10)<br/> 
+Lucia has to do 4 itrations (3-6)<br/> 
+Hiba has to do 3 itrations (14-16)<br/> 
+Kobry has to do 7 itrations (23-29)<br/> 
+Irem has to do 6 itrations (17-22)<br/> 
+Alicia has to do 3 itrations (11-13)
 
-Create the use case table following this specific format: [n RF | n CdU | Functionality | Priority]
+## Decissions taken and problems solved
+We chose the experts on git, maven.<br/> 
+We solved a conflict related to the assignation of priorities<br/> 
+We divided the planification of iterations, which are<br/> 
+Alvaro has to do 2 itrations (1-2)<br/> 
+Alba has to do 4 itrations (7-10)<br/> 
+Lucia has to do 4 itrations (3-6)<br/> 
+Hiba has to do 3 itrations (14-16)<br/> 
+Kobry has to do 7 itrations (23-29)<br/> 
+Irem has to do 6 itrations (17-22)<br/> 
+Alicia has to do 3 itrations (11-13)
 
-Each requirement includes both client-side and server-side aspects.
+## Next meeting
 
-Map each use case (CdU) to its corresponding iteration.
-This was all put together in [iteration 0](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-0)
-- Git expert (research branching strategies and wiki): Alicia
-- Maven experts: Lucía and Hiba (research Maven integration into the project)
-- Resolved: Conflict regarding priority assignment
-
-**Iteration Planning divided among team members as follows:**
-
-- Álvaro → Iterations 1–2 + Use Case Diagram
-- Alba → Iterations 7–10
-- Lucía → Iterations 3–6
-- Hiba → Iterations 14–16
-- Kobry → Iterations 23–29
-- Irem → Iterations 17–22
-- Alicia → Iterations 11–13
-## To do
-- Prepare the inputation table → Alba
-- Create the Kanban table → Alba
-- Check whether non-functional requirements should be included → Álvaro
-- Standardize software versions (use the same Java version, 24) → All members
-- Review the content completed in the document → Álvaro
-- Discuss Git branching once the expert is ready → Alicia
-- Map all iterations and decide which ones to keep (since there will be 2 per person) → All members
-- Discuss project costs → All members
-- Determine which parts correspond to the elaboration phase and which to construction → All members
-- Create the use case diagram → Álvaro
+Our next meeting will take place the 4th of November at 17:00, which will be the previous meeting to finishing iteration 0.
