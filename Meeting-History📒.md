@@ -58,7 +58,7 @@ The second **maven expert** chosen is *Hiba El Farissi.*<br/>
 We mapped the F.R to U.C.<br/> 
 We stablished and mapped the prioriy<br/> 
 We mapped iterations to U.C.
-
+All this work was resumed in the page [iteration 0](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-0)
 ### 3. We stablish next meeting talking points
 Here we stablised what we needed to do in order to complete iteration 0 and who needed to do it<br/> 
 Make the imputation table → Alba<br/> 
