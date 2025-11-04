@@ -98,7 +98,7 @@ Alicia has to do 3 itrations (11-13)
 
 Our next meeting will take place the 4th of November at 17:00, which will be the previous meeting to finishing iteration 0.
 
-# Meeting [2]
+# Meeting [3]
 
 ## Date
 4th November from 17:00 pm to 18:30 pm
