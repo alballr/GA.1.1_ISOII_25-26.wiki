@@ -34,7 +34,7 @@ The **secretary** would be *Álvaro de Torres Barón.*
 # Meeting [2] 
 
 ## Date
-30th October at 8:30 am - 30th October at 10:20
+30th October from 8:30 am to 10:20 am
 
 ## Attendance
 | |
@@ -97,3 +97,30 @@ Alicia has to do 3 itrations (11-13)
 ## Next meeting
 
 Our next meeting will take place the 4th of November at 17:00, which will be the previous meeting to finishing iteration 0.
+
+# Meeting [2]
+
+## Date
+4th November from 17:00 pm to 18:30 pm
+
+## Attendance
+| |
+|------|
+| ✔️​Álvaro de Torres Barón |
+| ✔️​Alba Llorente Ramírez |
+| ✔️​Alicia Villaseñor Ormeño |
+| ✔️​Hiba El Farissi |
+| ✔️​İrem Batıgün |
+| ✔️​Moataz Kobry |
+| ✔️Lucía Sánchez-Chiquito Gómez |
+## Agenda
+1. Remapping of iterations
+During this meeting, we realized that what we had initially planned went beyond the time we actually had available. Therefore, we decided to restructure our iterations according to a new set of priorities(given that we formulated them wrongly).
+
+2. Creation of pairs
+We established 3 distinct pairs which will work on the implementation of the different iterations. Each pair will be assigned a set of iterations to implement.
+
+## Next meeting
+Discuss more in depth how we will structure the project in the branches, along with other git related issues(pull requests,tags,...).
+
+Fix the imputation table
