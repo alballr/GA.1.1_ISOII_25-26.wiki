@@ -7,4 +7,4 @@ After a laboratory session, we realized that we had been approaching the project
 
 We also had to reconsider the mapping of functional requirements to use cases, deciding that each functional requirement should now be mapped to two use cases — one for the client and one for the server — instead of the initial 1 FR → 1 UC mapping we had previously formulated.
 
-**Original draft:**[Iteration 0 version 1](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-0-v.1.0.0)
+**Original draft:** [Iteration 0 version 1](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-0-v.1.0.0)
