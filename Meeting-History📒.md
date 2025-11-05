@@ -99,7 +99,7 @@ Alicia has to do 3 itrations (11-13)
 Our next meeting will take place the 4th of November at 17:00, which will be the previous meeting to finishing iteration 0.
 
 # Meeting [3]
-
+[Meeting - Informe de asistencia 11-04-25(in).csv](https://github.com/user-attachments/files/23377627/Meeting.-.Informe.de.asistencia.11-04-25.in.csv)
 ## Date
 4th November from 17:00 pm to 18:30 pm
 
