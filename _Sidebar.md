@@ -8,4 +8,4 @@
 
 ***
 ## Theoretical Work
-> ### Theoretical Exercise 1
+> ### [Theoretical Exercise 1](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Theoretical-Exercise-1)
