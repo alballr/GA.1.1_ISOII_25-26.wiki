@@ -10,8 +10,8 @@ Here you’ll find detailed information about every aspect of the project — in
 | Alicia Villaseñor Ormeño | Expert in Git / Github | Wiki development and help manage Git-related issues |
 | Hiba El Farissi | Expert in Maven | Help manage Maven-related issues |
 | Lucía Sánchez-Chiquito Gómez | Expert in Maven | Help manage Maven-related issues |
-| Irem Batigün |  |  |
-| Abdelmouiz Kobry |  |  |
+| Irem Batigün | Developer | Implements assigned features and functionalities and contributes to integration tasks within each iteration. |
+| Abdelmouiz Kobry | Developer | Implements assigned features and functionalities and contributes to integration tasks within each iteration. |
 
 ## Important documents and resources📑
 
