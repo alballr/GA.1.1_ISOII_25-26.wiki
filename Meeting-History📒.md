@@ -114,11 +114,11 @@ Our next meeting will take place the 4th of November at 17:00, which will be the
 | ✔️​Moataz Kobry |
 | ✔️Lucía Sánchez-Chiquito Gómez |
 ## Agenda
-1. New version of Iteration 0
+### New version of Iteration 0
 During this meeting, we realized that what we had initially planned went beyond the time we actually had available. Therefore, we decided to restructure our iterations according to a new set of priorities(given that we formulated them wrongly). 
 We as well established which iterations we were going to implement on the elaboration phase and the construction phase.
 For all that we decided to pass from Iteration 0 v1.0.0 to Iteration0 v2.0.0 with the new set of FR, Use Cases and Iterations. 
-2. Creation of pairs
+### Creation of pairs
 We established 3 distinct pairs which will work on the implementation of the different iterations. Each pair will be assigned a set of iterations to implement.
 The pairs will be:
 red: Lucía & Irem
