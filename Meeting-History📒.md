@@ -136,7 +136,7 @@ Expected date: 06/11/2025 8pm
 # Meeting [4]
 
 ## Date
-6th November from 17:00 pm to 18:30 pm
+6th November from 20:00 pm to 21:15 pm
 
 ## Attendance
 | |
@@ -148,7 +148,6 @@ Expected date: 06/11/2025 8pm
 | ✔️​İrem Batıgün |
 | ❌​Moataz Kobry |
 | ✔️Lucía Sánchez-Chiquito Gómez |
-# Meeting Minutes – 6 November, 20:00–21:15
 
 ## Order of the Day
 
