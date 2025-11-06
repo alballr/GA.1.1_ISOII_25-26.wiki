@@ -231,10 +231,10 @@ The following tasks were assigned for the upcoming period:
 
 Alba: Complete Iteration 0.
 
-Irem: Finalize software content quality assessment.
+Irem: [Finalize software content quality assessment.](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/11)
 
-Alicia: Complete the Git branching design documentation.
+Alicia: [Complete the Git branching design documentation.](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/12)
 
 Álvaro: Prepare the meeting minutes, noting current issues and pending items.
 
-Lucía: Continue research on Maven to optimize dependency management.
+Lucía: [Continue research on Maven to optimize dependency management.](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/4)
