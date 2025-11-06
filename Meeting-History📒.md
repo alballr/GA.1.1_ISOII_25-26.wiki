@@ -114,13 +114,21 @@ Our next meeting will take place the 4th of November at 17:00, which will be the
 | ✔️​Moataz Kobry |
 | ✔️Lucía Sánchez-Chiquito Gómez |
 ## Agenda
-1. Remapping of iterations
-During this meeting, we realized that what we had initially planned went beyond the time we actually had available. Therefore, we decided to restructure our iterations according to a new set of priorities(given that we formulated them wrongly).
-
+1. New version of Iteration 0
+During this meeting, we realized that what we had initially planned went beyond the time we actually had available. Therefore, we decided to restructure our iterations according to a new set of priorities(given that we formulated them wrongly). 
+We as well established which iterations we were going to implement on the elaboration phase and the construction phase.
+For all that we decided to pass from Iteration 0 v1.0.0 to Iteration0 v2.0.0 with the new set of FR, Use Cases and Iterations. 
 2. Creation of pairs
 We established 3 distinct pairs which will work on the implementation of the different iterations. Each pair will be assigned a set of iterations to implement.
+The pairs will be:
+red: Lucía & Irem
+yellow: Alicia & Älvaro
+green: Hiba & Kobry
+Alba, as the leader will be in charge of organizing the groups, reviewing their work and accepting the pull requests as well as offering help when neccessary.
+
+Alba, the leader will be in charge of taking this iterations and creating the calendar for the project based on this decisions. [issue](https://github.com/users/alballr/projects/3/views/1?pane=issue&itemId=137278995&issue=alballr%7CGA.1.1_ISOII_25-26%7C9)
 
 ## Next meeting
-Discuss more in depth how we will structure the project in the branches, along with other git related issues(pull requests,tags,...).
-
-Fix the imputation table
+* Discuss more in depth how we will structure the project in the branches, along with other git related issues(pull requests,tags,...).
+* Fix the imputation table
+Expected date: 06/11/2025 8pm
