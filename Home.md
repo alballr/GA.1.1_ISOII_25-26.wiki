@@ -29,4 +29,4 @@ Here you’ll find detailed information about every aspect of the project — in
 | Microsoft 365 | 2025 |
 | Git | 2.4 |
 ## Links for the theoretical work part📎
-​
+​[**Theoretical Work 1**](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Theoretical-Exercise-1)
