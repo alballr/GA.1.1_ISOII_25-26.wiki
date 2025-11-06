@@ -24,11 +24,9 @@ The **Unified Development Process (UDP)** will serve as the development methodol
 5. **Estimate overall project cost, detailed schedule and completion timeline.**
 
 ## 1.Identify the functional requirements
-**Students (as basic users)**
+**Basic Users ( Students and faculty researchers) **
 
 - **FR1:** Search and browse the bibliographic catalog (books, journals, theses, digital resources) in general.  
-
-- **FR2:** Search and browse bibliographic materials relevant to each enrolled course. 
 
 - **FR3:** Reserve and renew loans of library materials.  
 
@@ -36,33 +34,9 @@ The **Unified Development Process (UDP)** will serve as the development methodol
 
 - **FR5:** Manage loan history.  
 
-- **FR6:** Request the acquisition of bibliographic materials, both general and course-specific.  
-
-- **FR7:** Receive notifications regarding loan due dates and reservation availability.  
-
 - **FR8:** Request the use of physical spaces such as meeting rooms or study areas.  
 
 - **FR9:** Request the use and loan of specific hardware (e.g., laptops, desktop computers, tablets).  
-
-- **FR10:** Access study groups organized by course or by topic of interest.  
-
-- **FR11:** Access general and specialized reading clubs.  
-
-**Faculty and Researchers**
-
-All functionalities available to students, plus:  
-
-- **FR12:** Manage recommended reading lists for courses.  
-
-- **FR13:** Manage bibliographic resources and subscriptions for research projects.  
-
-- **FR14:** Manage study groups. 
-
-- **FR15:** Access usage statistics for student resources or research group members.  
-
-- **FR16:** Extended access to restricted resources funded by research projects.  
-
-- **FR17:** Request bibliometric studies of R&D activity for specific calls (e.g., applications for Research Assessment Exercises or ANECA accreditations).  
 
 **For Library Staff**
 
@@ -76,19 +50,12 @@ All functionalities available to students, plus:
 
 - **FR22:** Maintain inventory and track physical materials.  
 
-- **FR23:** Generate operational reports on the use of hardware and electronic resources. 
-
 **For System Administrators**
 
 - **FR24:** Configure system parameters (loan policies, schedules, etc.). 
 
 - **FR25:** Manage roles and permissions.  
 
-- **FR26:** Audit activities.  
-
-- **FR27:** Integrate with other university systems (e.g., academic system). 
-
-- **FR28:** Generate global statistics and usage reports.  
-
 - **FR29:** Manage system updates.
+
 ## 2. Map FR to Use Cases.
