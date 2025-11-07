@@ -173,37 +173,51 @@ One use case will be mapped to into one iteration.
 
 | Iteration | Use Case |
 | -- | -- |
-| it1 | UC1 |
-| it2 | UC3 |
-| it3 | UC4 |
-| it4 | UC6 |
-| It5 | UC8 |
-| it6 | UC9 |
-| it7 | UC18 |
-| it8 | UC19 |
-| it9 | UC20 |
-| it10 | UC21 |
-| it11 | UC24 |
-| it12 | UC25 |
-| it13 | UC2 |
-| it14 | UC5 |
-| it15 | UC13 |
-| It16| UC16 |
-| it17 | UC22 |
-| it18 | UC29 |
-| It19 | UC12 |
-| It20 | UC14 |
-| It21 | UC26 |
-| It22 | UC27 |
-| It23 | UC7 |
-| It24 | UC10 |
-| It25 | UC11 |
-| It26 | UC15 |
-| It27 | UC17 |
-| It28 | UC23|
-| it29 | UC28 |
+| it1 | CUC18, SUC18 |
+| it2 | CUC19, SUC19 |
+| it3 | CUC20, SUC20 |
+| it4 | CUC22, SUC22 |
+| it5 | CUC1, SUC1 |
+| it11 | CUC21, SUC21 |
+| it12 | CUC25, SUC25 |
+| it13 | CUC5, SUC5 |
+| it14 | CUC4, SUC4 |
+| it15 | CUC3, SUC3 |
+| it16 | CUC8, SUC8 |
+| it17 | CUC9, SUC9 |
+| it18 | CUC24, SUC24 |
+| it19 | CUC29, SUC29 |
+
+## 5. Proyect Agenda
+
+###Planning phases 
+
+**Inception phase** 
+
+The inception will consist of only one iteration It0 with a general cost of 1000€ consisting on the planification of the rest of the phases as well as the deadlines of the project. 
+
+**Elaboration phase **
+For this phase we will construct the project architecture baseline implementing the most critical use cases. We decided that these ones were the use cases with priority 1. 
+| it1| it2 | it3 | it4 | it5|
+| -- | -- | -- | -- | -- |
+| CUC18, SUC18 | CUC19, SUC19 | CUC20, SUC20 |  CUC22, SUC22 | CUC1, SUC1 |
 
 
+**Construction phase** 
+In this phase we will work on the rest of the functional requirements, resulting in the following iterations: 
+| it6| it7| it8 | it9 | it10|it11|it12|it13|it14|
+| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| CUC21, SUC21 | CUC25, SUC25 | CUC5, SUC5 |   CUC4, SUC4 | CUC3, SUC3 | CUC8, SUC8 | CUC9, SUC9 | CUC24, SUC24 | CUC29, SUC29 |
+
+**Transition phase** 
+Finally the transition phase will consist in 2 iterations: the alpha release and beta release, with the final deployment of the system after those. The cost of the whole phase will be 2000€
 <!--EndFragment-->
 </body>
 </html>
+
+###Hour plannification and costs
+
+###Calendar of  the project
+All the previous assumptions and time decisions lead to this calendar for the proyect, starting the elaboration phase on 10/11 and finishing the releases on 19/12 with the final release.
+<img width="1109" height="612" alt="image" src="https://github.com/user-attachments/assets/c1a24158-7fa6-4376-be30-cec6e9df2623" />
+
