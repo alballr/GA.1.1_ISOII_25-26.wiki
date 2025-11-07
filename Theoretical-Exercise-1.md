@@ -173,4 +173,4 @@ Finally, the transition phase will consist in 2 iterations: the alpha release an
 Taking the previous information into account the project schedule would result like this with the elaboration phase starting on 10-11-25 and the construction phase finishing on 21-01-25 without taking into account official holidays like 25th  December, 1st January and 6th January. 
 
 <img width="1529" height="668" alt="Captura de pantalla 2025-11-07 155752" src="https://github.com/user-attachments/assets/e6df3e99-9583-412d-a828-67f1d945122f" />
-
+This calendar can be seen with better quality in the following [link](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B9113cc63-09bc-432c-9625-82ce34e03195%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1762528070257&web=1)
