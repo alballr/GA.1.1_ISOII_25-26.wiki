@@ -172,6 +172,9 @@ Analysis | 60 € | 45 €
 Design | 50 € | 30 €
 Implementation | 25 € | 15 €
 Testing | 15 € | 7'5 €
+Reunion |25 € |20 €
+
+For the imputation table we decided to take into account the real hours applied to the project and not the simulated ones for better understanding of our workload. This can be found in the following [link](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B4008ce03-1082-43f9-9113-738147f33940%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1762523578418&web=1)
 
 ### Project Calendar
 This will be the calendar we will follow for the project, starting Elaboration phase on 10/11/2025 and finishing with the last release on 19/12/25.
