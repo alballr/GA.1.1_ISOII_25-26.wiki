@@ -97,6 +97,8 @@ From the whole set of functional requirements stablished in the theoretical work
 | SUC24 | Configure system parameters(doubt) | 1 |
 | SUC25 | Manage roles and permissions | 1 |
 | SUC29 | Manage system updates | 2 |
+
+
 The assignation of priorities followed this criteria:
 
 **PRIORITIES** 
@@ -106,6 +108,7 @@ The assignation of priorities followed this criteria:
 - Priority 4: Supplementary features that are mostly statistic or analytic components
 
 ### Use Case Diagram
+<img width="861" height="701" alt="image" src="https://github.com/user-attachments/assets/ad1964ff-e929-4695-8203-9c069eb59ce8" />
 
 ## 3. Planning the iterations.
 Two uses cases (the SUC and CUC of the same FR) will be mapped to into one iteration.
