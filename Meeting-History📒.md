@@ -229,7 +229,7 @@ These tools were confirmed to be stable for ongoing development.
 
 The following tasks were assigned for the upcoming period:
 
-Alba: Complete Iteration 0.
+Alba: [Complete Iteration 0.](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/13)
 
 Irem: [Finalize software content quality assessment.](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/11)
 
