@@ -126,3 +126,58 @@ Two uses cases (the SUC and CUC of the same FR) will be mapped to into one itera
 | it17 | CUC9, SUC9 |
 | it18 | CUC24, SUC24 |
 | it19 | CUC29, SUC29 |
+
+## 4. Proyect agenda
+
+**Inception phase** 
+
+The inception will consist of only one iteration It0 with a general cost of 1000€ consisting on the planification of the rest of the phases as well as the deadlines of the project. 
+
+**Elaboration phase**
+
+For this phase we will construct the project architecture baseline implementing the most critical use cases. We decided that these ones were the use cases with priority 1. 
+| it1 | it2 | it3 | it4 | it5 |
+|------|------|------|------|------|
+| CUC18 | CUC19 | CUC20 | CUC22 | CUC1 |
+| SUC18 | SUC19 | SUC20 | SUC22 | SUC1 |
+
+**Construction phase**
+
+In this phase we will work on the rest of the functional requirements, resulting in the following iterations: 
+| it6 | it7 | it8 | it9 | it15 | it16 | it17 | it18 | it19 |
+|------|------|------|------|------|------|------|------|------|
+| CUC21 | CUC25 | CUC5 | CUC4 | CUC3 | CUC8 | CUC9 | CUC24 | CUC29 |
+| SUC21 | SUC25 | SUC5 | SUC4 | SUC3 | SUC8 | SUC9 | SUC24 | SUC29 |
+
+**Transition phase** 
+Finally the transition phase will consist in 2 iterations: the alpha release and beta release, with the final deployment of the system after those. This phase will have a fixed cost of 2000€
+
+### Work assignments
+For correctly approaching this project we decided to separate in three teams coding them with colors: red, yellow and green. Each team will work in parallel 1 iteration per week. The members of each team will be:
+- Red: Lucia & Irem
+- Yellow: Alícia & Álvaro
+- Green: Hiba & Kobry
+
+Alba as the coordinator of the team will be responsible of revising periodically the work of the team as well as the Configuration Control Board of the project, intervening in the iterations if necessary.
+Each employee will be assigned an 8-hour workday, Monday through Friday. Weekly meetings will be included in this workday.
+Workers will be paid for the discipline they are currently working in for their iteration, with the following costs and salary:
+
+Discipline | Cost | Salary
+|---|---|---|
+Requirements | 100 € | 65 €
+Analysis | 60 € | 45 €
+Design | 50 € | 30 €
+Implementation | 25 € | 15 €
+Testing | 15 € | 7'5 €
+
+### Project Calendar
+This will be the calendar we will follow for the project, starting Elaboration phase on 10/11/2025 and finishing with the last release on 19/12/25.
+
+<img width="1102" height="608" alt="image" src="https://github.com/user-attachments/assets/dd2f58aa-9611-43b9-a42a-7eec0c4050f3" />
+
+This is another version of the same calendar:
+
+<img width="1090" height="579" alt="image" src="https://github.com/user-attachments/assets/987b9285-b98d-4340-96a9-06bb38bed0b9" />
+<img width="1089" height="216" alt="image" src="https://github.com/user-attachments/assets/35f23386-32b9-4c4c-9ca9-d006b17570bf" />
+
+Bot versions can be accessed with higher quality in the following links: [calendar 1](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B5781e5e5-cc0e-4251-b894-5b0cbecb260e%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1762522645907&web=1) [calendar 2](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7Bb243e2b8-c327-4f1f-a774-fa73ee7099ad%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1762522633240&web=1)
