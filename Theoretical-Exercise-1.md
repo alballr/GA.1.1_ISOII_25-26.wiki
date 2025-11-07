@@ -154,3 +154,23 @@ As we are going to implement a client/server application we need to create two d
 <img width="653" height="242" alt="iterations" src="https://github.com/user-attachments/assets/7658b7cc-67e5-40c0-957b-ef76d8c0967a" />
 
 The different colors represent the priority of the use cases(from highest to lowest). 
+
+## Project Agenda
+**Inception phase**
+The inception will consist of only one iteration It0 with a general cost of 1000€ consisting on the planification of the rest of the phases as well as the deadlines of the project.
+
+**Elaboration phase**
+For this phase we will construct the project architecture baseline implementing the most critical use cases. We decided that these ones were the use cases with priority 1 so iterations from 1 to 7.
+
+**Construction phase**
+In this phase we will work on the rest of the functional requirements.
+
+**Transition phase**
+Finally, the transition phase will consist in 2 iterations: the alpha release and beta release, with the final deployment of the system after those.
+
+### Project calendar 
+
+Taking the previous information into account the project schedule would result like this with the elaboration phase starting on 10-11-25 and the construction phase finishing on 21-01-25 without taking into account official holidays like 25th  December, 1st January and 6th January. 
+
+<img width="1529" height="668" alt="Captura de pantalla 2025-11-07 155752" src="https://github.com/user-attachments/assets/e6df3e99-9583-412d-a828-67f1d945122f" />
+
