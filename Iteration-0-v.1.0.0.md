@@ -190,13 +190,14 @@ One use case will be mapped to into one iteration.
 
 ## 5. Proyect Agenda
 
-###Planning phases 
+### Planning phases 
 
 **Inception phase** 
 
 The inception will consist of only one iteration It0 with a general cost of 1000€ consisting on the planification of the rest of the phases as well as the deadlines of the project. 
 
-**Elaboration phase **
+**Elaboration phase**
+
 For this phase we will construct the project architecture baseline implementing the most critical use cases. We decided that these ones were the use cases with priority 1. 
 | it1| it2 | it3 | it4 | it5|
 | -- | -- | -- | -- | -- |
@@ -204,20 +205,29 @@ For this phase we will construct the project architecture baseline implementing 
 
 
 **Construction phase** 
+
 In this phase we will work on the rest of the functional requirements, resulting in the following iterations: 
 | it6| it7| it8 | it9 | it10|it11|it12|it13|it14|
 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | CUC21, SUC21 | CUC25, SUC25 | CUC5, SUC5 |   CUC4, SUC4 | CUC3, SUC3 | CUC8, SUC8 | CUC9, SUC9 | CUC24, SUC24 | CUC29, SUC29 |
 
 **Transition phase** 
+
 Finally the transition phase will consist in 2 iterations: the alpha release and beta release, with the final deployment of the system after those. The cost of the whole phase will be 2000€
+
+### Hour plannification and costs
+
+### Calendar of  the project
+All the previous assumptions and time decisions lead to this calendar for the proyect, starting the elaboration phase on 10/11 and finishing the releases on 19/12 with the final release.
+
+<img width="1109" height="612" alt="image" src="https://github.com/user-attachments/assets/c1a24158-7fa6-4376-be30-cec6e9df2623" />
+
+This is another view of the calendar with the scheduled days for each commit
+<img width="1095" height="587" alt="image" src="https://github.com/user-attachments/assets/fb079686-bd5e-4d1b-8824-a1a3c4892dfe" />
+<img width="1095" height="225" alt="image" src="https://github.com/user-attachments/assets/32684a11-6137-4d4c-ab01-5e24bae41d37" />
+
+The calendars can also be seen in the following links with higher quality [calendar1](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc.aspx?sourcedoc=%7B5781e5e5-cc0e-4251-b894-5b0cbecb260e%7D&action=edit&wdPreviousSession=41882e3f-3e83-e8f0-c139-ad4f76a8d865) [calendar2](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc.aspx?sourcedoc=%7Bb243e2b8-c327-4f1f-a774-fa73ee7099ad%7D&action=edit&wdorigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdexp=TEAMS-TREATMENT&wdhostclicktime=1762504177585&wdenableroaming=1&wdlcid=es&wdredirectionreason=Force_SingleStepBoot&wdinitialsession=bae7874d-35bd-eae0-3187-3167ba8667be&wdrldsc=2&wdrldc=1&wdrldr=ContinueInExcel)
+
 <!--EndFragment-->
 </body>
 </html>
-
-###Hour plannification and costs
-
-###Calendar of  the project
-All the previous assumptions and time decisions lead to this calendar for the proyect, starting the elaboration phase on 10/11 and finishing the releases on 19/12 with the final release.
-<img width="1109" height="612" alt="image" src="https://github.com/user-attachments/assets/c1a24158-7fa6-4376-be30-cec6e9df2623" />
-
