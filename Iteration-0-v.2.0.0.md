@@ -120,15 +120,15 @@ Two uses cases (the SUC and CUC of the same FR) will be mapped to into one itera
 | it3 | CUC20, SUC20 |
 | it4 | CUC22, SUC22 |
 | it5 | CUC1, SUC1 |
-| it11 | CUC21, SUC21 |
-| it12 | CUC25, SUC25 |
-| it13 | CUC5, SUC5 |
-| it14 | CUC4, SUC4 |
-| it15 | CUC3, SUC3 |
-| it16 | CUC8, SUC8 |
-| it17 | CUC9, SUC9 |
-| it18 | CUC24, SUC24 |
-| it19 | CUC29, SUC29 |
+| it6 | CUC21, SUC21 |
+| it7 | CUC25, SUC25 |
+| it8 | CUC5, SUC5 |
+| it9 | CUC4, SUC4 |
+| it10 | CUC3, SUC3 |
+| it11 | CUC8, SUC8 |
+| it12 | CUC9, SUC9 |
+| it13 | CUC24, SUC24 |
+| it14 | CUC29, SUC29 |
 
 ## 4. Proyect agenda
 
@@ -147,7 +147,7 @@ For this phase we will construct the project architecture baseline implementing 
 **Construction phase**
 
 In this phase we will work on the rest of the functional requirements, resulting in the following iterations: 
-| it6 | it7 | it8 | it9 | it15 | it16 | it17 | it18 | it19 |
+| it6 | it7 | it8 | it9 | it10 | it11 | it12 | it13 | it14 |
 |------|------|------|------|------|------|------|------|------|
 | CUC21 | CUC25 | CUC5 | CUC4 | CUC3 | CUC8 | CUC9 | CUC24 | CUC29 |
 | SUC21 | SUC25 | SUC5 | SUC4 | SUC3 | SUC8 | SUC9 | SUC24 | SUC29 |
@@ -172,24 +172,24 @@ it4 | CUC22 | ClientInventoryTracking
 it4 | SUC22 | ServerInventoryTracking
 it5 | CUC1 | ClientCatalogBrowsing
 it5 | SUC1 | ServerCatalogBrowsing
-it11 | CUC21 | ClientReservationControl
-it11 | SUC21 | ServerReservationControl
-it12 | CUC25 | ClientAccessControl
-it12 | SUC25 | ServerAccessControl
-it13 | CUC5 | ClientLoanHistory
-it13 | SUC5 | ServerLoanHistory
-it14 | CUC4 | ClientDigitalAccess
-it14 | SUC4 | ServerDigitalAccess
-it15 | CUC3 | ClientLoanReservation
-it15 | SUC3 | ServerLoanReservation
-it16 | CUC8 | ClientSpaceReservation
-it16 | SUC8 | ServerSpaceReservation
-it17 | CUC9 | ClientHardwareLoan
-it17 | SUC9 | ServerHardwareLoan
-it18 | CUC24 | ClientSystemConfiguration
-it18 | SUC24 | ServerSystemConfiguration
-it19 | CUC29 | ClientSystemUpdate
-it19 | SUC29 | ServerSystemUpdate
+it6 | CUC21 | ClientReservationControl
+it6 | SUC21 | ServerReservationControl
+it7 | CUC25 | ClientAccessControl
+it7 | SUC25 | ServerAccessControl
+it8 | CUC5 | ClientLoanHistory
+it8 | SUC5 | ServerLoanHistory
+it9 | CUC4 | ClientDigitalAccess
+it9 | SUC4 | ServerDigitalAccess
+it10 | CUC3 | ClientLoanReservation
+it10 | SUC3 | ServerLoanReservation
+it11 | CUC8 | ClientSpaceReservation
+it11 | SUC8 | ServerSpaceReservation
+it12 | CUC9 | ClientHardwareLoan
+it12 | SUC9 | ServerHardwareLoan
+it13 | CUC24 | ClientSystemConfiguration
+it13 | SUC24 | ServerSystemConfiguration
+it14 | CUC29 | ClientSystemUpdate
+it14 | SUC29 | ServerSystemUpdate
 
 
 ### Work assignments
@@ -210,6 +210,10 @@ Design | 50 € | 30 €
 Implementation | 25 € | 15 €
 Testing | 15 € | 7'5 €
 Reunion |25 € |20 €
+
+For getting the final cost of the project we created this [excel](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc.aspx?sourcedoc=%7B34e6c3af-5449-4e47-95c8-bbc144a09850%7D&action=edit&wdprevioussession=6c3f304c-e8b2-8f17-c8f0-6b4cf4fae4ea&wdenableroaming=1&wdlcid=es&wdorigin=Other&wdredirectionreason=Force_SingleStepBoot&wdinitialsession=e5b5e548-c566-590a-2928-c4fb39e4e274&wdrldsc=3&wdrldc=1&wdrldr=ContinueInExcel) table with the hours of RADIT for each iteration, getting the following result:
+- Total hours: 1028
+- Total cost: 37.500 €
 
 For the imputation table we decided to take into account the real hours applied to the project and not the simulated ones for better understanding of our workload. This can be found in the following [link](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B4008ce03-1082-43f9-9113-738147f33940%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1762523578418&web=1)
 
