@@ -99,7 +99,7 @@ Alicia has to do 3 itrations (11-13)
 Our next meeting will take place the 4th of November at 17:00, which will be the previous meeting to finishing iteration 0.
 
 # Meeting [3]
-[Meeting - Informe de asistencia 11-04-25(in).csv](https://github.com/user-attachments/files/23377627/Meeting.-.Informe.de.asistencia.11-04-25.in.csv)
+[Meeting Assistance 11-04-25(in).csv](https://github.com/user-attachments/files/23377627/Meeting.-.Informe.de.asistencia.11-04-25.in.csv)
 ## Date
 4th November from 17:00 pm to 18:30 pm
 
@@ -134,6 +134,7 @@ Alba, the leader will be in charge of taking this iterations and creating the ca
 Expected date: 06/11/2025 8pm
 
 # Meeting [4]
+[Meeting Assistance 11-04-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B58eb2e0c-945b-4d77-a6c0-a1edde982b0e%7D&wdOrigin=TEAMS-WEB.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1762509544456&web=1)
 
 ## Date
 6th November from 20:00 pm to 21:15 pm
