@@ -111,33 +111,18 @@ The assignation of priorities followed this criteria:
 Two uses cases (the SUC and CUC of the same FR) will be mapped to into one iteration.
 
 | Iteration | Use Case |
-| -- | -- |
-| it1 | CUC18 SUC18  |
-| it2 | UC3 |
-| it3 | UC4 |
-| it4 | UC6 |
-| It5 | UC8 |
-| it6 | UC9 |
-| it7 | UC18 |
-| it8 | UC19 |
-| it9 | UC20 |
-| it10 | UC21 |
-| it11 | UC24 |
-| it12 | UC25 |
-| it13 | UC2 |
-| it14 | UC5 |
-| it15 | UC13 |
-| It16| UC16 |
-| it17 | UC22 |
-| it18 | UC29 |
-| It19 | UC12 |
-| It20 | UC14 |
-| It21 | UC26 |
-| It22 | UC27 |
-| It23 | UC7 |
-| It24 | UC10 |
-| It25 | UC11 |
-| It26 | UC15 |
-| It27 | UC17 |
-| It28 | UC23|
-| it29 | UC28 |
+|------------|-----------|
+| it1 | CUC18, SUC18 |
+| it2 | CUC19, SUC19 |
+| it3 | CUC20, SUC20 |
+| it4 | CUC22, SUC22 |
+| it5 | CUC1, SUC1 |
+| it11 | CUC21, SUC21 |
+| it12 | CUC25, SUC25 |
+| it13 | CUC5, SUC5 |
+| it14 | CUC4, SUC4 |
+| it15 | CUC3, SUC3 |
+| it16 | CUC8, SUC8 |
+| it17 | CUC9, SUC9 |
+| it18 | CUC24, SUC24 |
+| it19 | CUC29, SUC29 |
