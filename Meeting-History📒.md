@@ -134,7 +134,7 @@ Alba, the leader will be in charge of taking this iterations and creating the ca
 Expected date: 06/11/2025 8pm
 
 # Meeting [4]
-[Meeting Assistance 11-04-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B58eb2e0c-945b-4d77-a6c0-a1edde982b0e%7D&wdOrigin=TEAMS-WEB.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1762509544456&web=1)
+[Meeting Assistance 11-06-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B58eb2e0c-945b-4d77-a6c0-a1edde982b0e%7D&wdOrigin=TEAMS-WEB.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1762509544456&web=1)
 
 ## Date
 6th November from 20:00 pm to 21:15 pm
