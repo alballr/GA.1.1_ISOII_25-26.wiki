@@ -155,6 +155,43 @@ In this phase we will work on the rest of the functional requirements, resulting
 **Transition phase** 
 Finally the transition phase will consist in 2 iterations: the alpha release and beta release, with the final deployment of the system after those. This phase will have a fixed cost of 2000€
 
+## Components design
+
+As we are working with Maven the project will be structured in modules,with one component implemented inside each module. For that, the name of the components that are going to be implemented will have the next names:
+
+
+Iteration | Use Case | Component Name
+-- | -- | --
+it1 | CUC18 | ClientUserManagement
+it1 | SUC18 | ServerUserManagement
+it2 | CUC19 | ClientBibliographicRecord
+it2 | SUC19 | ServerBibliographicRecord
+it3 | CUC20 | ClientLoanManagement
+it3 | SUC20 | ServerLoanManagement
+it4 | CUC22 | ClientInventoryTracking
+it4 | SUC22 | ServerInventoryTracking
+it5 | CUC1 | ClientCatalogBrowsing
+it5 | SUC1 | ServerCatalogBrowsing
+it11 | CUC21 | ClientReservationControl
+it11 | SUC21 | ServerReservationControl
+it12 | CUC25 | ClientAccessControl
+it12 | SUC25 | ServerAccessControl
+it13 | CUC5 | ClientLoanHistory
+it13 | SUC5 | ServerLoanHistory
+it14 | CUC4 | ClientDigitalAccess
+it14 | SUC4 | ServerDigitalAccess
+it15 | CUC3 | ClientLoanReservation
+it15 | SUC3 | ServerLoanReservation
+it16 | CUC8 | ClientSpaceReservation
+it16 | SUC8 | ServerSpaceReservation
+it17 | CUC9 | ClientHardwareLoan
+it17 | SUC9 | ServerHardwareLoan
+it18 | CUC24 | ClientSystemConfiguration
+it18 | SUC24 | ServerSystemConfiguration
+it19 | CUC29 | ClientSystemUpdate
+it19 | SUC29 | ServerSystemUpdate
+
+
 ### Work assignments
 For correctly approaching this project we decided to separate in three teams coding them with colors: red, yellow and green. Each team will work in parallel 1 iteration per week. The members of each team will be:
 - Red: Lucia & Irem
