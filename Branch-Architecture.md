@@ -10,4 +10,4 @@ On the **develop/client** side we will have **feature/green_client**, **feature/
 
 ***
 
-In terms of _standarization_, we will have a standard naming model for the individual commits inside the corresponding team branches. For each different iteration N we will have 5 main commits: itN_R (Requirements), itN_A (Analysis), itN_D (Design), itN_I (Integration) and itN_T (Testing). If we need to make more tests regarding a specific iteration, this will be done right after the itN_T commit. Then a different iteration will be implemented in that same branch with itN+1_R and so on.
+In terms of _standarization_, we will have a standard naming model for the individual commits inside the corresponding team branches. For each distinct iteration N we will have 5 main commits: itN_R (Requirements), itN_A (Analysis), itN_D (Design), itN_I (Integration) and itN_T (Testing). If we need to make more tests regarding a specific iteration, this will be done right after the itN_T commit. Then a different iteration will be implemented in that same branch with itN+1_R and so on.
