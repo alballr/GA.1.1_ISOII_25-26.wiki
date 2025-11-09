@@ -5,5 +5,9 @@ We have a **main** branch from which a **release** branch will be deployed. This
 - **Green: Hiba and Kobry**
 - **Yellow: Alicia and Álvaro**
 - **Red: Lucía and Irem**
+
 On the **develop/client** side we will have **feature/green_client**, **feature/yellow_client** and **feature/red_client**. In each of these branches we will make different commits corresponding to the Requirements, Analysis, Design, Integration and Testing of the different iterations each team will be doing. The same logic applies to the **develop/server** side. This way, we achieve a parallel work. All iterations of each corresponding team will be developed in the assigned team's branch. When all iterations are implemented, we will merge both the **develop/client** and **develop/server** branches into the release branch. Then we will do a commit for the alpha release, then for the beta release, and finally we will merge into the main with a final release commit.
-In terms of standarization, we will have a standard naming model for the individual commits inside the corresponding team branches. For each different iteration N we will have 5 main commits: itN_R (Requirements), itN_A (Analysis), itN_D (Design), itN_I (Integration) and itN_T (Testing). If we need to make more tests regarding a specific iteration, this will be done right after the itN_T commit. Then a different iteration will be implemented in that same branch with itN+1_R and so on.
+
+***
+
+In terms of _standarization_, we will have a standard naming model for the individual commits inside the corresponding team branches. For each different iteration N we will have 5 main commits: itN_R (Requirements), itN_A (Analysis), itN_D (Design), itN_I (Integration) and itN_T (Testing). If we need to make more tests regarding a specific iteration, this will be done right after the itN_T commit. Then a different iteration will be implemented in that same branch with itN+1_R and so on.
