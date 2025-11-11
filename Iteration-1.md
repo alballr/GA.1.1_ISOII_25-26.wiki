@@ -32,5 +32,7 @@ On this itereation we have to develop the **use case 18**: *Create, update, and 
 
 ## Basic Workflow
 ### Client basic worflow
+<img width="1054" height="165" alt="Screenshot 2025-11-10 182120" src="https://github.com/user-attachments/assets/e9195062-c56f-45ed-8a92-22ef10fc5284" />
 
 ### Server basic workflow
+<img width="953" height="99" alt="Screenshot 2025-11-10 182323" src="https://github.com/user-attachments/assets/b93b2ace-9412-4c80-a68b-4b2736603301" />
