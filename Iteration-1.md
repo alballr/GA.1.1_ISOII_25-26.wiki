@@ -1,1 +1,36 @@
-.
+# Iteration 1
+Made by: 
+Hiba El Farissi
+Abdelmouiz Kobry 
+
+## Requirement 
+** Name | Day | Begin time | End time | Duration | phase **
+  -----|-----|------------|----------|-----------|------|
+  Hiba El Farissi | 10/11/2025 | 8:30 | 10:30| 2 | Requirement iteration 1
+  | Abdelmouiz Kobry | 10/11/2025 | 9:00 | 11:00| 2 | Requirement iteration 1|
+
+### Goal of the Iteration 
+
+On this itereation we have to develop the **use case 18**: *Create, update, and delete library user accounts*. In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server. 
+
+### Client Requirement Analysis
+
+<img width="390" height="345" alt="Screenshot 2025-11-11 173351" src="https://github.com/user-attachments/assets/77187494-8889-4a2f-9d7c-e188c1698f7a" />
+
+
+### Server Requirement Analysis
+
+<img width="392" height="268" alt="Screenshot 2025-11-11 173816" src="https://github.com/user-attachments/assets/a9128dca-e025-4a43-83d9-a8f3723f1d6d" />
+
+### Client Use Case Diagram
+
+<img width="773" height="359" alt="Screenshot 2025-11-11 173320" src="https://github.com/user-attachments/assets/3f73dc24-3a0d-42e0-a5c5-25132e4c538c" />
+
+### Server Use Case Diagram
+
+<img width="529" height="331" alt="Screenshot 2025-11-11 173916" src="https://github.com/user-attachments/assets/f61fe19d-38e0-4919-b1da-2b13e3ad4046" />
+
+## Basic Workflow
+### Client basic worflow
+
+### Server basic workflow
