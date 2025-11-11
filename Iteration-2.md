@@ -10,6 +10,7 @@ Made by:
 **Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | requirements iteration 2**
 
 On this iteration we have to develop the use case 19: create, update, and delete bibliographic records. In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server.
+
 <img width="252" height="350" alt="image" src="https://github.com/user-attachments/assets/dade173c-3af4-4985-b112-d817644cbc67" />
 ## Use case diagrams
 **Client use case diagram**
