@@ -304,4 +304,5 @@ In the final part of the session, some time was devoted to discussing the theore
 
 * Create subcategories in the GitHub repository to better organize each phase of the project: Inception, Elaboration, and Construction.
 
+### 6. Closure of the meeting
 Finally, before ending the session, nobody had any further complaints, demands, or doubts, and everyone agreed on the tasks to be done for the next week.
