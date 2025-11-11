@@ -34,7 +34,7 @@ On this iteration we have to develop the use case 19: create, update, and delete
 
 # Analysis
 
-**Alicia Villaseñor Ormeño | 11/11/2025 | 15:00| 20:00| 5 hours | analysis iteration 2**
+**Alicia Villaseñor Ormeño | 10/11/2025 | 18:00| 23:00| 5 hours | analysis iteration 2**
 
 **Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | analysis iteration 2**
 
@@ -48,3 +48,17 @@ On this phase we developed the static view of the class diagram for both the cli
 
 <img width="837" height="398" alt="image" src="https://github.com/user-attachments/assets/a2b24808-1127-452c-a65c-95fbb25f9231" />
 
+# Design
+**Alicia Villaseñor Ormeño | 11/11/2025 | 13:00| 20:00| 7 hours | design iteration 2**
+
+**Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | design iteration 2**
+
+On this phase we developed the class diagram for both the client and the server
+
+**Client class diagram**
+
+<img width="948" height="442" alt="image" src="https://github.com/user-attachments/assets/1189576d-dc25-42e7-a3d0-9008f6bdf273" />
+
+**Server class diagram**
+
+<img width="1635" height="591" alt="image" src="https://github.com/user-attachments/assets/a2041c0b-4df2-4a17-9ba9-824518988cc0" />
