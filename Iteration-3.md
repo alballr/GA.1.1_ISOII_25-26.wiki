@@ -58,7 +58,7 @@ Each diagram specifies the main classes, their responsibilities, and how they in
 - The **Server-side** diagram shows how the backend handles requests through `systemClientUI`, processes them in `controlLoanReturn`, and stores or retrieves loan data using the `Agent` class from the persistence layer.
 
 #### Server Class Diagram
-<img width="1435" height="453" alt="image" src="https://github.com/user-attachments/assets/fe28e8a0-403d-49a0-b861-887265561643" />
+<img width="1435" height="400" alt="image" src="https://github.com/user-attachments/assets/fe28e8a0-403d-49a0-b861-887265561643" />
 
 
 
