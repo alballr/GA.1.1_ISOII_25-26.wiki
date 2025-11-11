@@ -25,3 +25,24 @@ On this iteration we have to develop the use case 20: manage loans and returns. 
 ### Server´s basic workflow
 <img width="940" height="141" alt="image" src="https://github.com/user-attachments/assets/463c45d0-5ddb-4b42-a033-9bf47acd8e9e" />
 
+
+## Iteration 3 Analysis
+**Irem Batigün | 10/11/2025 | 11:45 | 00:55 | 5 hours | analysis iteration 3**
+
+In this part we modelled the *manage loans and returns* use case using the same client/server separation as in the requirements. First we defined the static structure (UI – Control – Loan entity), then we described the message flow for both client and server applications.
+
+### Static View's Class Diagram
+
+#### Client Application
+<img width="741" height="136" alt="image" src="https://github.com/user-attachments/assets/4200732e-351d-42d6-a26b-539196f431b8" />
+
+#### Server Application
+<img width="741" height="136" alt="image" src="https://github.com/user-attachments/assets/189a2481-471a-42a6-a3a9-ce16cd3dd379" />
+
+### Dynamic View's Communication Diagram
+
+#### Client Application
+<img width="935" height="362" alt="image" src="https://github.com/user-attachments/assets/004c2403-0023-49ea-9ec7-0a650f1eecd0" />
+
+#### Server Application
+<img width="935" height="362" alt="image" src="https://github.com/user-attachments/assets/60533280-480c-421f-a8d8-0564206eac84" />
