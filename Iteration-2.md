@@ -32,3 +32,19 @@ On this iteration we have to develop the use case 19: create, update, and delete
 
 <img width="559" height="274" alt="image" src="https://github.com/user-attachments/assets/f9e3c8a7-27b6-4cd3-900c-f91f411e05e9" />
 
+# Analysis
+
+**Alicia Villaseñor Ormeño | 11/11/2025 | 15:00| 20:00| 5 hours | analysis iteration 2**
+
+**Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | analysis iteration 2**
+
+On this phase we developed the static view of the class diagram for both the client and the server.
+
+**Client static view diagram**
+
+<img width="583" height="117" alt="image" src="https://github.com/user-attachments/assets/2d251008-f159-4b8a-b239-816080ed784b" />
+
+**Server static view diagram**
+
+<img width="837" height="398" alt="image" src="https://github.com/user-attachments/assets/a2b24808-1127-452c-a65c-95fbb25f9231" />
+
