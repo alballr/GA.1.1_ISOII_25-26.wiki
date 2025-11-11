@@ -27,7 +27,7 @@ On this iteration we have to develop the use case 20: manage loans and returns. 
 
 
 ## Iteration 3 Analysis
-**Irem Batigün | 10/11/2025 | 11:45 | 00:55 | 5 hours | analysis iteration 3**
+**İrem Batıgün | 10/11/2025 | 11:45 | 00:55 | 9 hours | analysis iteration 3**
 
 In this part we modelled the *manage loans and returns* use case using the same client/server separation as in the requirements. First we defined the static structure (UI – Control – Loan entity), then we described the message flow for both client and server applications.
 
@@ -46,3 +46,19 @@ In this part we modelled the *manage loans and returns* use case using the same 
 
 #### Server Application
 <img width="890" height="370" alt="image" src="https://github.com/user-attachments/assets/60533280-480c-421f-a8d8-0564206eac84" />
+
+
+## Iteration 3 Design
+**İrem Batıgün | 10/11/2025 | 12.30 | 23.15 | 7,5 hours | design of server iteration 3**
+
+In this phase, we refined the *manage loans and returns* use case by detailing the system architecture in terms of layers.  
+Both **Client** and **Server** applications were designed using the three-tier structure: **Presentation**, **Domain**, and **Persistence**.  
+Each diagram specifies the main classes, their responsibilities, and how they interact through dependencies.
+
+- The **Server-side** diagram shows how the backend handles requests through `systemClientUI`, processes them in `controlLoanReturn`, and stores or retrieves loan data using the `Agent` class from the persistence layer.
+
+#### Server Class Diagram
+<img width="1435" height="453" alt="image" src="https://github.com/user-attachments/assets/fe28e8a0-403d-49a0-b861-887265561643" />
+
+
+
