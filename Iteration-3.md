@@ -49,7 +49,7 @@ In this part we modelled the *manage loans and returns* use case using the same 
 
 
 ## Iteration 3 Design
-**İrem Batıgün & Lucía Sánchez-Chiquito Gómez | 11/11/2025 | 12.30 | 23.15 | 7,5 hours | design of iteration 3**
+**İrem Batıgün & Lucía Sánchez-Chiquito Gómez | 11/11/2025 | 12.30 | 23.15 | 7,5 hours (each one) | design of iteration 3**
 
 In this phase, we refined the *manage loans and returns* use case by detailing the system architecture in terms of layers.  
 Both **Client** and **Server** applications were designed using the three-tier structure: **Presentation**, **Domain**, and **Persistence**.  
