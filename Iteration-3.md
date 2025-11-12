@@ -49,15 +49,20 @@ In this part we modelled the *manage loans and returns* use case using the same 
 
 
 ## Iteration 3 Design
-**İrem Batıgün | 10/11/2025 | 12.30 | 23.15 | 7,5 hours | design of server iteration 3**
+**İrem Batıgün & Lucía Sánchez-Chiquito Gómez | 11/11/2025 | 12.30 | 23.15 | 7,5 hours | design of iteration 3**
 
 In this phase, we refined the *manage loans and returns* use case by detailing the system architecture in terms of layers.  
 Both **Client** and **Server** applications were designed using the three-tier structure: **Presentation**, **Domain**, and **Persistence**.  
 Each diagram specifies the main classes, their responsibilities, and how they interact through dependencies.
 
+- The **Client-side**, in this diagram we see how the client will manage the loans and the required attributes and methods 
+<img width="1630" height="449" alt="image" src="https://github.com/user-attachments/assets/cc2276fc-3b66-4aef-89ae-05e7c84e246c" />
+
+#### Client Class Diagram (made by Lucía)
+
 - The **Server-side** diagram shows how the backend handles requests through `systemClientUI`, processes them in `controlLoanReturn`, and stores or retrieves loan data using the `Agent` class from the persistence layer.
 
-#### Server Class Diagram
+#### Server Class Diagram (made by Irem)
 <img width="1460" height="300" alt="image" src="https://github.com/user-attachments/assets/fe28e8a0-403d-49a0-b861-887265561643" />
 
 
