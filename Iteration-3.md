@@ -56,9 +56,10 @@ Both **Client** and **Server** applications were designed using the three-tier s
 Each diagram specifies the main classes, their responsibilities, and how they interact through dependencies.
 
 - The **Client-side**, in this diagram we see how the client will manage the loans and the required attributes and methods 
-<img width="1630" height="449" alt="image" src="https://github.com/user-attachments/assets/cc2276fc-3b66-4aef-89ae-05e7c84e246c" />
 
 #### Client Class Diagram (made by Lucía)
+<img width="1630" height="449" alt="image" src="https://github.com/user-attachments/assets/cc2276fc-3b66-4aef-89ae-05e7c84e246c" />
+
 
 - The **Server-side** diagram shows how the backend handles requests through `systemClientUI`, processes them in `controlLoanReturn`, and stores or retrieves loan data using the `Agent` class from the persistence layer.
 
