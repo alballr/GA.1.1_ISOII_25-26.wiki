@@ -241,7 +241,7 @@ Alicia: [Complete the Git branching design documentation.](https://github.com/al
 Lucía: [Continue research on Maven to optimize dependency management.](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/4)
 
 # Meeting [5]
-[Meeting Assistance 11-1-25(in).csv] (TODO: Add the link)
+[Meeting Assistance 11-1-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/asistencias/[Asistencia-11-11.csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/asistencias/Asistencia-11-11.csv?d=w9bf0444cbb494868b5971bbfe8a293a9&csf=1&web=1&e=hvME5d)?d=w9bf0444cbb494868b5971bbfe8a293a9&csf=1&web=1&e=hvME5d)
 
 ## Date
 11th November from 17:00 pm to 17:55 pm
@@ -259,7 +259,7 @@ Lucía: [Continue research on Maven to optimize dependency management.](https://
 
 From 11/11/2025 at 17:00 to 11/11/2025 at 17:55
 
-## Order of the Day
+## Agenda
 
 1. Opening of the meeting
 2. Checkup on all the teams progression with the iterations
