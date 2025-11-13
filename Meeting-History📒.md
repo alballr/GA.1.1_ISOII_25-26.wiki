@@ -306,3 +306,29 @@ In the final part of the session, some time was devoted to discussing the theore
 
 ### 6. Closure of the meeting
 Finally, before ending the session, nobody had any further complaints, demands, or doubts, and everyone agreed on the tasks to be done for the next week.
+
+# Meeting [6] 
+
+## Date
+13th November at 20:00 am to 21:03
+
+## Attendance
+| |
+|------|
+| ✔️​Álvaro de Torres Barón |
+| ✔️​Alba Llorente Ramírez |
+| ✔️​Alicia Villaseñor Ormeño |
+| ✔️​Hiba El Farissi (Online) |
+| ❌​İrem Batıgün -> Justified leave |
+| ❌​Moataz Kobry -> did not answer the group chat or joined the meeting |
+| ✔️Lucía Sánchez-Chiquito Gómez |
+
+On today's class we realized several problems with our project planning:
+
+- First we didnt understood before the concept of component and how it matched with the iterations and the use cases, therefore we applied 1UC -> 1 component -> 1 iteration
+
+We now realize that was wrong and therefore we have to change the iteration 0 now that we are still on elaboration. For that we moved from Iteration 0 v2.0.0 to Iteration 0 v3.0.0 where we included the new component as well as their versions and how they change.
+ 
+In addition we realized we weren't adding the versions in our commits, we will change that from now on.
+ 
+Another problem is that for simplification we estimated the iterations similarly so they all fitted into one week's work. We now realize this isn't the correct approach for our development methodology UDP. So we voted in favour of changing the iterations to make the more simillar to a real UDP project.
