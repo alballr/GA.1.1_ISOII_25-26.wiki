@@ -67,17 +67,17 @@ From the whole set of functional requirements stablished in the theoretical work
 | -- | -- | -- |
 | CUC1 | Search and browse the bibliographic catalog in general | 1 |
 | CUC3 | Reserve and renew loans of library materials | 1 |
-| CUC4 | Access electronic resources with appropriate rights management | 1 |
-| CUC5 | Manage loan history | 2 |
-| CUC8 | Request the use of physical spaces such as meeting rooms or study areas | 1 |
-| CUC9 | Request the use and loan of specific hardware | 1 |
+| CUC4 | Access electronic resources with appropriate rights management | 2 |
+| CUC5 | Manage loan history | 3 |
+| CUC8 | Request the use of physical spaces such as meeting rooms or study areas | 2 |
+| CUC9 | Request the use and loan of specific hardware | 2 |
 | CUC18 | Create, update, and delete library user accounts | 1 |
 | CUC19 | Create, update, and delete bibliographic records | 1 |
 | CUC20 | Manage loans and returns | 1 |
-| CUC21 | Control reservations and renewals | 1 |
-| CUC22 | Maintain inventory and track physical materials | 2 |
-| CUC24 | Configure system parameters(doubt) | 1 |
-| CUC25 | Manage roles and permissions | 1 |
+| CUC21 | Control reservations and renewals | 2 |
+| CUC22 | Maintain inventory and track physical materials | 1 |
+| CUC24 | Configure system parameters | 2 |
+| CUC25 | Manage roles and permissions | 2 |
 | CUC29 | Manage system updates | 2 |
 
 **Server application**
@@ -85,17 +85,17 @@ From the whole set of functional requirements stablished in the theoretical work
 | -- | -- | -- |
 | SUC1 | Search and browse the bibliographic catalog in general | 1 |
 | SUC3 | Reserve and renew loans of library materials | 1 |
-| SUC4 | Access electronic resources with appropriate rights management | 1 |
-| SUC5 | Manage loan history | 2 |
-| SUC8 | Request the use of physical spaces such as meeting rooms or study areas | 1 |
-| SUC9 | Request the use and loan of specific hardware | 1 |
+| SUC4 | Access electronic resources with appropriate rights management | 2 |
+| SUC5 | Manage loan history | 3 |
+| SUC8 | Request the use of physical spaces such as meeting rooms or study areas | 2 |
+| SUC9 | Request the use and loan of specific hardware | 2 |
 | SUC18 | Create, update, and delete library user accounts | 1 |
 | SUC19 | Create, update, and delete bibliographic records | 1 |
 | SUC20 | Manage loans and returns | 1 |
-| SUC21 | Control reservations and renewals | 1 |
-| SUC22 | Maintain inventory and track physical materials | 2 |
-| SUC24 | Configure system parameters(doubt) | 1 |
-| SUC25 | Manage roles and permissions | 1 |
+| SUC21 | Control reservations and renewals | 2 |
+| SUC22 | Maintain inventory and track physical materials | 1 |
+| SUC24 | Configure system parameters | 2 |
+| SUC25 | Manage roles and permissions | 2 |
 | SUC29 | Manage system updates | 2 |
 
 
