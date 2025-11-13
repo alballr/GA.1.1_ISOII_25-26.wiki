@@ -67,4 +67,13 @@ Each diagram specifies the main classes, their responsibilities, and how they in
 <img width="1460" height="300" alt="image" src="https://github.com/user-attachments/assets/fe28e8a0-403d-49a0-b861-887265561643" />
 
 
+## Iteration 3 Implementation
+
+**İrem Batıgün & Lucía Sánchez-Chiquito Gómez | 13/11/2025 | 13.30 | 23.15 | 15 hours (each one) | implementation of iteration 3**
+
+#### Server Implementation (Maven Module)
+
+This view shows the server-side Maven module `it3_implementation_server` for the *manage loans and returns* use case, organized into **Presentation**, **Domain**, and **Persistence** packages.
+
+<img width="280" height="227" alt="image" src="https://github.com/user-attachments/assets/7fb08721-0b3f-49cd-831a-479a85d0f2b8" />
 
