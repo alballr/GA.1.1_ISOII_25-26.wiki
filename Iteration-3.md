@@ -1,4 +1,3 @@
-# Iteration 3
 Made by:
 * Lucía Sánchez-Chiquito Gómez
 * Irem Batigun
