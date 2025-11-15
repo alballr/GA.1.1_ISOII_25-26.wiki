@@ -14,3 +14,7 @@ In addition at first we included all the Use Cases and we did not organize prope
 We realized we didn't have to make branches regarding the working groups. We decided to make client and server branches and from there we will make branches for each component. We also decided to change the nomenclature of the namings.
 
 **Original draft:** [Branch architecture v.1.0.0](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Branch-Architecture-v.1.0.0)
+
+# Iteration 0 v2.0.0 -> v3.0.0
+
+**Original draft:** [Iteration 0 version 2](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-0-v.2.0.0)
