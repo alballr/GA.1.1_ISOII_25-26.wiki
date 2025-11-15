@@ -4,6 +4,7 @@
 > ### [Previous Versions](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Archive-of-previous-versions) 🗃
 > ### [Quality of Software](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Quality-of-Software) 🛡️
 > ### [Branch Architecture](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Branch-Architecture-v.2.0.0) 🔀
+> ### [History of components](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/History-of-components) 🧩
 ***
 ## Iterations
 ### Inception phase ✈️
