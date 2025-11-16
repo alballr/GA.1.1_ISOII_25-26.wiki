@@ -241,7 +241,7 @@ Alicia: [Complete the Git branching design documentation.](https://github.com/al
 Lucía: [Continue research on Maven to optimize dependency management.](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/4)
 
 # Meeting [5]
-[Meeting Assistance 11-1-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/asistencias/[Asistencia-11-11.csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/asistencias/Asistencia-11-11.csv?d=w9bf0444cbb494868b5971bbfe8a293a9&csf=1&web=1&e=hvME5d)?d=w9bf0444cbb494868b5971bbfe8a293a9&csf=1&web=1&e=hvME5d)
+[Meeting Assistance 11-11-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/asistencias/[Asistencia-11-11.csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/asistencias/Asistencia-11-11.csv?d=w9bf0444cbb494868b5971bbfe8a293a9&csf=1&web=1&e=hvME5d)?d=w9bf0444cbb494868b5971bbfe8a293a9&csf=1&web=1&e=hvME5d)
 
 ## Date
 11th November from 17:00 pm to 17:55 pm
@@ -308,6 +308,7 @@ In the final part of the session, some time was devoted to discussing the theore
 Finally, before ending the session, nobody had any further complaints, demands, or doubts, and everyone agreed on the tasks to be done for the next week.
 
 # Meeting [6] 
+[Meeting Assistance 13-11-25(in).csv] (TODO: Add the link)
 
 ## Date
 13th November at 20:00 am to 21:03
@@ -318,17 +319,26 @@ Finally, before ending the session, nobody had any further complaints, demands, 
 | ✔️​Álvaro de Torres Barón |
 | ✔️​Alba Llorente Ramírez |
 | ✔️​Alicia Villaseñor Ormeño |
-| ✔️​Hiba El Farissi (Online) |
+| ✔️​Hiba El Farissi |
 | ❌​İrem Batıgün -> Justified leave |
 | ❌​Moataz Kobry -> did not answer the group chat or joined the meeting |
 | ✔️Lucía Sánchez-Chiquito Gómez |
 
-On today's class we realized several problems with our project planning:
+### 1. Opening of the meeting
+The meeting began at 20:00, with all members except Irem who was on a justified leave and Moataz who did not joined the meeting and we don't have a resong why.
 
-- First we didnt understood before the concept of component and how it matched with the iterations and the use cases, therefore we applied 1UC -> 1 component -> 1 iteration
+### 2. Reson of the meeting
+On today's class we realized several problems with our project planning.
 
-We now realize that was wrong and therefore we have to change the iteration 0 now that we are still on elaboration. For that we moved from Iteration 0 v2.0.0 to Iteration 0 v3.0.0 where we included the new component as well as their versions and how they change.
+### 3. What we learnt and changed
+**1.** First we didnt understood before the concept of component and how it matched with the iterations and the use cases, therefore we applied 1UC -> 1 component -> 1 iteration. We now realize that was wrong and therefore we have to change the iteration 0 now that we are still on elaboration. For that we moved from Iteration 0 v2.0.0 to Iteration 0 v3.0.0 where we included the new component as well as their versions and how they change.
  
-In addition we realized we weren't adding the versions in our commits, we will change that from now on.
+**2.** We aslo realized we weren't adding the versions in our commits, we will change that from now on.
  
-Another problem is that for simplification we estimated the iterations similarly so they all fitted into one week's work. We now realize this isn't the correct approach for our development methodology UDP. So we voted in favour of changing the iterations to make the more simillar to a real UDP project.
+**3.** Another problem is that for simplification we estimated the iterations similarly so they all fitted into one week's work. We now realize this isn't the correct approach for our development methodology UDP. So we voted in favour of changing the iterations to make the more simillar to a real UDP project.
+
+### 4. Any other bussiness
+There were no other bussiness
+
+### 5. Closure of the meeting
+At 21:03 we finished the session as there were no doubts or anything else to review.
