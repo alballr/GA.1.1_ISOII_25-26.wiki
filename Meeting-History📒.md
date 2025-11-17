@@ -308,7 +308,7 @@ In the final part of the session, some time was devoted to discussing the theore
 Finally, before ending the session, nobody had any further complaints, demands, or doubts, and everyone agreed on the tasks to be done for the next week.
 
 # Meeting [6] 
-[Meeting Assistance 13-11-25(in).csv] (TODO: Add the link)
+[Meeting Assistance 13-11-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/asistencias/Informe%20de%20asistencia%2011-13-25.xlsx?d=wf2a998fb35154dbda71f09acd58453d1&csf=1&web=1&e=pmCVev)
 
 ## Date
 13th November at 20:00 am to 21:03
