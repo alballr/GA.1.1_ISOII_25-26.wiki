@@ -16,5 +16,24 @@ We realized we didn't have to make branches regarding the working groups. We dec
 **Original draft:** [Branch architecture v.1.0.0](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Branch-Architecture-v.1.0.0)
 
 # Iteration 0 v2.0.0 -> v3.0.0
+On 13/11 in class we realized several problems with previous planning:
+-First we didnt understood before the concept of component and how it matched with the iterations and the use cases, therefore we applied 1UC -> 1 component -> 1 iteration
+We now realize that was wrong so we decided to group similar use cases in components. For each component we decided to create a maven module for each of the parent projects (client and server). In addition, this time we added a table with the different versions of the components after each iteration that affects them.
+
+Another problem is that for simplification we estimated the iterations similarly so they all fitted into one week's work. We now realize this isn't the correct approach for our development methodology UDP, that as well didn't match the cost estimation we did for the project so we decided to change that in order to fit better the UDP methodology. 
 
 **Original draft:** [Iteration 0 version 2](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-0-v.2.0.0)
+
+# Maven Structure and more about Iteration 0 v3.0.0
+
+After trying to merge the work done on the branches during this iterations with the client and server this friday, we realized that our previous knowledge of maven was wrong and we had a lot  of conflicts in our pull requests. Because of that we had to pause our workflow and Lucia, as the maven expert expend extra work hours (that will be remunerated as such) with the assistance of the leader Alba reviewing Maven and deciding with approach to follow for solving our conflicts. With that we reached the following conclusions:
+
+First, as we were trying to fit in the schedules established we rushed the team and they were confused about how and where should they create the maven modules, therefore the included the code in the src of the parent projects. That way when asking for a pull request all the code appeared on the same  directories and conflicts appeared.
+
+Our way to solve that was to reorganize the code and create the modules on the client and server branches as well as preparing a good explanation for the team for Tuesday's meeting.
+
+ Also, to reutilize the components between the clients but making sure the different roles are respected, we decided to only include in the maven modules of each component the persistence and domain of its functionalities. The interfaces will be in new modules, each with the UI for each type of client. These modules will use the functional modules.
+
+A new Use Case that we didn't take into account first was added, that is the "login" UC, necessary for managing the different types of users and their permission. This was added to the elaboration phase and will be implemented by Irem and Lucia's team. This new use case will be added to the [iteration 0 v3.0.0](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-0-v.3.0.0) as we haven't finished the new version yet.
+
+We as well took into account the professor's tip on how to work with the vpp files. For that we will work on individual vpps every iteration (a copy of the previous iteration of the same component vpp file) After the iteration, when we do the pull request, the content of this vpp will be added to the global vpp with the information of all the components.
