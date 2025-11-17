@@ -65,6 +65,7 @@ From the whole set of functional requirements stablished in the theoretical work
 **Client application**
 | Use Case | Functionality | Priority |
 | -- | -- | -- |
+| CUC0 | Log in and out with their credentials | 1 |
 | CUC1 | Search and browse the bibliographic catalog in general | 1 |
 | CUC3 | Reserve and renew loans of library materials | 1 |
 | CUC4 | Access electronic resources with appropriate rights management | 2 |
@@ -83,6 +84,7 @@ From the whole set of functional requirements stablished in the theoretical work
 **Server application**
 | Use Case | Functionality | Priority |
 | -- | -- | -- |
+| SUC0 | Log in and out with credentials | 1 |
 | SUC1 | Search and browse the bibliographic catalog in general | 1 |
 | SUC3 | Reserve and renew loans of library materials | 1 |
 | SUC4 | Access electronic resources with appropriate rights management | 2 |
@@ -120,15 +122,16 @@ Two uses cases (the SUC and CUC of the same FR) will be mapped to into one itera
 | it3 | CUC20, SUC20 |
 | it4 | CUC22, SUC22 |
 | it5 | CUC1, SUC1 |
-| it6 | CUC21, SUC21 |
-| it7 | CUC25, SUC25 |
-| it8 | CUC4, SUC4 |
-| it9 | CUC5, SUC5 |
-| it10 | CUC24, SUC24 |
-| it11 | CUC8, SUC8 |
-| it12 | CUC9, SUC9 |
-| it13 | CUC3, SUC3 |
-| it14 | CUC29, SUC29 |
+| it6 | CUC0, SUC0 |
+| it7 | CUC21, SUC21 |
+| it8 | CUC25, SUC25 |
+| it9 | CUC4, SUC4 |
+| it10 | CUC5, SUC5 |
+| it11 | CUC24, SUC24 |
+| it12 | CUC8, SUC8 |
+| it13 | CUC9, SUC9 |
+| it14 | CUC3, SUC3 |
+| it15 | CUC29, SUC29 |
 
 ## 4. Proyect agenda
 
@@ -139,18 +142,18 @@ The inception will consist of only one iteration It0 with a general cost of 1000
 **Elaboration phase**
 
 For this phase we will construct the project architecture baseline implementing the most critical use cases. We decided that these ones were the use cases with priority 1. 
-| it1 | it2 | it3 | it4 | it5 |
-|------|------|------|------|------|
-| CUC18 | CUC19 | CUC20 | CUC22 | CUC1 |
-| SUC18 | SUC19 | SUC20 | SUC22 | SUC1 |
+| it1 | it2 | it3 | it4 | it5 | it6 |
+|------|------|------|------|------| ------ |
+| CUC18 | CUC19 | CUC20 | CUC22 | CUC1 | CUC0 |
+| SUC18 | SUC19 | SUC20 | SUC22 | SUC1 | SUC0 |
 
 **Construction phase**
 
 In this phase we will work on the rest of the functional requirements, resulting in the following iterations: 
-| it6 | it7 | it8 | it9 | it10 | it11 | it12 | it13 | it14 |
+| it7 | it8| it9 | it10 | it11 | it12 | it13 | it14 | it15 |
 |------|------|------|------|------|------|------|------|------|
-| CUC21 | CUC25 | CUC5 | CUC4 | CUC3 | CUC8 | CUC9 | CUC24 | CUC29 |
-| SUC21 | SUC25 | SUC5 | SUC4 | SUC3 | SUC8 | SUC9 | SUC24 | SUC29 |
+| CUC21 | CUC25 | CUC4 | CUC5 | CUC24 | CUC8 | CUC9 | CUC3 | CUC29 |
+| SUC21 | SUC25 | SUC4 | SUC5 | SUC24 | SUC8 | SUC9 | SUC3 | SUC29 |
 
 **Transition phase** 
 Finally the transition phase will consist in 2 iterations: the alpha release and beta release, with the final deployment of the system after those. This phase will have a fixed cost of 2000€
@@ -185,12 +188,15 @@ Implementation | 25 € | 15 €
 Testing | 15 € | 7'5 €
 Reunion |25 € |20 €
 
+
 For getting the final cost of the project we created this [excel](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc.aspx?sourcedoc=%7B34e6c3af-5449-4e47-95c8-bbc144a09850%7D&action=edit&wdprevioussession=6c3f304c-e8b2-8f17-c8f0-6b4cf4fae4ea&wdenableroaming=1&wdlcid=es&wdorigin=Other&wdredirectionreason=Force_SingleStepBoot&wdinitialsession=e5b5e548-c566-590a-2928-c4fb39e4e274&wdrldsc=3&wdrldc=1&wdrldr=ContinueInExcel) table with the hours of RADIT for each iteration, getting the following result:
-- Total hours: 1028
-- Total cost: 37.500 €
+- Total hours: 1080
+- Total cost: 39.665 €
 
 The imputation table for our proyect can be found in the following with the estimated vs the real (simulated) hours [link](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B4008ce03-1082-43f9-9113-738147f33940%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1762523578418&web=1)
 
 ### Project Calendar
 This will be the calendar we will follow for the project, starting Elaboration phase on 10/11/2025 and finishing with the last release on 19/12/25.
 [calendar](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B6f061f9a-738c-44dd-9e0d-42ebb8fdd878%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1763317679385&web=1)
+<img width="1047" height="518" alt="image" src="https://github.com/user-attachments/assets/b06614c4-9020-4e7f-9a1c-0c2b12ffbca9" />
+
