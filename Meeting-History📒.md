@@ -311,7 +311,7 @@ Finally, before ending the session, nobody had any further complaints, demands, 
 [Meeting Assistance 13-11-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/asistencias/Informe%20de%20asistencia%2011-13-25.xlsx?d=wf2a998fb35154dbda71f09acd58453d1&csf=1&web=1&e=pmCVev)
 
 ## Date
-13th November at 20:00 am to 21:03
+13th November at 20:00 pm to 21:03
 
 ## Attendance
 | |
@@ -324,13 +324,21 @@ Finally, before ending the session, nobody had any further complaints, demands, 
 | ❌​Moataz Kobry -> did not answer the group chat or joined the meeting |
 | ✔️Lucía Sánchez-Chiquito Gómez |
 
+## Agenda
+
+1. Opening of the meeting
+2. Reason of the meeting
+3. What we learned and changed
+4. Any other business
+5. Closure of the meeting
+
 ### 1. Opening of the meeting
 The meeting began at 20:00, with all members except Irem who was on a justified leave and Moataz who did not joined the meeting and we don't have a resong why.
 
-### 2. Reson of the meeting
+### 2. Reason of the meeting
 On today's class we realized several problems with our project planning.
 
-### 3. What we learnt and changed
+### 3. What we learned and changed
 **1.** First we didn't understand before the concept of component and how it matched with the iterations and the use cases, therefore we applied 1UC -> 1 component -> 1 iteration. We now realize that was wrong and therefore we have to change the iteration 0 now that we are still on elaboration. For that we moved from Iteration 0 v2.0.0 to Iteration 0 v3.0.0 where we included the new component as well as their versions and how they change.
  
 **2.** We also realized we weren't adding the versions in our commits, we will change that from now on.
@@ -344,3 +352,67 @@ There were no other business
 
 ### 5. Closure of the meeting
 At 21:03 we finished the session as there were no doubts or anything else to review.
+
+# Meeting [6] 
+[Meeting Assistance 13-11-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/asistencias/Informe%20de%20asistencia%2011-13-25.xlsx?d=wf2a998fb35154dbda71f09acd58453d1&csf=1&web=1&e=pmCVev)
+
+## Date
+18th November from 17:00 pm to 18:00
+
+## Attendance
+| |
+|------|
+| ❌​Álvaro de Torres Barón -> did not answer the group chat or joined the meeting |
+| ✔️​Alba Llorente Ramírez |
+| ✔️​Alicia Villaseñor Ormeño |
+| ✔️​Hiba El Farissi |
+| ❌​İrem Batıgün -> did not answer the group chat or joined the meeting |
+| ✔️​Moataz Kobry |
+| ✔️Lucía Sánchez-Chiquito Gómez |
+
+## Agenda
+
+1. Opening of the meeting
+2. Review of weekend work
+3. Maven structure and modules
+4. Naming Convention for VPP Files
+5. Shared Decisions on Maven Modules
+6. Action items and next steps.
+7. Closure of meeting.
+
+### 1. Opening of the meeting
+The meeting began at 17:00, with all members except Álvaro and Irem. Lucía and Alicia entered the call 5 minutes after 17:00.
+
+### 2. Review of weekend work
+Lucía and Alba presented the work completed over the weekend, focusing mainly on the Maven modules.
+They explained to the rest of the team what was done, how it was structured, and the reasoning behind the decisions.
+
+### 3. Maven structure and modules
+The team had to fix several issues related to Maven configuration.
+It was clarified that there are two main branches/modules in which we organize all the different components as we finish the different iterations: client and server, and that each person should only work on the module of the component relevant to their assigned tasks.
+A summary of the decisions made regarding Maven modules was shared to ensure everyone has the same understanding going forward.
+
+### 4. General issues discussed
+- Naming Convention for VPP Files: The group discussed and agreed on a common naming convention for .vpp files to ensure consistency across the repository.
+- Possible Additional Modules for the Interface:The idea of creating specific modules for the user interface was brought up. The team explored the advantages and potential structure of adding this.
+- Versioning and Commit Management: A discussion took place on how to properly maintain version numbering in commits. From now on, everyone will strictly follow the version table that was previously established.
+- Calendar and Planning Adjustments: There was mention of school holidays taking place and how that might impact our planning. The last week of the project planning may need slight adjustments because of this.
+- Time Tracking: The coordinator reminded everyone that all worked hours must be logged accurately.
+
+### 5. Shared Decisions on Maven Modules
+The team collectively reviewed and validated decisions already taken regarding the Maven modules in order to resolve previous issues and unify criteria.
+
+### 6. Action items and next steps.
+
+**Current work assignations:**
+- Hiba and Kobry: [Iteration 4](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/31)
+- Alicia and Álvaro: [Iteration 5](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/32)
+- Lucía and Irem: [Iteration 6 (planned for next week but we made the issue beforehand)](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/33)
+
+**TO DO for next week:**
+* Keep everyone up to date with the different changes made in the repository and how everything should be correctly implemented,specially with versioning and the modules structures.
+
+* Ask Ismael doubts regarding the versioning.
+
+### 7. Closure of the meeting
+At 18:00 we finished the meeting as there were no more doubts or anything else to review.
