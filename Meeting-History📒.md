@@ -331,14 +331,16 @@ The meeting began at 20:00, with all members except Irem who was on a justified 
 On today's class we realized several problems with our project planning.
 
 ### 3. What we learnt and changed
-**1.** First we didnt understood before the concept of component and how it matched with the iterations and the use cases, therefore we applied 1UC -> 1 component -> 1 iteration. We now realize that was wrong and therefore we have to change the iteration 0 now that we are still on elaboration. For that we moved from Iteration 0 v2.0.0 to Iteration 0 v3.0.0 where we included the new component as well as their versions and how they change.
+**1.** First we didn't understand before the concept of component and how it matched with the iterations and the use cases, therefore we applied 1UC -> 1 component -> 1 iteration. We now realize that was wrong and therefore we have to change the iteration 0 now that we are still on elaboration. For that we moved from Iteration 0 v2.0.0 to Iteration 0 v3.0.0 where we included the new component as well as their versions and how they change.
  
-**2.** We aslo realized we weren't adding the versions in our commits, we will change that from now on.
+**2.** We also realized we weren't adding the versions in our commits, we will change that from now on.
  
-**3.** Another problem is that for simplification we estimated the iterations similarly so they all fitted into one week's work. We now realize this isn't the correct approach for our development methodology UDP. So we voted in favour of changing the iterations to make the more simillar to a real UDP project.
+**3.** Another problem is that for simplification we estimated the iterations similarly so they all fit into one week's work. We now realize this isn't the correct approach for our development methodology UDP. So we voted in favour of changing the iterations to make the more similar to a real UDP project.
 
-### 4. Any other bussiness
-There were no other bussiness
+Alba as the coordinator of the group will be in charge of making the modifications in iteration0 while the rest of the team work in the iterations.
+
+### 4. Any other business
+There were no other business
 
 ### 5. Closure of the meeting
 At 21:03 we finished the session as there were no doubts or anything else to review.
