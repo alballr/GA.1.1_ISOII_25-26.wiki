@@ -393,11 +393,11 @@ It was clarified that there are two main branches/modules in which we organize a
 A summary of the decisions made regarding Maven modules was shared to ensure everyone has the same understanding going forward.
 
 ### 4. General issues discussed
-- Naming Convention for VPP Files: The group discussed and agreed on a common naming convention for .vpp files to ensure consistency across the repository.
-- Possible Additional Modules for the Interface:The idea of creating specific modules for the user interface was brought up. The team explored the advantages and potential structure of adding this.
-- Versioning and Commit Management: A discussion took place on how to properly maintain version numbering in commits. From now on, everyone will strictly follow the version table that was previously established.
-- Calendar and Planning Adjustments: There was mention of school holidays taking place and how that might impact our planning. The last week of the project planning may need slight adjustments because of this.
-- Time Tracking: The coordinator reminded everyone that all worked hours must be logged accurately.
+- **Naming Convention for VPP Files**: The group discussed and agreed on a common naming convention for .vpp files to ensure consistency across the repository.
+- **Possible Additional Modules for the Interface**:The idea of creating specific modules for the user interface was brought up. The team explored the advantages and potential structure of adding this.
+- **Versioning and Commit Management**: A discussion took place on how to properly maintain version numbering in commits. From now on, everyone will strictly follow the version table that was previously established.
+- **Calendar and Planning Adjustments**: There was mention of school holidays taking place and how that might impact our planning. The last week of the project planning may need slight adjustments because of this.
+- **Time Tracking**: The coordinator reminded everyone that all worked hours must be logged accurately.
 
 ### 5. Shared Decisions on Maven Modules
 The team collectively reviewed and validated decisions already taken regarding the Maven modules in order to resolve previous issues and unify criteria.
