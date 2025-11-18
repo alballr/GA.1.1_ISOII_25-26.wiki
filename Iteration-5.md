@@ -8,7 +8,7 @@ Made by:
 
 **Alicia Villaseñor Ormeño | 17/11/2025 | 16:00| 18:00| 2 hours | requirements iteration 5**
 
-**Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | requirements iteration 5**
+**Álvaro de Torres Barón | 17/11/2025 | 12:00 | 14:00 | 2 hours | requirements iteration 5**
 
 On this iteration we have to develop the use case 1: Search and browse the bibliographic catalog in general. In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server.
 
@@ -38,7 +38,7 @@ On this iteration we have to develop the use case 1: Search and browse the bibli
 
 **Alicia Villaseñor Ormeño | 19/11/2025 | 14:00| 23:00| 5 hours | analysis iteration 5**
 
-**Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | analysis iteration 5**
+**Álvaro de Torres Barón | 19/11/2025 | 12:00 | 18:00 | 6 hours | analysis iteration 5**
 
 On this phase we developed the static view of the class diagram for both the client and the server.
 
