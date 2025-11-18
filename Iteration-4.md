@@ -49,7 +49,13 @@ In this part we have modeled the static view of the class diagram for both the c
 <img width="832" height="188" alt="Screenshot 2025-11-18 183102" src="https://github.com/user-attachments/assets/f5dd5bb4-9f39-4159-87d4-ff4d78425578" />
  
 
-
-
 ### Server Static View Diagram
 <img width="587" height="301" alt="image" src="https://github.com/user-attachments/assets/4efbd0b1-cab2-4194-acbf-d986e90aca7a" />
+
+## Design
+
+In this part we designed a class diagram for both the client and the server
+
+### Client Class Diagram
+
+<img width="1605" height="464" alt="Screenshot 2025-11-18 201925" src="https://github.com/user-attachments/assets/64262cf3-a768-47a5-8695-73d9d75d4388" />
