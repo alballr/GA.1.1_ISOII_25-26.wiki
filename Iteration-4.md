@@ -65,3 +65,8 @@ In this part we designed a class diagram for both the client and the server
 ### Client Class Diagram
 
 <img width="1605" height="464" alt="Screenshot 2025-11-18 201925" src="https://github.com/user-attachments/assets/64262cf3-a768-47a5-8695-73d9d75d4388" />
+
+
+### Server Class Diagram
+
+<img width="1598" height="392" alt="image" src="https://github.com/user-attachments/assets/b7d13b0f-794f-4b1e-965a-41292e86fedf" />
