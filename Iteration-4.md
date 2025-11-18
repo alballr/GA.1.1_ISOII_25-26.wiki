@@ -22,10 +22,17 @@ On this itereation we have to develop the **use case 22**: *Maintain inventory a
 
 <img width="841" height="267" alt="Screenshot 2025-11-18 181200" src="https://github.com/user-attachments/assets/b7c26796-8252-495f-8354-2ce93300d910" />
 
+### Server Use Case Diagram
+<img width="775" height="200" alt="image" src="https://github.com/user-attachments/assets/fd4147f7-6729-46f7-a2a6-d8210ec3155b" />
+
 ### Basic WorkFlow
 ### Client Basic workFlow 
 
 <img width="911" height="134" alt="Screenshot 2025-11-18 181442" src="https://github.com/user-attachments/assets/739938ef-0d56-466e-b439-f89350ae2c62" />
+
+### Server Basic workFlow 
+
+<img width="576" height="342" alt="image" src="https://github.com/user-attachments/assets/949d204c-0d9c-4e80-adf4-21b8e8b080e1" />
 
 ## Analysis
 **Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
@@ -45,3 +52,4 @@ In this part we have modeled the static view of the class diagram for both the c
 
 
 ### Server Static View Diagram
+<img width="587" height="301" alt="image" src="https://github.com/user-attachments/assets/4efbd0b1-cab2-4194-acbf-d986e90aca7a" />
