@@ -53,6 +53,12 @@ In this part we have modeled the static view of the class diagram for both the c
 <img width="587" height="301" alt="image" src="https://github.com/user-attachments/assets/4efbd0b1-cab2-4194-acbf-d986e90aca7a" />
 
 ## Design
+|**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+  Hiba El Farissi | 18/11/2025 | 8:30 | 14:00| 5.5 | Design iteration 4
+  | Abdelmouiz Kobry | 18/11/2025 | 8:30 | 14:00| 5.5 | Design iteration 4|
+  Hiba El Farissi | 18/11/2025 | 16:00 | 18:00| 5.5 | Design iteration 4
+  | Abdelmouiz Kobry | 18/11/2025 | 16:00 | 18:00| 5.5 | Design iteration 4|
 
 In this part we designed a class diagram for both the client and the server
 
