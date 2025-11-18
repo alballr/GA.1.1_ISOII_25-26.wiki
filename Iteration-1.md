@@ -45,12 +45,12 @@ On this itereation we have to develop the **use case 18**: *Create, update, and 
   Hiba El Farissi | 10/11/2025 | 10:30 | 14:30| 4 | Analysis iteration 1
   | Abdelmouiz Kobry | 10/11/2025 | 10:30 | 14:30| 4 | Analysis iteration 1|
 
-### Client Static's View Diagram
+### Client Static View Diagram
 
 <img width="1051" height="201" alt="Screenshot 2025-11-10 184354" src="https://github.com/user-attachments/assets/76654925-a8d7-402b-88af-6a64d1c76ff3" />
 
 
-### Server Static's View Diagram
+### Server Static View Diagram
 
 <img width="952" height="159" alt="Screenshot 2025-11-10 184657" src="https://github.com/user-attachments/assets/8669bb35-4ea1-4354-a61b-fa2fd453e0d1" />
 
