@@ -7,7 +7,7 @@ Made by:
 
 **Alicia Villaseñor Ormeño | 10/11/2025 | 16:00| 18:00| 2 hours | requirements iteration 2**
 
-**Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | requirements iteration 2**
+**Álvaro de Torres Barón | 10/11/2025 | 10:00 | 13:00 | 3 hours | requirements iteration 2**
 
 On this iteration we have to develop the use case 19: create, update, and delete bibliographic records. In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server.
 
@@ -36,7 +36,7 @@ On this iteration we have to develop the use case 19: create, update, and delete
 
 **Alicia Villaseñor Ormeño | 10/11/2025 | 18:00| 23:00| 5 hours | analysis iteration 2**
 
-**Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | analysis iteration 2**
+**Álvaro de Torres Barón | 10/11/2025 | 10:00 | 14:00 | 4 hours | analysis iteration 2**
 
 On this phase we developed the static view of the class diagram for both the client and the server.
 
@@ -51,7 +51,7 @@ On this phase we developed the static view of the class diagram for both the cli
 # Design
 **Alicia Villaseñor Ormeño | 11/11/2025 | 13:00| 20:00| 7 hours | design iteration 2**
 
-**Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | design iteration 2**
+**Álvaro de Torres Barón | 11/11/2025 | 08:00 | 16:00 | 8 hours | design iteration 2**
 
 On this phase we developed the class diagram for both the client and the server
 
@@ -66,7 +66,7 @@ On this phase we developed the class diagram for both the client and the server
 # Integration
 **Alicia Villaseñor Ormeño | 13/11/2025 | 10:00| 22:00| 12 hours | integration iteration 2**
 
-**Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | integration iteration 2**
+**Álvaro de Torres Barón | 13/11/2025 | 08:00 | 20:00 | 12 hours | integration iteration 2**
 
 On this phase the methods and the classes of the diagram will be generated and put in their respective folders
 
@@ -80,7 +80,7 @@ On this phase the methods and the classes of the diagram will be generated and p
 # Testing
 **Alicia Villaseñor Ormeño | 14/11/2025 | 13:00| 21:00| 8 hours | testing iteration 2**
 
-**Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | testing iteration 2**
+**Álvaro de Torres Barón | 14/11/2025 | 10:00 | 19:00 | 9 hours | testing iteration 2**
 
 On this phase the previously implemented code will be tested by the means of unitary tests:
 
