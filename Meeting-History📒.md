@@ -353,7 +353,7 @@ There were no other business
 ### 5. Closure of the meeting
 At 21:03 we finished the session as there were no doubts or anything else to review.
 
-# Meeting [6] 
+# Meeting [7] 
 [Meeting Assistance 13-11-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/asistencias/Informe%20de%20asistencia%2011-13-25.xlsx?d=wf2a998fb35154dbda71f09acd58453d1&csf=1&web=1&e=pmCVev)
 
 ## Date
