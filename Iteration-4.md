@@ -37,10 +37,10 @@ On this itereation we have to develop the **use case 22**: *Maintain inventory a
 
 In this part we have modeled the static view of the class diagram for both the client and the server
 
-### Client
+### Client Static View Diagram
 
 <img width="832" height="188" alt="Screenshot 2025-11-18 183102" src="https://github.com/user-attachments/assets/f5dd5bb4-9f39-4159-87d4-ff4d78425578" />
- Static View Diagram
+ 
 
 
 
