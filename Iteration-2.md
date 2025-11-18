@@ -62,3 +62,32 @@ On this phase we developed the class diagram for both the client and the server
 **Server class diagram**
 
 <img width="1635" height="591" alt="image" src="https://github.com/user-attachments/assets/a2041c0b-4df2-4a17-9ba9-824518988cc0" />
+
+# Integration
+**Alicia Villaseñor Ormeño | 13/11/2025 | 10:00| 22:00| 12 hours | integration iteration 2**
+
+**Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | integration iteration 2**
+
+On this phase the methods and the classes of the diagram will be generated and put in their respective folders
+
+**Client application**
+
+
+**Server application**
+
+<img width="235" height="204" alt="image" src="https://github.com/user-attachments/assets/af30276f-d165-4cab-b1eb-dcd698ff182c" />
+
+# Testing
+**Alicia Villaseñor Ormeño | 14/11/2025 | 13:00| 21:00| 8 hours | testing iteration 2**
+
+**Álvaro de Torres Barón | Day | Begin time | End time | Duration (end - start time) | testing iteration 2**
+
+On this phase the previously implemented code will be tested by the means of unitary tests:
+
+**Client application**
+
+
+
+**Server application**
+
+<img width="248" height="196" alt="image" src="https://github.com/user-attachments/assets/1591fc44-6ae5-4c54-9af9-c3af7a481847" />
