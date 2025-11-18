@@ -375,7 +375,7 @@ At 21:03 we finished the session as there were no doubts or anything else to rev
 1. Opening of the meeting
 2. Review of weekend work
 3. Maven structure and modules
-4. Naming Convention for VPP Files
+4. General issues discussed
 5. Shared Decisions on Maven Modules
 6. Action items and next steps.
 7. Closure of meeting.
