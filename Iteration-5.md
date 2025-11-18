@@ -48,3 +48,4 @@ On this phase we developed the static view of the class diagram for both the cli
 
 **Server static view diagram**
 
+<img width="484" height="96" alt="image" src="https://github.com/user-attachments/assets/7fc2f0ee-90dc-405a-ab1b-8f2f885157db" />
