@@ -61,3 +61,6 @@ On this phase we developed the class diagram for both the client and the server
 <img width="1470" height="375" alt="image" src="https://github.com/user-attachments/assets/bbaafdd1-71a1-4d22-8fa6-88ca69d7620d" />
 
 **Server class diagram**
+<img width="1327" height="320" alt="image" src="https://github.com/user-attachments/assets/ef8995ce-087e-42c4-bcd0-7998840b1cd1" />
+
+
