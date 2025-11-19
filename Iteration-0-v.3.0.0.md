@@ -162,12 +162,23 @@ Finally the transition phase will consist in 2 iterations: the alpha release and
 
 As we are working with Maven the project will be structured in modules,with one component implemented inside each module. For that, the name of the components that are going to be implemented will have the next names:
 
-
-Component name | Iteration | Use Case | Component Version
--- | -- | --
-
-[to be added...]
-
+Component name | Iteration | Use Case | Starting Version
+-- | -- | -- | -- |
+userManagement | 1 | CUC18, SUC18 | 0.0.1 
+bibliographicCatalog| 2 | CUC19, SUC19 | 0.0.1
+bibliographicCatalog| 5 | CUC1, SUC1 | 0.1.1
+bibliographicCatalog| 9 | CUC4, SUC4| 0.2.1
+loanManagement| 3 | CUC20, SUC20 | 0.0.1
+loanManagement| 10 | CUC5, SUC5 | 0.1.1
+loanManagement| 14 | CUC3, SUC3 | 0.2.1
+reservationManagement| 4 | CUC22, SUC22 | 0.0.1
+reservationManagement| 7 | CUC21, SUC21 | 0.1.1
+reservationManagement| 12 | CUC8, SUC8 | 0.2.1
+reservationManagement| 13 | CUC9, SUC9 | 0.3.1
+systemManagement | 8 | CUC25, SUC25 | 0.0.1
+systemManagement | 11 | CUC24, SUC24 | 0.1.1
+systemManagement | 15 | CUC29, SUC29 | 0.2.1
+security | 6 | CUC0, SUC0 | 0.0.1
 
 ### Work assignments
 For correctly approaching this project we decided to separate in three teams coding them with colors: red, yellow and green. Each team will work in parallel 1 iteration per week. The members of each team will be:
