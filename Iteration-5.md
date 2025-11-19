@@ -49,3 +49,15 @@ On this phase we developed the static view of the class diagram for both the cli
 **Server static view diagram**
 
 <img width="484" height="96" alt="image" src="https://github.com/user-attachments/assets/7fc2f0ee-90dc-405a-ab1b-8f2f885157db" />
+
+# Design
+**Alicia Villaseñor Ormeño | 19/11/2025 | 12:00| 19:00| 7 hours | design iteration 5**
+
+**Álvaro de Torres Barón | 19/11/2025 | 09:00 | 17:00 | 8 hours | design iteration 5**
+
+On this phase we developed the class diagram for both the client and the server
+
+**Client class diagram**
+<img width="1470" height="375" alt="image" src="https://github.com/user-attachments/assets/bbaafdd1-71a1-4d22-8fa6-88ca69d7620d" />
+
+**Server class diagram**
