@@ -362,7 +362,7 @@ At 21:03 we finished the session as there were no doubts or anything else to rev
 ## Attendance
 | |
 |------|
-| ❌​Álvaro de Torres Barón -> did not answer the group chat or joined the meeting |
+| ❌​Álvaro de Torres Barón -> couldn't attend due to personal matters |
 | ✔️​Alba Llorente Ramírez |
 | ✔️​Alicia Villaseñor Ormeño |
 | ✔️​Hiba El Farissi |
