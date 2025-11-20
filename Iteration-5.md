@@ -63,4 +63,17 @@ On this phase we developed the class diagram for both the client and the server
 **Server class diagram**
 <img width="1327" height="320" alt="image" src="https://github.com/user-attachments/assets/ef8995ce-087e-42c4-bcd0-7998840b1cd1" />
 
+# Integration
+**Alicia Villaseñor Ormeño | 19-20/11/2025 | 10:00| 17:00| 15 hours | integration iteration 5**
+
+**Álvaro de Torres Barón | 19-20/11/2025 | 12:00 | 19:00 | 15 hours | integration iteration 5**
+
+On this phase the methods and the classes of the diagram will be generated and put in their respective folders
+
+**Client application**
+
+**Server application**
+
+<img width="228" height="207" alt="image" src="https://github.com/user-attachments/assets/5ac44727-d85e-40bc-a1d4-6130ae8996e4" />
+
 
