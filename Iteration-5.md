@@ -76,4 +76,18 @@ On this phase the methods and the classes of the diagram will be generated and p
 
 <img width="228" height="207" alt="image" src="https://github.com/user-attachments/assets/5ac44727-d85e-40bc-a1d4-6130ae8996e4" />
 
+# Testing
+**Alicia Villaseñor Ormeño | 21/11/2025 | 15:00| 23:00| 8 hours | testing iteration 5**
+
+**Álvaro de Torres Barón | 21/11/2025 | 12:00 | 20:00 | 8 hours | testing iteration 5**
+
+On this phase the previously implemented code will be tested by the means of unitary tests:
+
+**Client application**
+
+
+
+**Server application**
+
+<img width="256" height="202" alt="image" src="https://github.com/user-attachments/assets/02888762-fb3e-4b9a-a864-4e2fab0294bb" />
 
