@@ -22,3 +22,7 @@
 ***
 ## Theoretical Work
 > ### [Theoretical Exercise 1](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Theoretical-Exercise-1)
+## Testing repos
+> ### [Problem 1](https://github.com/alballr/ISO2-25-GA1.1-Testing-1)
+> ### [Problem 2](https://github.com/alballr/ISO2-25-GA1.1-Testing-2)
+> ### [Problem 3](https://github.com/alballr/ISO2-25-GA1.1-Testing-3)
