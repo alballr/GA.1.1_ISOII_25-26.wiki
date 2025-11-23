@@ -16,9 +16,9 @@
 > ### [Iteration 4](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-4)
 > ### [Iteration 5](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-5)
 > ### [Iteration 6](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-6)
+### Construction phase ⚙️
 > ### [Iteration 7](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-7)
 > ### [Iteration 9](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-9)
-### Construction phase ⚙️
 ***
 ## Theoretical Work
 > ### [Theoretical Exercise 1](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Theoretical-Exercise-1)
