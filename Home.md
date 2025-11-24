@@ -30,3 +30,6 @@ Here you’ll find detailed information about every aspect of the project — in
 | Git | 2.4 |
 ## Links for the theoretical work part📎
 ​[**Theoretical Work 1**](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Theoretical-Exercise-1)
+​[**Theoretical Work 2 Repo 1**](https://github.com/alballr/ISO2-25-GA1.1-Testing-1)
+​[**Theoretical Work 2 Repo 2**](https://github.com/alballr/ISO2-25-GA1.1-Testing-2)
+​[**Theoretical Work 2 Repo 3**](https://github.com/alballr/ISO2-25-GA1.1-Testing-3)
