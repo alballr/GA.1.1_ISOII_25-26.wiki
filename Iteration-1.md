@@ -83,5 +83,14 @@ Using Visual Paradigm and the class diagram we have generated the code of this c
 
 <img width="357" height="474" alt="Screenshot 2025-11-14 191738" src="https://github.com/user-attachments/assets/8b4289f5-61a1-4c74-b578-79a636765046" />
 
+## Testing
 
+**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**
+  -----|-----|------------|----------|-----------|------|
+  |Hiba El Farissi | 13/11/2025 | 8:30 | 14:30| 6 | Testing iteration 1|
+  | Abdelmouiz Kobry | 13/11/2025 | 8:30 | 14:30| 6 | Testing iteration 1|
+   |Hiba El Farissi | 13/11/2025 | 16:00 | 18:00| 2 | Testing iteration 1|
+  | Abdelmouiz Kobry | 13/11/2025 | 16:00 | 18:00| 2 | Testing iteration 1|
+
+<img width="356" height="139" alt="image" src="https://github.com/user-attachments/assets/89fdd09c-1a21-4565-8a6a-3868f9c457b9" />
 
