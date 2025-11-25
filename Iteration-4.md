@@ -72,9 +72,27 @@ In this part we designed a class diagram for both the client and the server
 <img width="1598" height="392" alt="image" src="https://github.com/user-attachments/assets/b7d13b0f-794f-4b1e-965a-41292e86fedf" />
 
 ## Implementation
+
+**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+  Hiba El Farissi | 18/11/2025 | 8:30 | 14:30| 6 | Implementation iteration 4
+  | Abdelmouiz Kobry | 18/11/2025 | 8:30 | 14:30| 6 | Implementation iteration 4| 
+  Hiba El Farissi | 18/11/2025 | 16:00 | 18:30| 2.5 | Implementation iteration 4
+  | Abdelmouiz Kobry | 18/11/2025 | 16:00 | 18:30| 2.5 | Implementation iteration 4| 
+  Hiba El Farissi | 19/11/2025 | 8:30 | 12:30|  4 | Implementation iteration 4
+  | Abdelmouiz Kobry | 19/11/2025 | 8:30 | 12:30|  4 | Implementation iteration 4| 
+
 <img width="697" height="483" alt="Screenshot 2025-11-25 183228" src="https://github.com/user-attachments/assets/68b9b9eb-703b-497f-a9cd-eeae5869fb79" />
 
 
 ## Testing
+
+ **Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+  Hiba El Farissi | 19/11/2025 | 12:30 | 14:30| 2 | Testing iteration 4
+  | Abdelmouiz Kobry | 19/11/2025 | 12:30 | 14:30| 2 | Testing iteration 4| 
+  Hiba El Farissi | 19/11/2025 | 16:00 | 18:30| 2.5 | Testing iteration 4
+  | Abdelmouiz Kobry | 19/11/2025 | 16:00 | 18:30| 2.5 | Testing iteration 4| 
+
 
 <img width="682" height="547" alt="Screenshot 2025-11-25 183324" src="https://github.com/user-attachments/assets/c9c05ded-9963-4ac3-ac0f-b7b45f2d1b77" />
