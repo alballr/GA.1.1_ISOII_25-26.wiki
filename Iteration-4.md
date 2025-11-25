@@ -70,3 +70,11 @@ In this part we designed a class diagram for both the client and the server
 ### Server Class Diagram
 
 <img width="1598" height="392" alt="image" src="https://github.com/user-attachments/assets/b7d13b0f-794f-4b1e-965a-41292e86fedf" />
+
+## Implementation
+<img width="697" height="483" alt="Screenshot 2025-11-25 183228" src="https://github.com/user-attachments/assets/68b9b9eb-703b-497f-a9cd-eeae5869fb79" />
+
+
+## Testing
+
+<img width="682" height="547" alt="Screenshot 2025-11-25 183324" src="https://github.com/user-attachments/assets/c9c05ded-9963-4ac3-ac0f-b7b45f2d1b77" />
