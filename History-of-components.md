@@ -20,14 +20,15 @@ In this section of the wiki, each version of every component—as well as the ch
 | Iteration | Use Case | Starting Version | Latest Version |
 |-- | -- | -- | -- |
 | 2 | CUC19, SUC19 | 0.0.1 | 0.0.7
-| 5 | CUC1, SUC1 | 0.1.1 | 0.1.2
+| 5 | CUC1, SUC1 | 0.1.1 | 0.1.5
+| 9 | CUC4, SUC4 | 0.2.1 | 0.2.2
 
 ## bibliographicCatalog - client
 | Iteration | Use Case | Starting Version | Latest Version |
 |-- | -- | -- | -- |
 | 2 | CUC19, SUC19 | 0.0.1 | 0.0.13
-| 5 | CUC1, SUC1 | 0.1.1 | 0.1.2
-
+| 5 | CUC1, SUC1 | 0.1.1 | 0.1.5
+| 9 | CUC4, SUC4 | 0.2.1 | 0.2.3
 
 ## loanManagement - server
 | Iteration | Use Case | Starting Version | Latest Version |
@@ -42,28 +43,31 @@ In this section of the wiki, each version of every component—as well as the ch
 ## reservationManagement - server
 | Iteration | Use Case | Starting Version | Latest Version |
 |-- | -- | -- | -- |
- 4 | CUC22, SUC22 | 0.0.1 | 0.0.3
+ 4 | CUC22, SUC22 | 0.0.1 | 0.0.5
+ 7 | CUC21, SUC21 | 0.1.1 | 0.1.2
 
 ## reservationManagement - client
 | Iteration | Use Case | Starting Version | Latest Version |
 |-- | -- | -- | -- |
- 4 | CUC22, SUC22 | 0.0.1 | 0.0.3
+ 4 | CUC22, SUC22 | 0.0.1 | 0.0.5
+ 7 | CUC21, SUC21 | 0.1.1 | 0.1.2
 
 ## security - server
 | Iteration | Use Case | Starting Version | Latest Version |
 |-- | -- | -- | -- |
-| 6 | CUC0, SUC0 | 0.0.1 | 0.0.3
+| 6 | CUC0, SUC0 | 0.0.1 | 0.0.5
 
 ## security - client
 | Iteration | Use Case | Starting Version | Latest Version |
 |-- | -- | -- | -- |
- 6 | CUC0, SUC0 | 0.0.1 | 0.0.3
+ 6 | CUC0, SUC0 | 0.0.1 | 0.0.5
 
 ## systemManagement - server
 | Iteration | Use Case | Starting Version | Latest Version |
 |-- | -- | -- | -- |
+8 | CUC25, SUC25 | 0.0.1 | 0.0.3
 
 ## systemManagement - client
 | Iteration | Use Case | Starting Version | Latest Version |
 |-- | -- | -- | -- |
-
+8 | CUC25, SUC25 | 0.0.1 | 0.0.3
