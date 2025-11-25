@@ -437,20 +437,32 @@ At 18:00 we finished the meeting as there were no more doubts or anything else t
 ## Agenda
 
 1. Opening of the meeting
-2. Week main points
-3. Closure of meeting.
+2. Last iterations review
+3. New maven structure
+4. Imputation table
+5. Testing projects
+6. Component versions
+7. Closure of the meeting
 
 ### 1. Opening of the meeting
 The meeting began at 17:00, with all members.
 
-### 2. Week main points
-This meeting was about the user interfaces, we decided that instead of a having just one general user interface we are going to divide the user interfaces depending on the role of the user, this will also makes us so on the use case diagram we have to change the name commonly named “Client” into something more specific.
+###2. Last iterations review
+We reviewed the work done during last iterations and what improvements could we do with it.
 
-We also warned about having to fill the hour table with our working hours.
+### 3. New maven structure
+After more investigation and discussing our approach with the professor we decided to apply the next structure: For implemening the diferent roles (basic user, system administrator and library manager) we will create 3 new modules in the client parent project (basicUserUI, sysAdminUI, libManagerUI) these three modules will take the interfaces of the other components of the system. Therefore the modules associated to the client version of the components will be only functional, having domain and persistence. For that we have to fix some things:
+- During this week the pairs will have to pay more attention to the interfaces, creating one per type of user that will use that component( ej: systemManagement will have only a interface for the system administrator) 
+-Some use cases will need to be fixed as we realized some pairs used as an actor the "client" instead of the specific role.
 
-We talked about doing the theoretical exercise and we scheduled the delivery of each part of the delivery.
+### 4. Imputation table
+The teams were warned about having to fill the two imputation tables with their working hours. Alba reviewed the correct way to add the hours to them.
 
-We stablish that every time we make a commit we have to increase it’s version value on the history of components tab.
+### 5. Testing projects
+We talked about the planification of the second theoretical exercise and we scheduled the delivery of each phase of the projects so all pairs work according to that delivery dates.
+
+### 6. Component versions
+The correct way to increase the version of the components was reviewed again.
 
 ### 7. Closure of the meeting
 At 17:50 we finished the meeting as there were no more doubts or anything else to review.
