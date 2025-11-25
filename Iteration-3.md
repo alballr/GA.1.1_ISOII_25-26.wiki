@@ -68,7 +68,13 @@ Each diagram specifies the main classes, their responsibilities, and how they in
 
 ## Iteration 3 Implementation
 
-**İrem Batıgün & Lucía Sánchez-Chiquito Gómez | 13/11/2025 | 13.30 | 23.15 | 15 hours (each one) | implementation of iteration 3**
+**İrem Batıgün & Lucía Sánchez-Chiquito Gómez | 13/11/2025 | 13.30 | 23.15 | 17 hours (each one) | implementation of iteration 3**
+
+On this phase we forward engineered our diagrams in order to develop the code
+
+#### Client Implementation
+
+<img width="276" height="179" alt="image" src="https://github.com/user-attachments/assets/a3ba0ba1-ce60-40fc-a63e-a99cdec6a2c8" />
 
 #### Server Implementation (Maven Module)
 
@@ -76,3 +82,9 @@ This view shows the server-side Maven module `it3_implementation_server` for the
 
 <img width="280" height="227" alt="image" src="https://github.com/user-attachments/assets/7fb08721-0b3f-49cd-831a-479a85d0f2b8" />
 
+## Iteration 3 testing
+**İrem Batıgün & Lucía Sánchez-Chiquito Gómez | 13/11/2025 | 14.30 | 23.15 | 9 hours (each one) | testing of iteration 3**
+
+#### Client tests
+
+<img width="317" height="163" alt="image" src="https://github.com/user-attachments/assets/a3b516bf-0f8c-40dd-98a8-ca98f76f384e" />
