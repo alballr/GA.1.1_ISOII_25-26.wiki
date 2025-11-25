@@ -416,3 +416,41 @@ The team collectively reviewed and validated decisions already taken regarding t
 
 ### 7. Closure of the meeting
 At 18:00 we finished the meeting as there were no more doubts or anything else to review.
+
+# Meeting [8] 
+[Meeting Assistance 25-11-25(in).csv]
+
+## Date
+25th November from 17:00 pm to 17:50
+
+## Attendance
+| |
+|------|
+| ✔️​Álvaro de Torres Barón |
+| ✔️​Alba Llorente Ramírez |
+| ✔️​Alicia Villaseñor Ormeño |
+| ✔️​Hiba El Farissi |
+| ✔️​İrem Batıgün |
+| ✔️​Moataz Kobry |
+| ✔️Lucía Sánchez-Chiquito Gómez |
+
+## Agenda
+
+1. Opening of the meeting
+2. Week main points
+3. Closure of meeting.
+
+### 1. Opening of the meeting
+The meeting began at 17:00, with all members.
+
+### 2. Week main points
+This meeting was about the user interfaces, we decided that instead of a having just one general user interface we are going to divide the user interfaces depending on the role of the user, this will also makes us so on the use case diagram we have to change the name commonly named “Client” into something more specific.
+
+We also warned about having to fill the hour table with our working hours.
+
+We talked about doing the theoretical exercise and we scheduled the delivery of each part of the delivery.
+
+We stablish that every time we make a commit we have to increase it’s version value on the history of components tab.
+
+### 7. Closure of the meeting
+At 17:50 we finished the meeting as there were no more doubts or anything else to review.
