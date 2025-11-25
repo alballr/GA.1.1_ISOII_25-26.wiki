@@ -455,6 +455,8 @@ After more investigation and discussing our approach with the professor we decid
 - During this week the pairs will have to pay more attention to the interfaces, creating one per type of user that will use that component( ej: systemManagement will have only a interface for the system administrator) 
 -Some use cases will need to be fixed as we realized some pairs used as an actor the "client" instead of the specific role.
 
+This change will be applied during next week iterations.
+
 ### 4. Imputation table
 The teams were warned about having to fill the two imputation tables with their working hours. Alba reviewed the correct way to add the hours to them.
 
