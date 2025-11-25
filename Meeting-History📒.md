@@ -468,3 +468,10 @@ The correct way to increase the version of the components was reviewed again.
 
 ### 7. Closure of the meeting
 At 17:50 we finished the meeting as there were no more doubts or anything else to review.
+
+##Work to do
+Current work assignations:
+
+Hiba and Kobry: [Iteration 7](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/46)
+Alicia and Álvaro: [Iteration 8](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/47)
+Lucía and Irem: [Iteration 9] (planned for next week but we made the issue beforehand)](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/48)
