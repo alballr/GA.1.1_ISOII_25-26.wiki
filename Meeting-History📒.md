@@ -474,6 +474,6 @@ Current work assignations:
 
 Hiba and Kobry: [Iteration 7](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/46)
 
-Alicia and Álvaro: [Iteration 8](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/47)
+Lucía and Irem: [Iteration 8](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/47)
 
-Lucía and Irem: [Iteration 9](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/48)
+Alicia and Álvaro: [Iteration 9](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/48)
