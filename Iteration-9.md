@@ -11,8 +11,6 @@ Made by:
 
 On this iteration we have to develop the use case 4: Access electronic resources. In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server.
 
-<img width="848" height="610" alt="image" src="https://github.com/user-attachments/assets/fccea163-b4f3-42cf-b470-02faa42045b0" />
-
 ## Use case diagrams
 **Client use case diagram**
 
