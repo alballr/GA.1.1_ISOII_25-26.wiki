@@ -197,12 +197,13 @@ Analysis | 60 € | 45 €
 Design | 50 € | 30 €
 Implementation | 25 € | 15 €
 Testing | 15 € | 7'5 €
-Reunion |25 € |20 €
+Reunion |30 € |25 €
+Management | 150 € |135 €
 
 
 For getting the final cost of the project we created this [excel](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc.aspx?sourcedoc=%7B34e6c3af-5449-4e47-95c8-bbc144a09850%7D&action=edit&wdprevioussession=6c3f304c-e8b2-8f17-c8f0-6b4cf4fae4ea&wdenableroaming=1&wdlcid=es&wdorigin=Other&wdredirectionreason=Force_SingleStepBoot&wdinitialsession=e5b5e548-c566-590a-2928-c4fb39e4e274&wdrldsc=3&wdrldc=1&wdrldr=ContinueInExcel) table with the hours of RADIT for each iteration, getting the following result:
-- Total hours: 1080
-- Total cost: 39.665 €
+- Total hours: 1135
+- Total cost: 48.215 €
 
 The imputation table for our proyect can be found in the following with the estimated vs the real (simulated) hours [link](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B4008ce03-1082-43f9-9113-738147f33940%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1762523578418&web=1)
 
