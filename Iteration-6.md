@@ -7,19 +7,26 @@ Lucia Sánchez-Chiquito Gómez | 17/11 | 08:30 | 14:30| 6 hours | Requirements i
 
 In this iteration I have develop the use case 0, which covers the log in and log out.
 
-### Client's requirements analysis
+### Requirements analysis
+<img width="277" height="315" alt="image" src="https://github.com/user-attachments/assets/268f3e0c-0e4a-42e5-8ae8-2b3484b608bf" />
 
-### Server's requirements analysis
 
 ### Client use case diagram
 
+<img width="668" height="500" alt="image" src="https://github.com/user-attachments/assets/9f87bae2-3afd-4d0c-8e0a-8ded226bb751" />
+
 ### Server use case diagram
+
+<img width="695" height="488" alt="image" src="https://github.com/user-attachments/assets/882ab298-1956-4426-be93-c62bcd2fef5a" />
 
 ### Basic workflow
 
 ### Client Basic workflow
 
+<img width="1311" height="424" alt="image" src="https://github.com/user-attachments/assets/4de67237-9fc1-4f6f-ba3b-324e6f291f19" />
+
 ### Server Basic workflow
+<img width="927" height="592" alt="image" src="https://github.com/user-attachments/assets/1df137f9-ca83-44f6-a4a1-ef0f8ae34d82" />
 
 
 
@@ -28,14 +35,22 @@ Lucia Sánchez-Chiquito Gómez | 17/11 | 08:30 | 18:30| 10 hours | Analysis iter
 
 ### Client static's view  diagram
 
+<img width="813" height="202" alt="image" src="https://github.com/user-attachments/assets/228098b7-b9b0-47bc-babe-e1558b7c37f0" />
+
 ### Server static's view diagram
+<img width="592" height="150" alt="image" src="https://github.com/user-attachments/assets/8772e7f3-ee85-4b31-b2f4-397f2514b118" />
+
 
 ## Iteration 6 design
 Lucia Sánchez-Chiquito Gómez | 18/11 | 08:30 | 20:30| 12 hours | Design iteration 6
 
 ### Client class  diagram
 
+<img width="1523" height="315" alt="image" src="https://github.com/user-attachments/assets/373eb15d-54de-48cb-93c1-92ea544217f3" />
+
 ### Server class diagram
+
+<img width="1515" height="360" alt="image" src="https://github.com/user-attachments/assets/325ec579-d52a-4c09-bf45-53608583548d" />
 
 ## Iteration 6 implementation
 Lucia Sánchez-Chiquito Gómez | 19/11 | 08:30 | 14:30| 17 hours | Implementation iteration 6
