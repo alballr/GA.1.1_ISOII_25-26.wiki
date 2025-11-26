@@ -15,7 +15,7 @@ We realized we didn't have to make branches regarding the working groups. We dec
 
 **Original draft:** [Branch architecture v.1.0.0](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Branch-Architecture-v.1.0.0)
 
-# Iteration 0 v2.0.0 -> v3.0.0
+# Iteration 0 v2.0.0 -> v3.0.0 [13/11/25]
 On 13/11 in class we realized several problems with previous planning:
 -First we didnt understood before the concept of component and how it matched with the iterations and the use cases, therefore we applied 1UC -> 1 component -> 1 iteration
 We now realize that was wrong so we decided to group similar use cases in components. For each component we decided to create a maven module for each of the parent projects (client and server). In addition, this time we added a table with the different versions of the components after each iteration that affects them.
@@ -24,7 +24,7 @@ Another problem is that for simplification we estimated the iterations similarly
 
 **Original draft:** [Iteration 0 version 2](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-0-v.2.0.0)
 
-# Maven Structure and more about Iteration 0 v3.0.0
+# Maven Structure and more about Iteration 0 v3.0.0 [17/11/25]
 
 After trying to merge the work done on the branches during this iterations with the client and server this friday, we realized that our previous knowledge of maven was wrong and we had a lot  of conflicts in our pull requests. Because of that we had to pause our workflow and Lucia, as the maven expert expend extra work hours (that will be remunerated as such) with the assistance of the leader Alba reviewing Maven and deciding with approach to follow for solving our conflicts. With that we reached the following conclusions:
 
@@ -37,3 +37,6 @@ Our way to solve that was to reorganize the code and create the modules on the c
 A new Use Case that we didn't take into account first was added, that is the "login" UC, necessary for managing the different types of users and their permission. This was added to the elaboration phase and will be implemented by Irem and Lucia's team. This new use case will be added to the [iteration 0 v3.0.0](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-0-v.3.0.0) as we haven't finished the new version yet.
 
 We as well took into account the professor's tip on how to work with the vpp files. For that we will work on individual vpps every iteration (a copy of the previous iteration of the same component vpp file) After the iteration, when we do the pull request, the content of this vpp will be added to the global vpp with the information of all the components.
+
+# New iteration 0 modification [26/11/2025]
+When formalising and redefining the hour imputation excel table we realized that the leader of the group hours wasn't being included, but her work coordinating  the work of the other team members and managing the project is also important and should be added to the cost of the project. Therefore that was added to iteration v3.0.0 as part of the total cost.
