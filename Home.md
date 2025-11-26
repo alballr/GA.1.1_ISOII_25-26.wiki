@@ -28,6 +28,7 @@ Here you’ll find detailed information about every aspect of the project — in
 | Maven | 3.9.11 |
 | Microsoft 365 | 2025 |
 | Git | 2.4 |
+| JUnit | 4.13.2 |
 ## Links for the theoretical work part📎
 ​[**Theoretical Work 1**](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Theoretical-Exercise-1)
 
