@@ -447,7 +447,7 @@ At 18:00 we finished the meeting as there were no more doubts or anything else t
 ### 1. Opening of the meeting
 The meeting began at 17:00, with all members.
 
-###2. Last iterations review
+### 2. Last iterations review
 We reviewed the work done during last iterations and what improvements could we do with it.
 
 ### 3. New maven structure
