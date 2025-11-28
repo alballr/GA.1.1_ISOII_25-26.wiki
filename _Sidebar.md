@@ -20,6 +20,9 @@
 > ### [Iteration 7](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-7)
 > ### [Iteration 8](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-8)
 > ### [Iteration 9](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-9)
+> ### [Iteration 10](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-10)
+> ### [Iteration 11](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-11)
+> ### [Iteration 12](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-12)
 ***
 ## Theoretical Work
 ### [Theoretical Exercise 1](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Theoretical-Exercise-1)
