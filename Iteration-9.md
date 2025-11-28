@@ -5,9 +5,9 @@ Made by:
 # Requirements
 
 
-**Alicia Villaseñor Ormeño | 17/11/2025 | 16:00| 18:00| 2 hours | requirements iteration 9**
+**Alicia Villaseñor Ormeño | 24/11/2025 | 15:00| 17:30| 2,30 hours | requirements iteration 9**
 
-**Álvaro de Torres Barón | 17/11/2025 | 12:00 | 14:00 | 2 hours | requirements iteration 9**
+**Álvaro de Torres Barón | 24/11/2025 | |  |  | requirements iteration 9**
 
 On this iteration we have to develop the use case 4: Access electronic resources. In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server.
 
@@ -18,7 +18,7 @@ On this iteration we have to develop the use case 4: Access electronic resources
 
 **Server use case diagram**
 
-
+<img width="510" height="125" alt="image" src="https://github.com/user-attachments/assets/4a9cee30-65b6-4774-8b2b-164ef652900e" />
 
 ## Workflow
 
@@ -28,13 +28,13 @@ On this iteration we have to develop the use case 4: Access electronic resources
 
 **Server basic workflow**
 
-
+<img width="378" height="366" alt="image" src="https://github.com/user-attachments/assets/e764eb2b-3c1a-4caf-b7cf-c2590ed3ae5d" />
 
 # Analysis
 
-**Alicia Villaseñor Ormeño | 19/11/2025 | 14:00| 23:00| 5 hours | analysis iteration 9**
+**Alicia Villaseñor Ormeño | 24/11/2025 | 09:00| 14:00| 5 hours | analysis iteration 9**
 
-**Álvaro de Torres Barón | 19/11/2025 | 12:00 | 18:00 | 6 hours | analysis iteration 9**
+**Álvaro de Torres Barón | 24/11/2025 |  |  |  | analysis iteration 9**
 
 On this phase we developed the static view of the class diagram for both the client and the server.
 
@@ -44,12 +44,12 @@ On this phase we developed the static view of the class diagram for both the cli
 
 **Server static view diagram**
 
-
+<img width="490" height="101" alt="image" src="https://github.com/user-attachments/assets/6559819b-d643-47c0-a99b-70a51bb7ec25" />
 
 # Design
-**Alicia Villaseñor Ormeño | 19/11/2025 | 12:00| 19:00| 7 hours | design iteration 9**
+**Alicia Villaseñor Ormeño | 25/11/2025 | 10:00| 17:00| 7 hours | design iteration 9**
 
-**Álvaro de Torres Barón | 19/11/2025 | 09:00 | 17:00 | 8 hours | design iteration 9**
+**Álvaro de Torres Barón | 25/11/2025 |  |  |  | design iteration 9**
 
 On this phase we developed the class diagram for both the client and the server
 
@@ -59,11 +59,12 @@ On this phase we developed the class diagram for both the client and the server
 
 **Server class diagram**
 
+<img width="1482" height="341" alt="image" src="https://github.com/user-attachments/assets/b3fb9954-1573-4cbe-94df-bb92716f4206" />
 
 # Implementation
-**Alicia Villaseñor Ormeño | 19-20/11/2025 | 10:00| 17:00| 15 hours | implementation iteration 9**
+**Alicia Villaseñor Ormeño | 26-27/11/2025 | 12:00| 17:00| 13 hours | implementation iteration 9**
 
-**Álvaro de Torres Barón | 19-20/11/2025 | 12:00 | 19:00 | 15 hours | implementation iteration 9**
+**Álvaro de Torres Barón | 26-27/11/2025 |  |  |  | implementation iteration 9**
 
 On this phase the methods and the classes of the diagram will be generated and put in their respective folders
 
@@ -74,9 +75,9 @@ On this phase the methods and the classes of the diagram will be generated and p
 <img width="222" height="242" alt="image" src="https://github.com/user-attachments/assets/bc10bf5f-fea9-4e99-a9ca-683741c37045" />
 
 # Testing
-**Alicia Villaseñor Ormeño | 21/11/2025 | 15:00| 23:00| 8 hours | testing iteration 9**
+**Alicia Villaseñor Ormeño | 28/11/2025 | 16:00| 00:00| 8 hours | testing iteration 9**
 
-**Álvaro de Torres Barón | 21/11/2025 | 12:00 | 20:00 | 8 hours | testing iteration 9**
+**Álvaro de Torres Barón | 28/11/2025 |  |  |  | testing iteration 9**
 
 On this phase the previously implemented code will be tested by the means of unitary tests:
 
