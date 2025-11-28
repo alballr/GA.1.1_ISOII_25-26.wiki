@@ -60,3 +60,28 @@ On this phase we developed the class diagram for both the client and the server
 **Server class diagram**
 
 
+# Implementation
+**Alicia Villaseñor Ormeño | 19-20/11/2025 | 10:00| 17:00| 15 hours | implementation iteration 9**
+
+**Álvaro de Torres Barón | 19-20/11/2025 | 12:00 | 19:00 | 15 hours | implementation iteration 9**
+
+On this phase the methods and the classes of the diagram will be generated and put in their respective folders
+
+**Client application**
+
+**Server application**
+
+<img width="222" height="242" alt="image" src="https://github.com/user-attachments/assets/bc10bf5f-fea9-4e99-a9ca-683741c37045" />
+
+# Testing
+**Alicia Villaseñor Ormeño | 21/11/2025 | 15:00| 23:00| 8 hours | testing iteration 9**
+
+**Álvaro de Torres Barón | 21/11/2025 | 12:00 | 20:00 | 8 hours | testing iteration 9**
+
+On this phase the previously implemented code will be tested by the means of unitary tests:
+
+**Client application**
+
+**Server application**
+
+<img width="238" height="244" alt="image" src="https://github.com/user-attachments/assets/fb655d6f-cc17-47da-b2f4-5650ee604f1b" />
