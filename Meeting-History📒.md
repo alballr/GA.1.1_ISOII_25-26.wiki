@@ -477,3 +477,55 @@ Hiba and Kobry: [Iteration 7](https://github.com/alballr/GA.1.1_ISOII_25-26/issu
 Lucía and Irem: [Iteration 8](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/47)
 
 Alicia and Álvaro: [Iteration 9](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/48)
+
+# Meeting [9] 
+[Meeting Assistance 02-12-25(in).csv]
+
+## Date
+2nd December from 17:25 pm to 17:53
+
+## Attendance
+| |
+|------|
+| ✔️​Álvaro de Torres Barón |
+| ✔️​Alba Llorente Ramírez |
+| ✔️​Alicia Villaseñor Ormeño |
+| ✔️​Hiba El Farissi |
+| ✔️​İrem Batıgün |
+| ✔️​Moataz Kobry |
+| ✔️Lucía Sánchez-Chiquito Gómez |
+
+## Agenda
+
+1. Opening of the meeting
+2. Last iterations review
+3. Regarding imputation time
+4. Regarding testing code
+5. Regarding new modules
+6. Adding a new page
+7. Closure of the meeting
+
+### 1. Opening of the meeting
+The meeting began at 17:25, with all members.
+
+### 2. Last iterations review
+We reviewed the work done during last iterations and what improvements could we do with it.
+
+### 3. Regarding imputation time
+
+Alba called our attention regarding that some people did not have the imputation hours updated
+
+### 4. Regarding testing code
+
+Alba reminded us to check that the deadline for finishing the code was on Wednesday so we needed to have everything prepared. Anyway we were given a last chance to do it on Wednesday’s lab
+
+### 5. Regarding new modules
+
+This week we have to move presentation classes to their modules and change their names so that they reflect the component’s name so conflicts are avoided when merged. Also it is better if we had the same format for the vpp’s name (iter*number*_*name*).
+
+### 6. Adding a new page
+
+We have to add a new page with each person’s opinion regarding the project and the expected grade, this small task should be done before the 19th.
+
+### 7. Closure of the meeting
+At 17:53 we finished the meeting as there were no more doubts or anything else to review.
