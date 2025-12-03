@@ -44,14 +44,14 @@ On this itereation we have to develop the **use case 8**: *Request the use of ph
 ## Implementation
 ### Client Code
 
-
-## Testing
-
-
 ### Server Code
 
 
 ## Testing
+### Client Test
+
+### Server Test
+
 
 
 
