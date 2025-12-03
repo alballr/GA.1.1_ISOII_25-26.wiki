@@ -14,11 +14,14 @@ These characteristics reflect the nature of our system; a multi-user, client-ser
 ---
 
 ## 1. Security
-Security ensures that the software protects data and services against unauthorized access, misuse, or corruption. Because our library management system handles user credentials, loan histories, and academic materials, security is treated as a central quality attribute. We integrate it through layered authentication, encrypted communications, and strict access control for each user role (students, staff, administrators).
+Security ensures that the software protects data and services against unauthorized access, misuse, or corruption. Because our library management system handles user credentials, loan histories, and academic materials, security is treated as a central quality attribute.
+>We integrate it through layered authentication, encrypted communications, and strict access control for each user role (students, staff, administrators). For that we have separated very well the interfaces of each role, using different functionalities of the components.
 
 ### Sub-characteristics:
 - **Confidentiality:**  
-  Sensitive user and bibliographic information is only accessible to authorized users. The system implements the University’s Single Sign-On (SSO) service for authentication, ensuring secure access. Database connections use encrypted communication (SSL/TLS), and credentials are never stored in plain text.
+  Sensitive user and bibliographic information is only accessible to authorized users. The system implements the University’s Single Sign-On (SSO) service for authentication, ensuring secure access. Database connections use encrypted communication (SSL/TLS), and credentials are never stored in plain text. 
+
+> For managing the correct log in of the users we added to the functional requirements a new one regarding "login and logout" that was not in the initial planification.
 
 - **Integrity:**  
   All transactions involving loans, reservations, and user updates are atomic and validated through server-side logic to prevent unauthorized modifications or data inconsistencies. Referential integrity is preserved via MySQL constraints and validation layers.
@@ -63,19 +66,17 @@ Maintainability ensures that the system can be efficiently analyzed, modified, e
 
 ### Sub-characteristics:
 - **Modularity:**  
-  The system is divided into independent modules (e.g., User Management, Loan Management, Catalog Management, Reporting). Each module has clear interfaces following the MVC pattern, reducing dependencies and simplifying debugging.
+ The system is divided into independent modules (e.g., User Management, Loan Management, BibliographicRecord, ). Each module has clear interfaces following the MVC pattern, reducing dependencies and simplifying debugging.
+> For this since the start of the project we separated our components in different maven modules and in two different multimodule projects, one for server and one for client
 
 - **Reusability:**  
-  Common components, such as authentication handlers and database utilities, are developed as reusable libraries within the multi-module Maven structure. These can be integrated into future university systems with minimal effort.
-
-- **Capability to Be Analyzed:**  
-  Automated reports (PMD/FindBugs plugins) are used to detect code smells and maintain clean code standards. Log records and monitoring tools provide insights into performance and error sources.
+  Common components, such as authentication handlers and database utilities, are developed as reusable libraries within the multi-module Maven structure. These can be integrated into future university systems with minimal effort..
 
 - **Capability to Be Modified:**  
-  The modular architecture and semantic versioning (Git Flow) make it easy to implement new features or fix bugs without affecting unrelated modules. Configuration files are externalized to allow environment changes without altering source code.
+  The modular architecture and our versioning make it easy to implement new features or fix bugs without affecting unrelated modules. 
 
 - **Capability to Be Tested:**  
-  Each module includes unit and integration tests executed through Maven’s Surefire and Jacoco plugins. These ensure that new updates do not break existing functionality and maintain a minimum coverage of 75%.
+  Each module includes unit and integration tests executed through Maven’s Surefire and Jacoco plugins. These ensure that new updates do not break existing functionality and maintain a minimum coverage of 80%.
 
 ---
 
