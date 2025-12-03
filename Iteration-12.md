@@ -16,14 +16,42 @@ On this itereation we have to develop the **use case 8**: *Request the use of ph
 
 <img width="617" height="161" alt="Screenshot 2025-12-03 085149" src="https://github.com/user-attachments/assets/af53f594-b3b0-4812-9753-816a0814269e" />
 
+### Server Basic work Flow
+
+<img width="569" height="286" alt="image" src="https://github.com/user-attachments/assets/6f2caf35-6015-44b9-bce1-7349839165b8" />
+
 ## Analysis
 
 ### Client Static View Diagram
 
 <img width="1053" height="138" alt="Screenshot 2025-12-03 085233" src="https://github.com/user-attachments/assets/7b5a0dc7-9b7d-4c02-b4d0-73734430cc63" />
 
+### Client Static View Diagram
+
+<img width="586" height="104" alt="image" src="https://github.com/user-attachments/assets/bedd9123-c2a5-4a61-9cd8-ae9b261c3224" />
+
+
 ## Design
 
 ### Client Class Diagram
 
 <img width="1560" height="570" alt="Screenshot 2025-12-03 085406" src="https://github.com/user-attachments/assets/91b5e8bd-ae5f-4ed0-a44e-6be4ba194278" />
+
+### Server Class Diagram
+<img width="1699" height="674" alt="image" src="https://github.com/user-attachments/assets/e67e3193-6b55-4c06-aa38-64412aa3e7c4" />
+
+
+## Implementation
+### Client Code
+
+
+## Testing
+
+
+### Server Code
+
+
+## Testing
+
+
+
