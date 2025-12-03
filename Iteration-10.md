@@ -6,6 +6,7 @@ Made by:
 
 ## Iteration 2 requirements
 **Lucía Sánchez-Chiquito Gómez & İrem Batıgün | 1/12/2025 | 10:00 | 14:00 | 4hours (2 each) | requirements iteration 10**
+
 On this itereation we have to develop the **use case 5**: *manage loan history.* In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server.
 
 ### Client's requirements analysis
