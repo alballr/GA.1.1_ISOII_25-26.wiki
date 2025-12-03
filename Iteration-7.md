@@ -37,12 +37,17 @@ On this itereation we have to develop the **use case 21**: *Control reservation 
 <img width="1102" height="173" alt="Screenshot 2025-11-24 182233" src="https://github.com/user-attachments/assets/b967f09f-a7d1-4ebd-8e3c-bd06a7c3b5f2" />
 
 ### Server Static View Diagram
+<img width="601" height="130" alt="image" src="https://github.com/user-attachments/assets/84a43e41-3f6e-4357-bca0-14aa4282108a" />
 
 
 ## Design
 ### Client Class Diagram
 
 <img width="1298" height="625" alt="Screenshot 2025-12-03 084414" src="https://github.com/user-attachments/assets/35a94f04-3630-4fb5-b0d8-ff702c34cd7b" />
+
+
+### Server Class Diagram
+<img width="1714" height="739" alt="image" src="https://github.com/user-attachments/assets/b8280a52-4210-4ea9-98ff-059b2ef637fa" />
 
 ## Implementation
 ### Client Code
