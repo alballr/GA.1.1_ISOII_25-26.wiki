@@ -366,7 +366,7 @@ At 21:03 we finished the session as there were no doubts or anything else to rev
 | ✔️​Alba Llorente Ramírez |
 | ✔️​Alicia Villaseñor Ormeño |
 | ✔️​Hiba El Farissi |
-| ❌​İrem Batıgün -> did not answer the group chat or joined the meeting |
+| ❌​İrem Batıgün -> Justified leaving |
 | ✔️​Moataz Kobry |
 | ✔️Lucía Sánchez-Chiquito Gómez |
 
