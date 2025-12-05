@@ -15,7 +15,7 @@ These characteristics reflect the nature of our system; a multi-user, client-ser
 
 ## 1. Security
 Security ensures that the software protects data and services against unauthorized access, misuse, or corruption. Because our library management system handles user credentials, loan histories, and academic materials, security is treated as a central quality attribute.
->We integrate it through layered authentication, encrypted communications, and strict access control for each user role (students, staff, administrators). For that we have separated very well the interfaces of each role, using different functionalities of the components.
+>We integrate it through authentication and strict access control for each user role (students, staff, administrators). For that we have separated very well the interfaces of each role, using different functionalities of the components.
 
 ### Sub-characteristics:
 - **Confidentiality:**  
@@ -30,10 +30,10 @@ Security ensures that the software protects data and services against unauthoriz
   The system logs every significant action (loan creation, return, configuration change) with timestamps and user identifiers. This audit trail guarantees that no user can deny having performed a specific operation.
 
 - **Responsibility:**  
-  Each system role (student, librarian, administrator) is associated with specific permissions. The role-based access control (RBAC) model ensures accountability and prevents privilege misuse.
+  Each system role (student, librarian, administrator) is associated with specific permissions.
 
 - **Authenticity:**  
-  Users are authenticated through the university’s official identity provider (SSO), guaranteeing that only legitimate members of the institution access the system. Token-based sessions ensure that all communications originate from verified sources.
+  Users are authenticated through the university’s official identity provider (SSO), guaranteeing that only legitimate members of the institution access the system. 
 
 ---
 
@@ -42,19 +42,16 @@ Usability ensures that the software can be effectively used by its intended audi
 
 ### Sub-characteristics:
 - **Capacity to Recognize Its Adequacy:**  
-  Each user interface (web and mobile) clearly communicates its purpose and available features. For instance, students can easily identify book reservation and renewal sections, while administrators see system configuration panels.
-
-- **Capacity to Be Used:**  
-  The interfaces are intuitive and consistent across platforms. Buttons, labels, and icons follow standardized conventions to ensure familiarity and ease of navigation.
+  For this each user interface (web and mobile) will show clearly its purpose and available features. For instance, students can easily identify book reservation and renewal sections, while administrators see system configuration panels.
 
 - **Protection from User Errors:**  
   The system provides confirmation dialogs before critical actions (e.g., deleting records), input validation for all forms, and contextual help messages to prevent mistakes.
 
 - **User Interface Aesthetics:**  
-  The visual design adopts a minimalist and modern style, with coherent color palettes, spacing, and typography. Accessibility standards (contrast ratio, font size) are respected to enhance readability.
+  The visual design adopts a minimalist and modern style, with coherent color palettes, spacing, and typography. Accessibility standards (contrast ratio, font size) are respected to enhance readability. Buttons, labels, and icons follow standardized conventions to ensure familiarity and ease of navigation.
 
 - **Capacity of Technical Learning:**  
-  The design minimizes the learning curve; even new users can perform core operations after minimal guidance. Tooltips and inline explanations facilitate self-learning.
+  The design of our interface minimizes the learning curve; even new users can perform core operations after minimal guidance. Tooltips and inline explanations facilitate self-learning.
 
 - **Technical Accessibility:**  
   The application is responsive and compatible with assistive technologies (screen readers). It is accessible via modern browsers and mobile devices, ensuring inclusivity for all users.
@@ -68,9 +65,6 @@ Maintainability ensures that the system can be efficiently analyzed, modified, e
 - **Modularity:**  
  The system is divided into independent modules (e.g., User Management, Loan Management, BibliographicRecord, ). Each module has clear interfaces following the MVC pattern, reducing dependencies and simplifying debugging.
 > For this since the start of the project we separated our components in different maven modules and in two different multimodule projects, one for server and one for client
-
-- **Reusability:**  
-  Common components, such as authentication handlers and database utilities, are developed as reusable libraries within the multi-module Maven structure. These can be integrated into future university systems with minimal effort..
 
 - **Capability to Be Modified:**  
   The modular architecture and our versioning make it easy to implement new features or fix bugs without affecting unrelated modules. 
