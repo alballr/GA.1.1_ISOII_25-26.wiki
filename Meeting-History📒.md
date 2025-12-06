@@ -354,7 +354,7 @@ There were no other business
 At 21:03 we finished the session as there were no doubts or anything else to review.
 
 # Meeting [7] 
-[Meeting Assistance 13-11-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/asistencias/Informe%20de%20asistencia%2011-13-25.xlsx?d=wf2a998fb35154dbda71f09acd58453d1&csf=1&web=1&e=pmCVev)
+[Meeting Assistance 18-11-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc.aspx?sourcedoc=%7B6adf4996-22f0-41f5-bc3f-4adaa7b42eee%7D&action=edit&wdinitialsession=89b290dd-c25c-40d3-9043-f06b5866d2fb&wdrldsc=2&wdrldc=1&wdrldr=ReloadInEditMode%2CTransitionNonMetro%2COnSaveAsWebMet)
 
 ## Date
 18th November from 17:00 pm to 18:00
@@ -418,7 +418,7 @@ The team collectively reviewed and validated decisions already taken regarding t
 At 18:00 we finished the meeting as there were no more doubts or anything else to review.
 
 # Meeting [8] 
-[Meeting Assistance 25-11-25(in).csv]
+[Meeting Assistance 25-11-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc.aspx?sourcedoc=%7B432b0ced-3c9e-41f1-a454-3758154c9a9d%7D&action=edit&wdinitialsession=1e091560-d020-82df-d66d-3f73c537952d&wdrldsc=2&wdrldc=1&wdrldr=PromptEditInBrowser%2CReloadInEditMode%2CTransitionNon)
 
 ## Date
 25th November from 17:00 pm to 17:50
@@ -479,7 +479,7 @@ Lucía and Irem: [Iteration 8](https://github.com/alballr/GA.1.1_ISOII_25-26/iss
 Alicia and Álvaro: [Iteration 9](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/48)
 
 # Meeting [9] 
-[Meeting Assistance 02-12-25(in).csv]
+[Meeting Assistance 02-12-25(in).csv](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B765e23e0-926a-46ae-9884-8e459214435f%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1765046517412&web=1)
 
 ## Date
 2nd December from 17:25 pm to 17:53
