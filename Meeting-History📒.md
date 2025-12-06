@@ -529,3 +529,11 @@ We have to add a new page with each person’s opinion regarding the project and
 
 ### 7. Closure of the meeting
 At 17:53 we finished the meeting as there were no more doubts or anything else to review.
+
+Current work assignations:
+
+Hiba and Kobry: [Iteration 12](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/63)
+
+Lucía and Irem: [Iteration 10](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/73)
+
+Alicia and Álvaro: [Iteration 11](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/62)
