@@ -43,5 +43,7 @@ When formalising and redefining the hour imputation excel table we realized that
 
 # Version control addition [3-12-25]
 During the revision of the project we noticed some fails in our project management and decided to add a new page [version control](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Version-control) to fix them. First we had an incorrect approach in our way to visualize the component versions in our project so we had to create a new table in which we established in which version of each component each functional requirement was implemented.
+
 In addition our vision on versioning was also wrong, we said that we were using semantic versioning before but that is incorrect. We now understand what its semantic versioning and how our approach is different from it. As it would be difficult to change everything now we decided with the professor that the best solution was to keep our versioning system and explain it in this new page so it stays written why and how we change the version of each component along the progress of the project.
+
 Not related to this topic, we also realized we weren't tracking correctly the commits before as we weren't including them in the comments of the issues of each iteration. It would be very time-consuming to do so now so we decided to just start doing that from now on instead of changing the past.
