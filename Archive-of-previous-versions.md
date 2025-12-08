@@ -1,5 +1,7 @@
 On this page, you will find all the discarded drafts of the project. It is intended to serve as an informative record of the changes we made and the decisions that had to be revised or corrected along the way.
 
+> [!IMPORTANT] 
+> Older versions are listed in the table of contents and are not visible upon entering the wiki to avoid confusing team members. You must click the dropdown menu to view them. 
 ***
 
 # Iteration 0 v1.0.0 -> v2.0.0
