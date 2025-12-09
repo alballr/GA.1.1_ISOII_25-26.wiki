@@ -537,3 +537,60 @@ Hiba and Kobry: [Iteration 12](https://github.com/alballr/GA.1.1_ISOII_25-26/iss
 Lucía and Irem: [Iteration 10](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/73)
 
 Alicia and Álvaro: [Iteration 11](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/62)
+
+# Meeting [10] 
+[Meeting Assistance 09-12-25(in).csv]()
+
+## Date
+9th December from 17:07 pm to 17:37
+
+## Attendance
+| |
+|------|
+| ✔️​Álvaro de Torres Barón |
+| ✔️​Alba Llorente Ramírez |
+| ✔️​Alicia Villaseñor Ormeño |
+| ✔️​Hiba El Farissi |
+| ✔️​İrem Batıgün |
+| ✔️​Moataz Kobry |
+| ✔️Lucía Sánchez-Chiquito Gómez |
+
+## Agenda
+
+1. Opening of the meeting
+2. Test cases review
+3. Regarding imputation time
+4. Regarding testing code
+5. Regarding new modules
+6. Adding a new page
+7. Closure of the meeting
+
+### 1. Opening of the meeting
+The meeting began at 17:09, with all members.
+
+### 2. Test cases review
+Alba explained in detail everything related about testing, how the test cases implemented on the doc work, what the parameters are for and the outputs we should expect, but as we still had some doubts we will ask Ismael about it.
+
+### 3. Ask Ismael several questions
+
+The questions we have to make Ismael are:
+- Ask if in the tables of test cases to fulfill each use should be done for every method or just one global.
+
+- Ask if we should include “neither” in final column of variables of type enumerations.
+
+- Ask if we have to do pseudocode
+
+### 4. Revise the code
+
+We need to review and maybe change our code for the testing so we check negative numbers are checked.
+
+### 5. Closure of the meeting
+At 17:37 we finished the meeting as there were no more doubts or anything else to review.
+
+Current work assignations:
+
+Hiba and Kobry: [Iteration 13](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/79)
+
+Lucía and Irem: [Iteration 14](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/80)
+
+Alicia and Álvaro: [Iteration 15](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/81)
