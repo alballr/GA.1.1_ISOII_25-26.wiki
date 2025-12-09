@@ -1,1 +1,76 @@
-.
+Made by:
+- Alicia Villaseñor Ormeño (Development of server side)
+- Álvaro de Torres Barón (Development of client side)
+
+# Requirements
+
+**Alicia Villaseñor Ormeño | 05/12/2025 | 18:00| 20:00| 2 hours | requirements iteration 15**
+
+**Álvaro de Torres Barón | 05/12/2025 | 13:00 | 15:00 | 2 hours | requirements iteration 15**
+
+On this iteration we have to develop the use case 29: Manage system updates. In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server.
+
+## Use case diagrams
+**Client use case diagram**
+
+
+
+**Server use case diagram**
+
+<img width="345" height="97" alt="image" src="https://github.com/user-attachments/assets/f545b023-d118-4cb1-8b26-739b22c37bed" />
+
+# Analysis
+
+**Alicia Villaseñor Ormeño | 08/12/2025 | 10:00| 15:00| 5 hours | analysis iteration 15**
+
+**Álvaro de Torres Barón | 08/12/2025 |  |  |  | analysis iteration 15**
+
+On this phase we developed the static view of the class diagram for both the client and the server.
+
+**Client static view diagram**
+
+
+
+**Server static view diagram**
+
+<img width="599" height="97" alt="image" src="https://github.com/user-attachments/assets/5ae02f72-df59-4bb6-9801-8798a3d9f5e5" />
+
+# Design
+**Alicia Villaseñor Ormeño | 09/12/2025 | 11:00| 18:00| 7 hours | design iteration 15**
+
+**Álvaro de Torres Barón | 09/12/2025 |  |  |  | design iteration 15**
+
+On this phase we developed the class diagram for both the client and the server
+
+**Client class diagram**
+
+
+
+**Server class diagram**
+
+<img width="1258" height="393" alt="image" src="https://github.com/user-attachments/assets/13b46648-1a81-49b4-8c40-f66bbd321cf6" />
+
+# Implementation
+**Alicia Villaseñor Ormeño | 10-11/12/2025 | 12:00| 19:30| 14'50 hours | implementation iteration 15**
+
+**Álvaro de Torres Barón | 10-11/12/2025 |  |  |  | implementation iteration 15**
+
+On this phase the methods and the classes of the diagram will be generated and put in their respective folders
+
+**Client application**
+
+**Server application**
+
+
+
+# Testing
+**Alicia Villaseñor Ormeño | 12/12/2025 | 15:00| 23:30| 8'50 hours | testing iteration 15**
+
+**Álvaro de Torres Barón | 12/12/2025 |  |  |  | testing iteration 15**
+
+On this phase the previously implemented code will be tested by the means of unitary tests:
+
+**Client application**
+
+**Server application**
+
