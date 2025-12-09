@@ -5,8 +5,8 @@
 > ### [Quality of Software](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Quality-of-Software) 🛡️
 > ### [Branch Architecture](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Branch-Architecture-v.2.0.0) 🔀
 > ### [History of components](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/History-of-components) 🧩
-> ### [Self-evaluation and personal assesment](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Self%E2%80%90evaluation-and-personal-assesment)
-> ### [Version control](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Version-control)
+> ### [Self-evaluation and personal assesment](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Self%E2%80%90evaluation-and-personal-assesment) 🏅
+> ### [Version control](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Version-control) 📈
 ***
 ## Iterations
 ### Inception phase ✈️
