@@ -61,7 +61,7 @@ On this phase the methods and the classes of the diagram will be generated and p
 
 **Server application**
 
-
+<img width="271" height="198" alt="image" src="https://github.com/user-attachments/assets/53d1fafa-0228-48a5-9c2f-45c1c69d9203" />
 
 # Testing
 **Alicia Villaseñor Ormeño | 12/12/2025 | 15:00| 23:30| 8'50 hours | testing iteration 15**
