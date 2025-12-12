@@ -14,7 +14,7 @@ On this iteration we have to develop the use case 4: Access electronic resources
 ## Use case diagrams
 **Client use case diagram**
 
-
+<img width="321" height="109" alt="image" src="https://github.com/user-attachments/assets/0f486e30-a4d6-4ce5-a460-dc38744dfd82" />
 
 **Server use case diagram**
 
@@ -24,7 +24,7 @@ On this iteration we have to develop the use case 4: Access electronic resources
 
 **Client basic workflow**
 
-
+<img width="308" height="93" alt="image" src="https://github.com/user-attachments/assets/2625d8d2-5c27-4a6e-a016-e51eae3f1bf7" />
 
 **Server basic workflow**
 
@@ -40,7 +40,7 @@ On this phase we developed the static view of the class diagram for both the cli
 
 **Client static view diagram**
 
-
+<img width="424" height="79" alt="image" src="https://github.com/user-attachments/assets/3bf54b3f-0dff-4951-8f45-ff686f19c375" />
 
 **Server static view diagram**
 
@@ -55,7 +55,7 @@ On this phase we developed the class diagram for both the client and the server
 
 **Client class diagram**
 
-
+<img width="638" height="210" alt="image" src="https://github.com/user-attachments/assets/b07f307e-4822-425b-b5c7-7e0f354e43bd" />
 
 **Server class diagram**
 
