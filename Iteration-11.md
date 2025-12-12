@@ -13,7 +13,7 @@ On this iteration we have to develop the use case 24: Configure system parameter
 ## Use case diagrams
 **Client use case diagram**
 
-
+<img width="464" height="250" alt="image" src="https://github.com/user-attachments/assets/c61a37f2-b66d-428e-876c-caeb7dd3e4c8" />
 
 **Server use case diagram**
 
@@ -29,7 +29,7 @@ On this phase we developed the static view of the class diagram for both the cli
 
 **Client static view diagram**
 
-
+<img width="533" height="80" alt="image" src="https://github.com/user-attachments/assets/c282c590-9d23-4887-a3d8-a324822b56d2" />
 
 **Server static view diagram**
 
@@ -44,7 +44,7 @@ On this phase we developed the class diagram for both the client and the server
 
 **Client class diagram**
 
-
+<img width="1028" height="288" alt="image" src="https://github.com/user-attachments/assets/6a60f509-c3f7-4382-a1f1-a0a0383fe6ef" />
 
 **Server class diagram**
 
