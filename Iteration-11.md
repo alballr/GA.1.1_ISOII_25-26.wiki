@@ -74,6 +74,8 @@ On this phase the previously implemented code will be tested by the means of uni
 
 **Client application**
 
+<img width="287" height="192" alt="image" src="https://github.com/user-attachments/assets/49453e3d-ac76-4358-8be6-d363d1e5ea16" />
+
 **Server application**
 
 <img width="299" height="191" alt="image" src="https://github.com/user-attachments/assets/fb0f1251-8572-4716-8453-2608f4ade79c" />
