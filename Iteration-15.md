@@ -85,3 +85,4 @@ On this phase the previously implemented code will be tested by the means of uni
 
 **Server application**
 
+<img width="310" height="243" alt="image" src="https://github.com/user-attachments/assets/c2f45c7c-7e37-438e-8853-eb2841ee9273" />
