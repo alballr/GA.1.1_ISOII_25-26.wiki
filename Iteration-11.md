@@ -10,6 +10,8 @@ Made by:
 
 On this iteration we have to develop the use case 24: Configure system parameters. In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server.
 
+<img width="222" height="231" alt="image" src="https://github.com/user-attachments/assets/d406d7b5-c022-45fa-b3ad-63d4f3f227c2" />
+
 ## Use case diagrams
 **Client use case diagram**
 
