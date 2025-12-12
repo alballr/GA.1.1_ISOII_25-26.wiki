@@ -34,7 +34,7 @@ On this iteration we have to develop the use case 4: Access electronic resources
 
 **Alicia Villaseñor Ormeño | 24/11/2025 | 09:00| 14:00| 5 hours | analysis iteration 9**
 
-**Álvaro de Torres Barón | 24/11/2025 | 10:00 | 15:00 | 5 hours | analysis iteration 9**
+**Álvaro de Torres Barón | 24/11/2025 | 10:00 | 14:00 | 4 hours | analysis iteration 9**
 
 On this phase we developed the static view of the class diagram for both the client and the server.
 
@@ -49,7 +49,7 @@ On this phase we developed the static view of the class diagram for both the cli
 # Design
 **Alicia Villaseñor Ormeño | 25/11/2025 | 10:00| 17:00| 7 hours | design iteration 9**
 
-**Álvaro de Torres Barón | 25/11/2025 | 08:00 | 14:00 | 6 hours | design iteration 9**
+**Álvaro de Torres Barón | 25/11/2025 | 08:00 | 12:00 | 4 hours | design iteration 9**
 
 On this phase we developed the class diagram for both the client and the server
 
@@ -62,9 +62,9 @@ On this phase we developed the class diagram for both the client and the server
 <img width="1482" height="341" alt="image" src="https://github.com/user-attachments/assets/b3fb9954-1573-4cbe-94df-bb92716f4206" />
 
 # Implementation
-**Alicia Villaseñor Ormeño | 26-27/11/2025 | 12:00| 17:00| 13 hours | implementation iteration 9**
+**Alicia Villaseñor Ormeño | 26-27/11/2025 | 12:00| 17:30| 13 hours | implementation iteration 9**
 
-**Álvaro de Torres Barón | 26-27/11/2025 | 10:00 | 16:30 | 13 hours | implementation iteration 9**
+**Álvaro de Torres Barón | 26-27/11/2025 | 10:00 | 19:00 | 18 hours | implementation iteration 9**
 
 On this phase the methods and the classes of the diagram will be generated and put in their respective folders
 
@@ -77,7 +77,7 @@ On this phase the methods and the classes of the diagram will be generated and p
 # Testing
 **Alicia Villaseñor Ormeño | 28/11/2025 | 16:00| 00:00| 8 hours | testing iteration 9**
 
-**Álvaro de Torres Barón | 28/11/2025 | 00:00 | 08:00 | 8 hours | testing iteration 9**
+**Álvaro de Torres Barón | 28/11/2025 | 00:00 | 10:00 | 10 hours | testing iteration 9**
 
 On this phase the previously implemented code will be tested by the means of unitary tests:
 
