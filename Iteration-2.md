@@ -72,7 +72,7 @@ On this phase the methods and the classes of the diagram will be generated and p
 
 **Client application**
 
-<img width="278" height="264" alt="Image" src="https://github.com/user-attachments/assets/895df915-8cdc-406f-b046-f0ab935eaf5c" />
+<img width="250" height="197" alt="image" src="https://github.com/user-attachments/assets/7e30d5e6-2161-4704-8d45-0af91f34ec3e" />
 
 **Server application**
 
@@ -87,7 +87,7 @@ On this phase the previously implemented code will be tested by the means of uni
 
 **Client application**
 
-<img width="289" height="243" alt="image" src="https://github.com/user-attachments/assets/b5fd11e9-d4b0-40de-a1c9-2fe6d7829cc7" />
+<img width="250" height="218" alt="image" src="https://github.com/user-attachments/assets/99d8adb0-3276-42ba-9b10-2b8475c78d9c" />
 
 **Server application**
 
