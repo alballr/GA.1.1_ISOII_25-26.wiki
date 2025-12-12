@@ -66,6 +66,8 @@ On this phase the methods and the classes of the diagram will be generated and p
 
 **Client application**
 
+<img width="250" height="218" alt="image" src="https://github.com/user-attachments/assets/54230f49-14c2-4b5d-89c0-f757fdc4ce0d" />
+
 **Server application**
 
 <img width="271" height="198" alt="image" src="https://github.com/user-attachments/assets/53d1fafa-0228-48a5-9c2f-45c1c69d9203" />
