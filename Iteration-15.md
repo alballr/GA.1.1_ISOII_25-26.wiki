@@ -10,10 +10,13 @@ Made by:
 
 On this iteration we have to develop the use case 29: Manage system updates. In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server.
 
+<img width="166" height="190" alt="image" src="https://github.com/user-attachments/assets/af8eac4e-e151-48ed-95c2-9d172d01ac69" />
+
+
 ## Use case diagrams
 **Client use case diagram**
 
-
+<img width="321" height="97" alt="image" src="https://github.com/user-attachments/assets/eeaec268-a601-48cc-a578-c319f43c6fb6" />
 
 **Server use case diagram**
 
@@ -29,7 +32,7 @@ On this phase we developed the static view of the class diagram for both the cli
 
 **Client static view diagram**
 
-
+<img width="437" height="80" alt="image" src="https://github.com/user-attachments/assets/8bb625af-c1ba-4bf4-8090-85230ada3547" />
 
 **Server static view diagram**
 
@@ -44,7 +47,7 @@ On this phase we developed the class diagram for both the client and the server
 
 **Client class diagram**
 
-
+<img width="741" height="69" alt="image" src="https://github.com/user-attachments/assets/e9734b9e-82ef-4241-907d-eafd978108b9" />
 
 **Server class diagram**
 
