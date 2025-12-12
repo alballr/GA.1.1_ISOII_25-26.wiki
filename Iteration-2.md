@@ -5,7 +5,7 @@ Made by:
 # Requirements
 <img width="592" height="27" alt="image" src="https://github.com/user-attachments/assets/3b6d9e41-8ae9-4ef4-93bd-a655ce6f575e" />
 
-**Alicia Villaseñor Ormeño | 10/11/2025 | 16:00| 18:00| 2 hours | requirements iteration 2**
+**Alicia Villaseñor Ormeño | 10/11/2025 | 16:00| 19:00| 3 hours | requirements iteration 2**
 
 **Álvaro de Torres Barón | 10/11/2025 | 10:00 | 14:00 | 4 hours | requirements iteration 2**
 
@@ -34,7 +34,7 @@ On this iteration we have to develop the use case 19: create, update, and delete
 
 # Analysis
 
-**Alicia Villaseñor Ormeño | 10/11/2025 | 18:00| 23:00| 5 hours | analysis iteration 2**
+**Alicia Villaseñor Ormeño | 10/11/2025 | 18:00| 22:00| 4 hours | analysis iteration 2**
 
 **Álvaro de Torres Barón | 10/11/2025 | 10:00 | 14:00 | 4 hours | analysis iteration 2**
 
@@ -49,7 +49,7 @@ On this phase we developed the static view of the class diagram for both the cli
 <img width="837" height="398" alt="image" src="https://github.com/user-attachments/assets/a2b24808-1127-452c-a65c-95fbb25f9231" />
 
 # Design
-**Alicia Villaseñor Ormeño | 11/11/2025 | 13:00| 20:00| 7 hours | design iteration 2**
+**Alicia Villaseñor Ormeño | 11/11/2025 | 12:00| 20:00| 8 hours | design iteration 2**
 
 **Álvaro de Torres Barón | 11/11/2025 | 08:00 | 15:00 | 7 hours | design iteration 2**
 
@@ -63,7 +63,7 @@ On this phase we developed the class diagram for both the client and the server
 
 <img width="1635" height="591" alt="image" src="https://github.com/user-attachments/assets/a2041c0b-4df2-4a17-9ba9-824518988cc0" />
 
-# Integration
+# Implementation
 **Alicia Villaseñor Ormeño | 13/11/2025 | 10:00| 22:00| 12 hours | integration iteration 2**
 
 **Álvaro de Torres Barón | 13/11/2025 | 05:00 | 20:00 | 15 hours | integration iteration 2**
@@ -79,7 +79,7 @@ On this phase the methods and the classes of the diagram will be generated and p
 <img width="235" height="204" alt="image" src="https://github.com/user-attachments/assets/af30276f-d165-4cab-b1eb-dcd698ff182c" />
 
 # Testing
-**Alicia Villaseñor Ormeño | 14/11/2025 | 13:00| 21:00| 8 hours | testing iteration 2**
+**Alicia Villaseñor Ormeño | 14/11/2025 | 12:00| 21:00| 9 hours | testing iteration 2**
 
 **Álvaro de Torres Barón | 14/11/2025 | 08:00 | 19:00 | 11 hours | testing iteration 2**
 
