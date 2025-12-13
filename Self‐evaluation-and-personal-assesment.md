@@ -14,7 +14,7 @@ Regarding the project I must say that the experience has been both enriching and
 
 Regarding the professor I wish I could have gone to more of his classes, his explanations (and rumblings) were always entertaining, useful or both if lucky. He is the kind of boss I expect to have and the type of professional I aspire to become.
 
-**Expected score achieved:*6*
+**Expected score achieved:6**
 # Alicia Villaseñor Ormeño
 
 
