@@ -13,6 +13,7 @@ On this itereation we have to develop the **use case 9**: *Request the use and l
 
 ### Server Requirement Analysis
 
+<img width="634" height="130" alt="image" src="https://github.com/user-attachments/assets/4bcb32f9-b2c7-4729-8a12-65573a2a6a42" />
 
 ### Client Use Case Diagram
 <img width="869" height="210" alt="Screenshot 2025-12-13 180640" src="https://github.com/user-attachments/assets/00ce4b64-6398-42f0-8f94-39fba785c7bd" />
@@ -35,12 +36,16 @@ On this itereation we have to develop the **use case 9**: *Request the use and l
 
 ### Server Static View Diagram
 
+<img width="611" height="95" alt="image" src="https://github.com/user-attachments/assets/1db929c1-c228-42a9-b187-b11da4a393a8" />
+
 ## Design
 
 ### Client Class Diagram
 <img width="1606" height="497" alt="Screenshot 2025-12-13 180733" src="https://github.com/user-attachments/assets/739571c7-b548-4450-ac56-30f93adcc44e" />
 
 ### Server Class Diagram
+
+<img width="1701" height="632" alt="image" src="https://github.com/user-attachments/assets/e383fdaa-58eb-46ea-8ac9-73c38ffcca10" />
 
 ## Implementation
 
