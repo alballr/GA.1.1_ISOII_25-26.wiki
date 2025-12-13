@@ -12,6 +12,10 @@ On this itereation we have to develop the **use case 8**: *Request the use of ph
 
 <img width="679" height="231" alt="Screenshot 2025-12-03 085054" src="https://github.com/user-attachments/assets/bd1f4efe-34c5-4f41-8fa8-f580cdb22787" />
 
+### Server Requirement Analysis
+
+<img width="597" height="147" alt="image" src="https://github.com/user-attachments/assets/867a3428-42d9-4b3c-a43f-16e8f0c48fc8" />
+
 ### Client Basic work Flow
 
 <img width="617" height="161" alt="Screenshot 2025-12-03 085149" src="https://github.com/user-attachments/assets/af53f594-b3b0-4812-9753-816a0814269e" />
