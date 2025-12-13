@@ -26,7 +26,7 @@ On this itereation we have to develop the **use case 8**: *Request the use of ph
 
 <img width="1053" height="138" alt="Screenshot 2025-12-03 085233" src="https://github.com/user-attachments/assets/7b5a0dc7-9b7d-4c02-b4d0-73734430cc63" />
 
-### Client Static View Diagram
+### Server Static View Diagram
 
 <img width="586" height="104" alt="image" src="https://github.com/user-attachments/assets/bedd9123-c2a5-4a61-9cd8-ae9b261c3224" />
 
