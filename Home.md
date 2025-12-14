@@ -17,7 +17,7 @@ Here you’ll find detailed information about every aspect of the project — in
 
 | Description              | Site|
 |---------------------------|--------------|
-| Hour imputation table     | [link](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B4008ce03-1082-43f9-9113-738147f33940%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1763317811709&web=1) |
+| Hour imputation table     | [link](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/[workingHours.xlsx](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/Documentos%20compartidos/General/workingHours.xlsx?d=w4008ce03108243f99113738147f33940&csf=1&web=1&e=B7Wxxh)?d=w4008ce03108243f99113738147f33940&csf=1&web=1&e=B7Wxxh) |
 
 ## Technologies used for the development of the project🔨​
 | Technology | Version |
