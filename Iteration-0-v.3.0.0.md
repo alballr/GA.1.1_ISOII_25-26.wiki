@@ -159,6 +159,7 @@ In this phase we will work on the rest of the functional requirements, resulting
 Finally the transition phase will consist in 2 iterations: the alpha release and beta release, with the final deployment of the system after those. This phase will have a fixed cost of 2000€
 
 ## Components design
+> ⚠️ **Note** A better approach on component design was added into the page [version control](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Version-control)
 
 As we are working with Maven the project will be structured in modules,with one component implemented inside each module. For that, the name of the components that are going to be implemented will have the next names:
 
