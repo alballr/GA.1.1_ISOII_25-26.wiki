@@ -202,11 +202,11 @@ Reunion |30 € |25 €
 Management | 150 € |135 €
 
 
-For getting the final cost of the project we created this [excel](https://pruebasaluuclm.sharepoint.com/:x:/s/ISOII-GA.1.1/IQCvw-Y0SVRHTpXIu8FEoJhQAY9v_QwkVYEar4m0ksdf2YU?e=JWtnTN) table with the hours of RADIT for each iteration, getting the following result:
+For getting the final cost of the project we created this [excel](https://pruebasaluuclm.sharepoint.com/:x:/s/ISOII-GA.1.1/IQCvw-Y0SVRHTpXIu8FEoJhQAY9v_QwkVYEar4m0ksdf2YU) table with the hours of RADIT for each iteration, getting the following result:
 - Total hours: 1168.1
 - Total cost: 51.215 €
 
-The imputation table for our proyect can be found in the following with the estimated vs the real (simulated) hours [link](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B4008ce03-1082-43f9-9113-738147f33940%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1762523578418&web=1)
+The imputation table for our proyect can be found in the following with the estimated vs the real (simulated) hours [link](https://pruebasaluuclm.sharepoint.com/:x:/s/ISOII-GA.1.1/IQADzghAghD5Q5ETc4FH8zlAAb5V7EFjWPh--ShT1IxCFz0)
 
 ### Project Calendar
 This will be the calendar we will follow for the project, starting Elaboration phase on 10/11/2025 and finishing with the last release on 19/12/25.
