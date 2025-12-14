@@ -25,9 +25,13 @@ Regarding the professor I wish I could have gone to more of his classes, his exp
 
 **Expected score achieved:6**
 # Alicia Villaseñor Ormeño
+This project overall has been very stressful to start with, but at the end it turned out right. The first weeks of work it was honestly kind of a mess. We thought we were doing a correct follow-up of the project, but we had to fix things over and over again, which was quite frustrating. After some weeks, things started looking brighter and we started organizing things correctly and we coordinated with each other much better. 
 
+In my personal experience this project has taught me a lot of things, specially regarding the use and structuring of GitHub(which I found extremely useful and helpful, given that it's a tool we will use for the rest of our professional life), and also with the simulation of how a real life work environment is supposed to look like. Another important aspect I learned was how to deal with problems and adapt when things do not go as planned. Instead of giving up or getting stuck, we had to analyze what went wrong and find better solutions, which helped improve both the project and our workflow. 
 
-**Expected score achieved:**
+But I think in general the most important thing this project has taught me is the importance of communication and teamwork. Once we started coordinating better and clearly distributing tasks, our progress became much smoother and more efficient. This experience has prepared me better for future projects, both academic and professional, as it showed me what working in a structured, collaborative environment really looks like.
+
+**Expected score achieved: 9**
 # Irem Batigün
 
 
