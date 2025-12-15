@@ -1,10 +1,10 @@
-.# Iteration 10
+# Iteration 10
 
 Made by:
   - Lucía Sánchez-Chiquito Gómez
   - Irem Batigun
 
-## Iteration 2 requirements
+## Iteration 10 requirements
 **Lucía Sánchez-Chiquito Gómez & İrem Batıgün | 1/12/2025 | 10:00 | 14:00 | 4hours (2 each) | requirements iteration 10**
 
 On this itereation we have to develop the **use case 5**: *manage loan history.* In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server.
@@ -34,7 +34,7 @@ On this itereation we have to develop the **use case 5**: *manage loan history.*
 
 **Basically describe in simple steps how our system will behave normally, with no errors or weird things happening, starting from the interaction of the user ending with the return from the system**
 
-## Iteration 2 analysis
+## Iteration 10 analysis
 **Lucía Sánchez-Chiquito Gómez & İrem Batıgün | 1/12/2025 | 10:00 | 18:00 | 8hours (4 each) | analysis iteration 10**
 
 On this phase we developed the static view of the class diagram for both the client and the server
@@ -47,7 +47,7 @@ On this phase we developed the static view of the class diagram for both the cli
 
 **Server static's view diagram**
 
-## Iteration 2 design
+## Iteration 10 design
 **Lucía Sánchez-Chiquito Gómez & İrem Batıgün | 2/12/2025 | 10:00 | 17:30 | 15hours (7,5 each) | design iteration 10**
 
 On this phase we developed the class diagram for both the client and the server
@@ -60,3 +60,28 @@ On this phase we developed the class diagram for both the client and the server
 
 **Server's class diagram**
 
+## Iteration 10 implementation
+**Lucía Sánchez-Chiquito Gómez & İrem Batıgün | 4/12/2025 | 10:00 | 17:30 | 30 hours (15 each) | implementation iteration 10**
+
+On this phase forward engineered our diagrams in order to develop the code
+
+### Client's application
+
+**Screenshot of the .java files of the client**
+
+### Server's application
+
+**Screenshot of the .java files of the server**
+
+## Iteration 10 testing
+**Lucía Sánchez-Chiquito Gómez & İrem Batıgün | 5/12/2025 | 10:00 | 17:30 | 18 hours (9 each) | testing iteration 10**
+
+On this phase tested the perviously inplemented code and we made sure it passed all the tests
+
+### Client's tests
+
+**Screenshot of the .java files of the client**
+
+### Server's tests
+
+**Screenshot of the .java files of the server**
