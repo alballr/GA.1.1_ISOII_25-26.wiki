@@ -10,7 +10,7 @@ Made by:
 On this itereation we have to develop the **use case 5**: *manage loan history.* In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server.
 
 ### Client's requirements analysis
-<img width="241" height="269" alt="image" src="https://github.com/user-attachments/assets/5f718880-c4a7-44ad-a8a5-b3e484f7968c" />
+<img width="236" height="260" alt="image" src="https://github.com/user-attachments/assets/03b19b90-8ef1-429a-9fd2-c4efb3406128" />
 
 ### Server's requirements analysis
 
@@ -18,7 +18,7 @@ On this itereation we have to develop the **use case 5**: *manage loan history.*
 ### Client use case diagram
 
 **Client's use case diagram**
-<img width="660" height="496" alt="image" src="https://github.com/user-attachments/assets/d8216ffa-361a-416e-8b8d-9e25f2e407d8" />
+<img width="825" height="523" alt="image" src="https://github.com/user-attachments/assets/6971fe84-32ca-4385-b1ac-df5750b94928" />
 
 ### Server use case diagram
 
@@ -67,7 +67,11 @@ On this phase forward engineered our diagrams in order to develop the code
 
 ### Client's application
 
-**Screenshot of the .java files of the client**
+<img width="216" height="94" alt="image" src="https://github.com/user-attachments/assets/980063f4-9687-407a-9b06-68ec01171283" />
+
+For the presentation part it will be in the basic user interface 
+<img width="167" height="42" alt="image" src="https://github.com/user-attachments/assets/43a8191a-91c1-4870-b4f6-e57d9267a400" />
+
 
 ### Server's application
 
@@ -80,7 +84,11 @@ On this phase tested the perviously inplemented code and we made sure it passed 
 
 ### Client's tests
 
-**Screenshot of the .java files of the client**
+<img width="250" height="105" alt="image" src="https://github.com/user-attachments/assets/9000ce41-aad5-44d6-9cfe-ef0e095b47c0" />
+
+
+<img width="212" height="55" alt="image" src="https://github.com/user-attachments/assets/195e7a12-b8aa-4eb4-9c67-7418e757a8b6" />
+
 
 ### Server's tests
 
