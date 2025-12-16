@@ -68,7 +68,10 @@ On this phase forward engineered our diagrams in order to develop the code
 
 ### Client's application
 
-**Screenshot of the .java files of the client**
+<img width="216" height="128" alt="image" src="https://github.com/user-attachments/assets/9ed218a2-5de9-4a1e-8b0e-80dddec41088" />
+
+<img width="182" height="32" alt="image" src="https://github.com/user-attachments/assets/718e152a-1c3c-4563-b344-d0308392e234" />
+
 
 ### Server's application
 
@@ -80,8 +83,11 @@ On this phase forward engineered our diagrams in order to develop the code
 On this phase tested the perviously inplemented code and we made sure it passed all the tests
 
 ### Client's tests
+<img width="253" height="129" alt="image" src="https://github.com/user-attachments/assets/33cd60fb-d54d-4c4a-bad1-e41136554b74" />
 
-**Screenshot of the .java files of the client**
+<img width="221" height="49" alt="image" src="https://github.com/user-attachments/assets/ed8f23b4-0072-41a6-b338-81f9a5709384" />
+
+
 
 ### Server's tests
 
