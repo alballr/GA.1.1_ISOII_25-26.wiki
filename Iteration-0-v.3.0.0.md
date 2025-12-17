@@ -210,6 +210,6 @@ The imputation table for our proyect can be found in the following with the esti
 
 ### Project Calendar
 This will be the calendar we will follow for the project, starting Elaboration phase on 10/11/2025 and finishing with the last release on 19/12/25.
-[calendar](https://pruebasaluuclm.sharepoint.com/:x:/r/sites/ISOII-GA.1.1/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B6f061f9a-738c-44dd-9e0d-42ebb8fdd878%7D&wdOrigin=TEAMS-MAGLEV.teamsSdk_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1763317679385&web=1)
+[calendar](https://pruebasaluuclm.sharepoint.com/:x:/s/ISOII-GA.1.1/IQCaHwZvjHPdRJ4NQuu4_dh4AT37UTlZWRBIcc6MNMoSBj4)
 <img width="1047" height="518" alt="image" src="https://github.com/user-attachments/assets/b06614c4-9020-4e7f-9a1c-0c2b12ffbca9" />
 
