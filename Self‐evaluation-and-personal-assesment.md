@@ -39,12 +39,20 @@ Despite the mistakes made along the way, I am grateful for the growth this exper
 **Expected score achieved:**
 ## Álvaro de Torres Barón
 
-I must start by saying that my experience with this project has been completely different than any of my colleges due to my particular circumstances, still I think this was an opportunity for growth that led me to learn a different set of things that maybe otherwise I wouldn’t.
+The project has proven to be a very strange endeavor. Sometimes I knew what to do, other times I didn’t, sometimes I was able to do it, others I wasn’t. It’s been a tough learning experience since the first half seemed like communication was somewhat lacking and development appeared chaotic, due to the nature of the project, and on the second half it was my own life what didn’t have enough communication and was completely chaotic. Thankfully by that time I already had a grasp of github and maven, which became really easy to use after some time.
+
+If I could give my group a grade it would have to be a 10. They have always been helpful, they have always been understanding and kind with my personal situation. I couldn’t have asked for a better team to do this work with.
+
+Personally it didn’t help that I wasn’t the best communicator, which is a problem since communication is one of the most important attributes a team needs, which would have saved me a couple of headaches. Also I wish I could have done more, I feel like I let my friends down as I have needed quite a lot of help and I don’t like feeling like dead weight or having to be helped, which is another aspect that I need to work on.
 
 Regarding the project I must say that the experience has been both enriching and enlightening, what started as a chaotic mess of commits, pull requests and branches became an easy to flow with current as my knowledge and skills improved, with time (and the help of my friends) I have become able to understand (even if not fully) how real software development works through a process of baby engineering steps to become a real software engineer.
 
 Regarding the professor I wish I could have gone to more of his classes, his explanations (and rumblings) were always entertaining, useful or both if lucky. He is the kind of boss I expect to have and the type of professional I aspire to become.
 
+If I could give some advice to next year students it would be:
+- Chill out, it’s not about doing it right, it’s about learning.
+- The communication between each other and also the professor is key to do this project as smoothly as possible.
+- Have fun (you won’t).
 **Expected score achieved:6**
 ## Alicia Villaseñor Ormeño
 This project overall has been very stressful to start with, but at the end it turned out right. The first weeks of work it was honestly kind of a mess. We thought we were doing a correct follow-up of the project, but we had to fix things over and over again, which was quite frustrating. After some weeks, things started looking brighter and we started organizing things correctly and we coordinated with each other much better. 
