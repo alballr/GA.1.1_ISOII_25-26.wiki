@@ -53,6 +53,7 @@ If I could give some advice to next year students it would be:
 - Chill out, it’s not about doing it right, it’s about learning.
 - The communication between each other and also the professor is key to do this project as smoothly as possible.
 - Have fun (you won’t).
+
 **Expected score achieved:6**
 ## Alicia Villaseñor Ormeño
 This project overall has been very stressful to start with, but at the end it turned out right. The first weeks of work it was honestly kind of a mess. We thought we were doing a correct follow-up of the project, but we had to fix things over and over again, which was quite frustrating. After some weeks, things started looking brighter and we started organizing things correctly and we coordinated with each other much better. 
