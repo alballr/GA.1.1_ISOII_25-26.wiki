@@ -84,9 +84,25 @@ But I think in general the most important thing this project has taught me is th
 
 **Expected score achieved:**
 ## Abdelmouiz Kobry
+This project was really good for me to learn and grow. I learned a lot about working with others and getting things done on time. The project required me to be very organized and flexible which helped me become better at working with a team that makes software. I had to work and be responsible and this project helped me do that. The project was an experience for me both, in terms of learning new technical skills and learning more about myself.
+
+I had a time getting used to the project structure. The project structure was really complicated. People were always changing their minds. This was especially true when it came to things like GitHub and Maven.
+
+At times during the project people did not understand how the project was organized and how all the parts fit together. This caused a lot of confusion and things got delayed.
+
+To deal with this I had to keep learning things. I had to read the documentation for the project and work closely with my teammates. We had to make sure we understood everything correctly and fix any mistakes soon as we found them. I had to work with my teammates to clarify things, about the project structure and to correct any errors with GitHub and Maven.
+
+Teamwork was really important to get through the times. When you work with a team that is motivated and committed they help you out when things get rough. This way Teamwork helps you to get better at working and Teamwork makes your workflow better too.
+
+Over time Teamwork got a lot better. It was easier to see who was doing what and things got done faster because of good Teamwork.
+
+I want to thank the professor for all his help. The professor guided us. Supported us the whole time, which really helped our team get past a lot of problems with ideas and technical stuff. The professor explained things to us in a way that made sense. He gave us feedback that helped us understand the hard parts of the project. This made us think about what we did wrong. We learned from our mistakes, which is a big part of learning and the professor helped us with that. The professor was really helpful, throughout the project.
+
+Overall, despite the initial challenges, this project helped me gain a deeper understanding of real-world software engineering practices, problem-solving skills, and teamwork. I consider this experience invaluable for my academic and professional development.
 
 
-**Expected score achieved:**
+**Expected score achieved:8,5**
+
 ## Lucía Sánchez-Chiquito Gómez
 I am not really sure how i feel about this project. For starters I think it was too much time-consuming and frustrating most days, especially at the beginning of the semester. I am kind of sad because i feel that i only did ISO this semester, but I think this happened mostly because Alba was very stressed and we wanted to be up to her expectations, this is not a criticism , after all it´s thanks to her that we did a terrific job. But being very good in something has a price to pay, and in this case it was our time and hours of sleep.
 
