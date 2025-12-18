@@ -84,7 +84,7 @@ Using Visual Paradigm and the class diagram we have generated the code of this c
 
 ## Testing
 |**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
-  -----|-----|------------|----------|-----------|------||
+  -----|-----|------------|----------|-----------|------|
 Hiba El Farissi |10/12/2025 | 8:30 | 14:30| 6 | Testing iteration 13
   | Abdelmouiz Kobry | 10/12/2025 | 8:30 | 14:30| 6 | Testing iteration 13|
 Hiba El Farissi | 10/12/2025 | 16:00 | 17:30| 1.5 | Testing iteration 13
