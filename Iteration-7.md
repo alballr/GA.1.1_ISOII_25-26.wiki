@@ -94,6 +94,7 @@ On this itereation we have to develop the **use case 21**: *Control reservation 
 <img width="623" height="662" alt="Screenshot 2025-12-03 084546" src="https://github.com/user-attachments/assets/b163d4bd-8245-4f5d-aa36-90f22fde85ad" />
 
 ### Server Code
+<img width="517" height="483" alt="Screenshot 2025-12-18 203344" src="https://github.com/user-attachments/assets/fddb97e2-1af3-4c7d-bc01-fc1c8bd34e57" />
 
 
 ## Testing
@@ -113,5 +114,6 @@ On this itereation we have to develop the **use case 21**: *Control reservation 
 ### Server Test
 
 
+<img width="545" height="568" alt="Screenshot 2025-12-18 203405" src="https://github.com/user-attachments/assets/fa0f939d-87ed-452e-9e81-0e09c83b1582" />
 
 
