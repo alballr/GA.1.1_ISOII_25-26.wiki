@@ -109,4 +109,4 @@ Hiba El Farissi | 05/12/2025 | 8:30 | 10:00| 1.5 | Testing iteration 12
 
 ### Server Test
 
-<img width="566" height="623" alt="Screenshot 2025-12-18 202937" src="https://github.com/user-attachments/assets/3baf1fc4-547b-4b95-a602-56b42c610fc3" />
+<img width="573" height="594" alt="Screenshot 2025-12-18 203228" src="https://github.com/user-attachments/assets/3e2d585c-37c6-450d-a3e7-26944d72f905" />
