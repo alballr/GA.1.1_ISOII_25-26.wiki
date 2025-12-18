@@ -82,7 +82,13 @@ In this part we designed a class diagram for both the client and the server
   Hiba El Farissi | 20/11/2025 | 8:30 | 12:30|  4 | Implementation iteration 4
   | Abdelmouiz Kobry | 20/11/2025 | 8:30 | 12:30|  4 | Implementation iteration 4| 
 
+### Client Part
+
 <img width="697" height="483" alt="Screenshot 2025-11-25 183228" src="https://github.com/user-attachments/assets/68b9b9eb-703b-497f-a9cd-eeae5869fb79" />
+
+### Server Part
+
+<img width="500" height="366" alt="Screenshot 2025-12-18 203733" src="https://github.com/user-attachments/assets/52c68fbb-f71f-44db-a35d-84cd0cbb41d4" />
 
 
 ## Testing
@@ -96,5 +102,10 @@ In this part we designed a class diagram for both the client and the server
   Hiba El Farissi | 21/11/2025 | 8:30 | 12:30|  4 | Testing iteration 4
   | Abdelmouiz Kobry | 21/11/2025 | 8:30 | 12:30|  4 | Testing iteration 4| 
 
+### Client Part
 
 <img width="682" height="547" alt="Screenshot 2025-11-25 183324" src="https://github.com/user-attachments/assets/c9c05ded-9963-4ac3-ac0f-b7b45f2d1b77" />
+
+### Server Part
+
+<img width="523" height="399" alt="Screenshot 2025-12-18 203812" src="https://github.com/user-attachments/assets/d2e29de5-4902-4638-bd05-f80254917df0" />
