@@ -12,12 +12,28 @@ Regarding version control, we detected too late flaws in how we tracked componen
 
 Overall, the project log reflects a realistic learning process. A lot of mistakes, corrections, and more mistakes but with a continuous improvement in project planning, GitHub and Maven.
 
-
 # 2. Group Self-assessment
 
 As a group, we believe we deserve a final mark of 9.5.
 
 This assessment is justified by the complexity of the project, the quality of the final deliverables, and the strong learning progression demonstrated in this course. Although we started late and our initial stages were chaotic and required several revisions, we believe we showed an ability of identify errors, take responsibility of our actions, and correct our mistakes.
+
+The group also demonstrated strong collaboration in later phases, improving task distribution, communication, and coordination. Despite time pressure and early mistakes, the final outcome reflects a solid understanding of software engineering practices, including modular design, version control, and iterative development.
+
+
+Here's an example of the traceability of our code with the FR9:
+
+* First we stated the functional requirement and mapped it into a Server Use Case and a Client Use Case, adding it into the iteration 13. 
+* All this information can be seen in the wiki [iteration 0](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-0-v.3.0.0)
+* The team in charge of this iteration was Hiba & Kobry.
+* When the time to start iteration 13 arrived the members of the group started working on the branches: [server_reservationManagement](https://github.com/alballr/GA.1.1_ISOII_25-26/tree/server_reservationManagement) and [client_reservationManagement](https://github.com/alballr/GA.1.1_ISOII_25-26/tree/client_reservationManagement)
+* There's an [issue](https://github.com/alballr/GA.1.1_ISOII_25-26/issues/79) associated with that iteration, with the commits linked. 
+* The diagrams of the iteration can be seen on the wiki page [iteration 13](https://github.com/alballr/GA.1.1_ISOII_25-26/wiki/Iteration-13)
+* When the RADIT was completed, the members created a pull request to the server and client main branches:
+[client_reservationManagement to client](https://github.com/alballr/GA.1.1_ISOII_25-26/pull/86)
+[server_reservationmanagement to server](https://github.com/alballr/GA.1.1_ISOII_25-26/pull/90)
+Finally the iteration was finished and the issue was closed.
+
 
 # 3. Individual Self-assessment
 ## Alba Llorente Ramírez
