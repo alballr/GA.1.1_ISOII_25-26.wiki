@@ -29,7 +29,7 @@ On this itereation we have to develop the **use case 21**: *Control reservation 
 ## Basic Workflow
 ### Client basic worflow
 
-<img width="300" height="400" alt="Screenshot 2025-11-24 181206" src="https://github.com/user-attachments/assets/7cb2ac93-3332-4cf7-8fe7-3a3adf539d98" />
+<img width="900" height="600" alt="Screenshot 2025-11-24 181206" src="https://github.com/user-attachments/assets/7cb2ac93-3332-4cf7-8fe7-3a3adf539d98" />
 
 ### Server basic worflow
 
