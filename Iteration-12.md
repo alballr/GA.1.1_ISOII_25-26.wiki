@@ -6,6 +6,11 @@ Abdelmouiz Kobry
 
 ## Requirement 
 
+|**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+  Hiba El Farissi | 28/11/2025 | 12:30 | 15:00| 2.5 | Requirement iteration 12
+  | Abdelmouiz Kobry | 28/11/2025 | 12:30 | 15:00| 2.5 | Requirement iteration 12|
+
 On this itereation we have to develop the **use case 8**: *Request the use of physical spaces such as meeting rooms or study areas *. In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server. 
 
 ### Client Requirement Analysis
@@ -26,6 +31,13 @@ On this itereation we have to develop the **use case 8**: *Request the use of ph
 
 ## Analysis
 
+|**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+  Hiba El Farissi | 28/11/2025 | 16:00 | 18:00| 2 | Analysis iteration 12
+  | Abdelmouiz Kobry | 28/11/2025 | 16:00 | 18:00| 2 | Analysis iteration 12|
+ Hiba El Farissi | 01/12/2025 | 8:30 | 11:30| 3 | Analysis iteration 12
+  | Abdelmouiz Kobry | 01/12/2025 | 8:30 | 11:30| 3 | Analysis iteration 12|
+
 ### Client Static View Diagram
 
 <img width="1053" height="138" alt="Screenshot 2025-12-03 085233" src="https://github.com/user-attachments/assets/7b5a0dc7-9b7d-4c02-b4d0-73734430cc63" />
@@ -37,6 +49,16 @@ On this itereation we have to develop the **use case 8**: *Request the use of ph
 
 ## Design
 
+|**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+  Hiba El Farissi | 01/12/2025 | 11:30 | 14:30| 2 | Design iteration 12
+  | Abdelmouiz Kobry | 01/12/2025 | 11:30 | 14:30| 2 | Design iteration 12|
+ Hiba El Farissi | 01/12/2025 | 16:00 | 18:00| 2 | Design iteration 12
+  | Abdelmouiz Kobry | 01/12/2025 | 16:00 | 18:00| 2 | Design iteration 12|
+Hiba El Farissi | 02/12/2025 | 8:30 | 11:30| 3 | Design iteration 12
+  | Abdelmouiz Kobry | 02/12/2025 | 8:30 | 11:30| 3 | Design iteration 12|
+
+
 ### Client Class Diagram
 
 <img width="1560" height="570" alt="Screenshot 2025-12-03 085406" src="https://github.com/user-attachments/assets/91b5e8bd-ae5f-4ed0-a44e-6be4ba194278" />
@@ -46,12 +68,37 @@ On this itereation we have to develop the **use case 8**: *Request the use of ph
 
 
 ## Implementation
+
+|**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+  Hiba El Farissi | 02/12/2025 | 11:30 | 14:30| 3 | Implementation iteration 12
+  | Abdelmouiz Kobry | 02/12/2025 | 11:30 | 14:30| 3 | Implementation iteration 12|
+ Hiba El Farissi | 02/12/2025 | 16:00 | 18:00| 2 | Implementation iteration 12
+  | Abdelmouiz Kobry | 02/12/2025 | 16:00 | 18:00| 2 | Implementation iteration 12|
+Hiba El Farissi | 03/12/2025 | 8:30 | 14:30| 6 | Implementation iteration 12
+  | Abdelmouiz Kobry | 03/12/2025 | 8:30 | 14:30| 6 | Implementation iteration 12|
+Hiba El Farissi | 03/12/2025 | 16:00 | 18:00| 2 | Implementation iteration 12
+  | Abdelmouiz Kobry | 03/12/2025 | 16:00 | 18:00| 2 | Implementation iteration 12|
+Hiba El Farissi | 04/12/2025 | 8:30 | 9:30| 1 | Implementation iteration 12
+  | Abdelmouiz Kobry | 04/12/2025 | 8:30 | 9:30| 1 | Implementation iteration 12|
+
+
 ### Client Code
 
 ### Server Code
 
 
 ## Testing
+
+|**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+Hiba El Farissi | 04/12/2025 | 9:30 | 14:30| 5 | Testing iteration 12
+  | Abdelmouiz Kobry | 04/12/2025 | 9:30 | 14:30| 5 | Testing iteration 12|
+Hiba El Farissi | 04/12/2025 | 16:00 | 18:00| 2 | Testing iteration 12
+  | Abdelmouiz Kobry | 04/12/2025 | 16:00 | 18:00| 2 | Testing iteration 12|
+Hiba El Farissi | 05/12/2025 | 8:30 | 10:00| 1.5 | Testing iteration 12
+  | Abdelmouiz Kobry | 05/12/2025 | 8:30 | 10:00| 1.5 | Testing iteration 12|
+
 ### Client Test
 
 ### Server Test
