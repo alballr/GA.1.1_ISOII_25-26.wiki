@@ -79,8 +79,12 @@ On this itereation we have to develop the **use case 18**: *Create, update, and 
   | Abdelmouiz Kobry | 12/11/2025 | 8:30 | 14:30| 6 | Implementation iteration 1|
 
 Using Visual Paradigm and the class diagram we have generated the code of this component 
-
+### Client Part
 <img width="357" height="474" alt="Screenshot 2025-11-14 191738" src="https://github.com/user-attachments/assets/8b4289f5-61a1-4c74-b578-79a636765046" />
+
+### Server Part
+<img width="421" height="315" alt="Screenshot 2025-12-18 204042" src="https://github.com/user-attachments/assets/2a4c9e08-4407-4dfa-8814-e7d6380c69f1" />
+
 
  ## Testing
 
@@ -91,6 +95,8 @@ Using Visual Paradigm and the class diagram we have generated the code of this c
    |Hiba El Farissi | 13/11/2025 | 16:00 | 18:00| 2 | Testing iteration 1|
   | Abdelmouiz Kobry | 13/11/2025 | 16:00 | 18:00| 2 | Testing iteration 1|
 
-
+### Client Part
 
 <img width="356" height="139" alt="Screenshot 2025-11-24 184018" src="https://github.com/user-attachments/assets/e89ec3b6-755b-41f9-8492-7b1b0c92ae86" />
+ ### Server Part
+<img width="377" height="204" alt="Screenshot 2025-12-18 204057" src="https://github.com/user-attachments/assets/0f22b255-d1b9-4e28-99b4-2cc939e2b890" />
