@@ -85,6 +85,9 @@ Hiba El Farissi | 04/12/2025 | 8:30 | 9:30| 1 | Implementation iteration 12
 
 ### Client Code
 
+<img width="514" height="429" alt="Screenshot 2025-12-18 190942" src="https://github.com/user-attachments/assets/cf5e511b-9610-452b-98da-1a687f32f037" />
+
+
 ### Server Code
 
 
@@ -100,6 +103,8 @@ Hiba El Farissi | 05/12/2025 | 8:30 | 10:00| 1.5 | Testing iteration 12
   | Abdelmouiz Kobry | 05/12/2025 | 8:30 | 10:00| 1.5 | Testing iteration 12|
 
 ### Client Test
+
+<img width="530" height="462" alt="Screenshot 2025-12-18 191038" src="https://github.com/user-attachments/assets/eed4e68e-8643-4848-9a68-e34e76e875d5" />
 
 ### Server Test
 
