@@ -81,8 +81,13 @@ Hiba El Farissi | 09/12/2025 | 16:00 | 18:00| 2 | Implementation iteration 13
 
 
 Using Visual Paradigm and the class diagram we have generated the code of this component
+### Client Part
 
 <img width="517" height="425" alt="Screenshot 2025-12-18 184116" src="https://github.com/user-attachments/assets/c46483cb-1315-4f4e-9de9-8dca3ee988b4" />
+
+### Server Part
+<img width="592" height="650" alt="Screenshot 2025-12-18 202200" src="https://github.com/user-attachments/assets/7e1af1eb-b8ac-4eae-b503-2ac9b948030e" />
+
 
 
 ## Testing
@@ -93,5 +98,10 @@ Hiba El Farissi |10/12/2025 | 8:30 | 14:30| 6 | Testing iteration 13
 Hiba El Farissi | 10/12/2025 | 16:00 | 17:30| 1.5 | Testing iteration 13
   | Abdelmouiz Kobry | 10/12/2025 | 16:00 | 17:30| 1.5| Testing iteration 13|
 
+### Client Part
 
 <img width="538" height="511" alt="Screenshot 2025-12-18 184143" src="https://github.com/user-attachments/assets/a12f6359-c5fc-4ec2-9813-d27dd2746c34" />
+
+### Server Part
+
+<img width="552" height="677" alt="Screenshot 2025-12-18 202508" src="https://github.com/user-attachments/assets/bb058001-d322-4948-b00a-f410e208de13" />
