@@ -15,7 +15,7 @@ On this itereation we have to develop the **use case 21**: *Control reservation 
 
 ### Requirement Analysis
 
-<img width="341" height="275" alt="Screenshot 2025-11-24 174439" src="https://github.com/user-attachments/assets/8a5b4ba0-8b0b-420c-b26d-bd312f3c2e42" />
+<img width="250" height="200" alt="Screenshot 2025-11-24 174439" src="https://github.com/user-attachments/assets/8a5b4ba0-8b0b-420c-b26d-bd312f3c2e42" />
 
 ### Client Use Case Diagram
 
