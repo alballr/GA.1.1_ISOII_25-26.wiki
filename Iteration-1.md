@@ -98,5 +98,7 @@ Using Visual Paradigm and the class diagram we have generated the code of this c
 ### Client Part
 
 <img width="356" height="139" alt="Screenshot 2025-11-24 184018" src="https://github.com/user-attachments/assets/e89ec3b6-755b-41f9-8492-7b1b0c92ae86" />
- ### Server Part
+
+### Server Part
+
 <img width="377" height="204" alt="Screenshot 2025-12-18 204057" src="https://github.com/user-attachments/assets/0f22b255-d1b9-4e28-99b4-2cc939e2b890" />
