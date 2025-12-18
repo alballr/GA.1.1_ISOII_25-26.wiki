@@ -5,6 +5,12 @@ Hiba El Farissi
 Abdelmouiz Kobry 
 
 ## Requirement 
+
+|**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+  Hiba El Farissi | 05/12/2025 | 10:00 | 12:30| 2.5 | Requirement iteration 13
+  | Abdelmouiz Kobry | 05/12/2025 | 10:00 | 12:30| 2.5 | Requirement iteration 13|
+
 On this itereation we have to develop the **use case 9**: *Request the use and loan of specific hardware (e.g., laptops, desktop computers, tablets).*. In order to do this we analysed the requirements for both the server and client and designed the use case diagrams for both the client and the server. 
 
 ### Client Requirement Analysis
@@ -30,6 +36,16 @@ On this itereation we have to develop the **use case 9**: *Request the use and l
 ### Server basic workflow
 
 ## Analysis
+
+|**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+  Hiba El Farissi | 05/12/2025 | 12:30 | 14:30| 2 | Analysis iteration 13
+  | Abdelmouiz Kobry | 05/12/2025 | 12:30 | 14:30| 2 | Analysis iteration 13|
+Hiba El Farissi | 05/12/2025 | 16:00 | 18:00| 2 | Analysis iteration 13
+  | Abdelmouiz Kobry | 05/12/2025 | 16:00 | 18:00| 2 | Analysis iteration 13|
+Hiba El Farissi | 08/12/2025 | 8:30 | 9:00| 0.5 | Analysis iteration 13
+  | Abdelmouiz Kobry | 08/12/2025 | 8:30 | 9:00| 0.5 | Analysis iteration 13|
+
 ### Client Static View Diagram
 
 <img width="962" height="170" alt="Screenshot 2025-12-13 180720" src="https://github.com/user-attachments/assets/a1704eef-ba2c-460f-88cc-6a52558555ae" />
@@ -40,6 +56,11 @@ On this itereation we have to develop the **use case 9**: *Request the use and l
 
 ## Design
 
+|**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+Hiba El Farissi | 08/12/2025 | 9:00 | 15:00| 6 | Design iteration 13
+  | Abdelmouiz Kobry | 08/12/2025 | 9:00 | 15:00| 6 | Design iteration 13|
+
 ### Client Class Diagram
 <img width="1606" height="497" alt="Screenshot 2025-12-13 180733" src="https://github.com/user-attachments/assets/739571c7-b548-4450-ac56-30f93adcc44e" />
 
@@ -49,6 +70,23 @@ On this itereation we have to develop the **use case 9**: *Request the use and l
 
 ## Implementation
 
+|**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------|
+Hiba El Farissi | 08/12/2025 | 16:30 | 18:30| 2 | Implementation iteration 13
+  | Abdelmouiz Kobry | 08/12/2025 | 16:30 | 18:30| 2 | Implementation iteration 13|
+Hiba El Farissi | 09/12/2025 | 8:30 | 14:30| 6 | Implementation iteration 13
+  | Abdelmouiz Kobry | 09/12/2025 | 8:30 | 14:30| 6 | Implementation iteration 13|
+Hiba El Farissi | 09/12/2025 | 16:00 | 18:00| 2 | Implementation iteration 13
+  | Abdelmouiz Kobry | 09/12/2025 | 16:00 | 18:00| 2 | Implementation iteration 13|
+
+
 Using Visual Paradigm and the class diagram we have generated the code of this component
 
 ## Testing
+|**Name** | **Day** | **Begin time** | **End time** | **Duration** | **Phase**|
+  -----|-----|------------|----------|-----------|------||
+Hiba El Farissi |10/12/2025 | 8:30 | 14:30| 6 | Testing iteration 13
+  | Abdelmouiz Kobry | 10/12/2025 | 8:30 | 14:30| 6 | Testing iteration 13|
+Hiba El Farissi | 10/12/2025 | 16:00 | 17:30| 1.5 | Testing iteration 13
+  | Abdelmouiz Kobry | 10/12/2025 | 16:00 | 17:30| 1.5| Testing iteration 13|
+
