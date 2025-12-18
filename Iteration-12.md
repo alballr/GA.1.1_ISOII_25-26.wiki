@@ -89,6 +89,7 @@ Hiba El Farissi | 04/12/2025 | 8:30 | 9:30| 1 | Implementation iteration 12
 
 
 ### Server Code
+<img width="563" height="534" alt="Screenshot 2025-12-18 202841" src="https://github.com/user-attachments/assets/ef3976c7-98ba-4e2d-b84b-6c4806f1022c" />
 
 
 ## Testing
@@ -108,6 +109,4 @@ Hiba El Farissi | 05/12/2025 | 8:30 | 10:00| 1.5 | Testing iteration 12
 
 ### Server Test
 
-
-
-
+<img width="566" height="623" alt="Screenshot 2025-12-18 202937" src="https://github.com/user-attachments/assets/3baf1fc4-547b-4b95-a602-56b42c610fc3" />
