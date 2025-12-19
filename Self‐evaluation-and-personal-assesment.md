@@ -50,7 +50,7 @@ Despite the mistakes made along the way, I am grateful for the growth this exper
 
 **Expected score achieved:** 9.5
 ## Hiba El Farissi
-At the beginning of the project I felt completely lost. I didn’t really understand what we were supposed to deliver or how all the concepts from the lectures (iterations, components, versions, etc.) were connected. The worst part was that, when we finally thought we had understood it and had already done a lot of work, we discovered that several things were wrong and had to redo them almost from zero. That was very frustrating but also a big lesson: in a project like this, communication is essential. It is important that all team members are familiar with the concepts explained in class, because otherwise a lot of time is wasted explaining basic things again and some mistakes could be avoided.
+At the beginning of the project I felt completely lost. I didn’t really understand what we were supposed to deliver. The worst part was that, when we finally thought we had understood it and had already done a lot of work, we discovered that several things were wrong and had to redo them almost from zero. That was very frustrating but also a big lesson: in a project like this, communication is essential. It is important that all team members are familiar with the concepts explained in class, because otherwise a lot of time is wasted explaining basic things again and some mistakes could be avoided.
 
 I also learned the value of constantly asking for feedback from the teacher. Many times we believed we were doing things correctly, but after reviewing them with the professor we realised that we were not fully aligned with what was required. That feedback loop helped us redirect the project and improve the quality of our work.
 
