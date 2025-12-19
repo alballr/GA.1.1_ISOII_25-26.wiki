@@ -6,7 +6,13 @@ This was implemented by Alba on the branch [commandLineUI](https://github.com/al
 The information regarding the testing phase can be seen in this pdf:
 [ISO2-2025-GrupoA11-Testing-P0.pdf](https://github.com/alballr/GA.1.1_ISOII_25-26/blob/commandLine_UI/doc/ISO2-2025-GrupoA11-Testing-P0.pdf)
 In addition, in the corresponding reports we can see that a 100% coverage was reached:
+### **jacoco report**
 <img width="1449" height="105" alt="image" src="https://github.com/user-attachments/assets/b566159d-2dad-409c-97c9-9e226dad6e9d" />
+<img width="1120" height="350" alt="image" src="https://github.com/user-attachments/assets/65960c2d-ebfd-4e66-a86f-2a37589c3633" />
+
+### **surefire report**
+
+<img width="1637" height="158" alt="image" src="https://github.com/user-attachments/assets/0ac69728-2630-414e-abaf-0479a4c6d874" />
 
 # 2. Exploratory analysis of changes
 
