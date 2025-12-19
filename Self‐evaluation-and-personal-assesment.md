@@ -79,10 +79,22 @@ In my personal experience this project has taught me a lot of things, specially 
 But I think in general the most important thing this project has taught me is the importance of communication and teamwork. Once we started coordinating better and clearly distributing tasks, our progress became much smoother and more efficient. This experience has prepared me better for future projects, both academic and professional, as it showed me what working in a structured, collaborative environment really looks like.
 
 **Expected score achieved: 9**
-## Irem Batigün
+## Irem Batıgün
+This course taught me how to develop a software project from start to finish, working as a team through iterations and following phases such as requirements, analysis, design, implementation, and testing. I learned what to pay attention to during a software development process and how teamwork and planning affect the final result.
 
+However, as an Erasmus student, this course was quite challenging for me. Before this project, I had no experience with GitHub, Maven, Eclipse, Visual Paradigm, or Java. This made the beginning of the project especially difficult. In addition to working on the project itself, I spent extra time learning these tools and technologies from scratch.
 
-**Expected score achieved:**
+During this process, there were many moments when I researched for a long time but still could not find clear answers. In those cases, I often asked my teammates for help. I would especially like to thank Lucia, Alba, and Hiba for patiently answering my questions every time and supporting me throughout the project. I would also like to thank all my teammates for being understanding during the periods when I had to travel.
+
+As an Erasmus student, I had to travel a few times during the project period. Even so, I always tried to fulfill my responsibilities. When I could not contribute for one week, my sub-team partner took over my tasks, and when I returned, I did the same for her the following week. Even while traveling, I continued studying for this course because I felt responsible not only for myself but also for my teammates.
+
+One of the hardest parts of this course was dealing with uncertainty during the project. There were times when it was not clear what to do next, and understanding the tasks took time. However, each time we started working, we eventually found a way forward as a team.
+
+I would also like to sincerely thank Prof. Ismael for being understanding and supportive in every aspect throughout this course.
+
+For my final grade, I believe 9 reflects my effort. Even though I may have had mistakes or missing knowledge during the process, I consistently tried my best, even under difficult conditions, and completed my assigned tasks responsibly.
+
+**Expected score achieved: 9**
 ## Abdelmouiz Kobry
 This project was really good for me to learn and grow. I learned a lot about working with others and getting things done on time. The project required me to be very organized and flexible which helped me become better at working with a team that makes software. I had to work and be responsible and this project helped me do that. The project was an experience for me both, in terms of learning new technical skills and learning more about myself.
 
