@@ -1,4 +1,8 @@
 # 1. Introduction
+The project regarding the manage of the commandLine was implemented by Alba on the branch [commandLineUI](https://github.com/alballr/GA.1.1_ISOII_25-26/tree/commandLine_UI).
+
+The information regarding the testing phase can be seen in this pdf:
+[ISO2-2025-GrupoA11-Testing-P0.pdf](https://github.com/user-attachments/files/24259708/ISO2-2025-GrupoA11-Testing-P0.pdf)
 # 2. Exploratory analysis of changes
 
 ## 2.1 FindBugs analysis 
